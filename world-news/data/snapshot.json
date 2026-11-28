@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-28T13:01:33Z",
+ "generatedAt": "2026-11-28T14:01:23Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "View from The Hill: Victoria’s message to federal Labor – voters can turn on a dime",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/view-from-the-hill-victorias-message-to-federal-labor-voters-can-turn-on-a-dime-297275",
+     "published": "2026-11-28T12:27:00Z",
+     "summary": "",
+     "stale": false,
+     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+    },
+    {
      "title": "Coalition wins thumping majority at Victorian election as Labor and Greens in contest for opposition status",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Finley Watson, PhD Candidate, Politics, La Trobe University"
-    },
-    {
-     "title": "Victoria state election: results at a glance",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/victoria-state-election-results-at-a-glance-296509",
-     "published": "2026-11-28T07:37:00Z",
-     "summary": "",
-     "stale": false,
-     "author": "Digital Storytelling Team, The Conversation"
     },
     {
      "title": "NZ election final: right needs Opportunity to govern, uncharted political waters ahead",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "View from The Hill: Victoria’s message to federal Labor – voters can turn on a dime",
+   "published": "2026-11-28 12:27 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Coalition wins thumping majority at Victorian election as Labor and Greens in contest for opposition status",
    "published": "2026-11-28 10:37 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Who is Jess Wilson, Victoria’s new premier?",
    "published": "2026-11-28 08:53 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Victoria state election: results at a glance",
-   "published": "2026-11-28 07:37 UTC"
   },
   {
    "region": "Oceania",
