@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-29T17:01:26Z",
+ "generatedAt": "2026-11-29T18:01:27Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,26 @@
    "stale": false,
    "items": [
     {
+     "title": "NZ study: why people with borderline personality disorder face higher risk of death",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/nz-study-why-people-with-borderline-personality-disorder-face-higher-risk-of-death-296686",
+     "published": "2026-11-29T17:41:54Z",
+     "summary": "",
+     "stale": false,
+     "author": "Otis Williams, Medical Researcher, Department of Psychological Medicine, University of Otago"
+    },
+    {
+     "title": "When a CEO becomes too big to fire, who holds them accountable?",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/when-a-ceo-becomes-too-big-to-fire-who-holds-them-accountable-297793",
+     "published": "2026-11-29T14:33:06Z",
+     "summary": "",
+     "stale": false,
+     "author": "Michael Parent, Professor Emeritus, Management Information Systems, Simon Fraser University"
+    },
+    {
      "title": "One Nation in Victoria managed a strong primary vote, but few lower house seats to show for it",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -457,26 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
-    },
-    {
-     "title": "NZ election final: right needs Opportunity to govern, uncharted political waters ahead",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/nz-election-final-right-needs-opportunity-to-govern-uncharted-political-waters-ahead-297127",
-     "published": "2026-11-27T02:42:13Z",
-     "summary": "",
-     "stale": false,
-     "author": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne"
-    },
-    {
-     "title": "Elon Musk has approval to launch 1 million satellites. An astronomer explains how this would impact the sky",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/elon-musk-has-approval-to-launch-1-million-satellites-an-astronomer-explains-how-this-would-impact-the-sky-297646",
-     "published": "2026-11-26T23:39:50Z",
-     "summary": "",
-     "stale": false,
-     "author": "Michael J. I. Brown, Associate Professor in Astronomy, Monash University"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -913,6 +913,18 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "NZ study: why people with borderline personality disorder face higher risk of death",
+   "published": "2026-11-29 17:41 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "When a CEO becomes too big to fire, who holds them accountable?",
+   "published": "2026-11-29 14:33 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "One Nation in Victoria managed a strong primary vote, but few lower house seats to show for it",
    "published": "2026-11-29 05:04 UTC"
   },
@@ -927,18 +939,6 @@
    "source": "The Conversation",
    "title": "View from The Hill: Victoria’s message to federal Labor – voters can turn on a dime",
    "published": "2026-11-28 12:27 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "NZ election final: right needs Opportunity to govern, uncharted political waters ahead",
-   "published": "2026-11-27 02:42 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Elon Musk has approval to launch 1 million satellites. An astronomer explains how this would impact the sky",
-   "published": "2026-11-26 23:39 UTC"
   },
   {
    "region": "Oceania",
