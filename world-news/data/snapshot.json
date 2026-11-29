@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-29T20:01:20Z",
+ "generatedAt": "2026-11-29T21:01:20Z",
  "regions": [
   {
    "key": "europe",
@@ -261,6 +261,15 @@
    "stale": false,
    "items": [
     {
+     "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+     "published": "2026-11-29T12:00:00Z",
+     "summary": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza…",
+     "stale": false
+    },
+    {
      "title": "Türk warns of widening risk of atrocity crimes against Palestinians",
      "source": "UN News",
      "feed": "un-middle-east",
@@ -285,15 +294,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/11/1168872",
      "published": "2026-11-25T12:00:00Z",
      "summary": "The UN’s top aid official, Tom Fletcher, arrived in Yemen on Wednesday warning that the war there is preventing families from accessing the food and medicine they need to survive, particularly those in Taiz City.",
-     "stale": false
-    },
-    {
-     "title": "Gaza war has undone 77 years of human development, UN warns",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/11/1168862",
-     "published": "2026-11-23T12:00:00Z",
-     "summary": "The UN deputy chief urged renewed international support for a two-State solution to the Israel-Palestine conflict on Monday, warning that Palestinians continue to face violence, displacement and dire living conditions…",
      "stale": false
     },
     {
@@ -817,6 +817,12 @@
   {
    "region": "Middle East",
    "source": "UN News",
+   "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+   "published": "2026-11-29 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
+   "source": "UN News",
    "title": "Türk warns of widening risk of atrocity crimes against Palestinians",
    "published": "2026-11-25 12:00 UTC"
   },
@@ -831,12 +837,6 @@
    "source": "UN News",
    "title": "Yemen war: Emergency aid chief calls for access to war-hit communities",
    "published": "2026-11-25 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Gaza war has undone 77 years of human development, UN warns",
-   "published": "2026-11-23 12:00 UTC"
   },
   {
    "region": "Middle East",
