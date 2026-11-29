@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-29T04:01:29Z",
+ "generatedAt": "2026-11-29T05:01:30Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "A ‘loveless landslide’ and a government vanquished – the Victorian election reveals our changing political landscape",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/a-loveless-landslide-and-a-government-vanquished-the-victorian-election-reveals-our-changing-political-landscape-293536",
+     "published": "2026-11-29T03:40:03Z",
+     "summary": "",
+     "stale": false,
+     "author": "Paul Strangio, Emeritus Professor of Politics, Monash University"
+    },
+    {
      "title": "View from The Hill: Victoria’s message to federal Labor – voters can turn on a dime",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne"
-    },
-    {
-     "title": "Who is Jess Wilson, Victoria’s new premier?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/who-is-jess-wilson-victorias-new-premier-296287",
-     "published": "2026-11-28T08:53:59Z",
-     "summary": "",
-     "stale": false,
-     "author": "Finley Watson, PhD Candidate, Politics, La Trobe University"
     },
     {
      "title": "NZ election final: right needs Opportunity to govern, uncharted political waters ahead",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "A ‘loveless landslide’ and a government vanquished – the Victorian election reveals our changing political landscape",
+   "published": "2026-11-29 03:40 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "View from The Hill: Victoria’s message to federal Labor – voters can turn on a dime",
    "published": "2026-11-28 12:27 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Coalition wins thumping majority at Victorian election as Labor and Greens in contest for opposition status",
    "published": "2026-11-28 10:37 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Who is Jess Wilson, Victoria’s new premier?",
-   "published": "2026-11-28 08:53 UTC"
   },
   {
    "region": "Oceania",
