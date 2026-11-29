@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-29T19:01:22Z",
+ "generatedAt": "2026-11-29T20:01:20Z",
  "regions": [
   {
    "key": "europe",
@@ -429,9 +429,39 @@
    "stale": false,
    "items": [
     {
-     "title": "NZ study: why people with borderline personality disorder face higher risk of death",
+     "title": "The soil gives us food, clothing and clean air. But no international treaty protects it",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/the-soil-gives-us-food-clothing-and-clean-air-but-no-international-treaty-protects-it-296949",
+     "published": "2026-11-29T19:14:20Z",
+     "summary": "",
+     "stale": false,
+     "author": "Quentin Styc, Postdoctoral Research Associate, Digital Soil Mapping and Soil Security, University of Sydney"
+    },
+    {
+     "title": "What happens when one rogue kid tells other children the truth about Santa",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/what-happens-when-one-rogue-kid-tells-other-children-the-truth-about-santa-297651",
+     "published": "2026-11-29T19:14:08Z",
+     "summary": "",
+     "stale": false,
+     "author": "Gretchen Geng, Professor in Innovative Education Futures, Flinders University"
+    },
+    {
+     "title": "‘You can fake anything nowadays’: new study unpacks assumptions about online news",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/you-can-fake-anything-nowadays-new-study-unpacks-assumptions-about-online-news-297503",
+     "published": "2026-11-29T19:09:07Z",
+     "summary": "",
+     "stale": false,
+     "author": "T.J. Thomson, Associate Professor of Visual Communication & Digital Media, RMIT University"
+    },
+    {
+     "title": "NZ study: why people with borderline personality disorder face higher risk of death",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/nz-study-why-people-with-borderline-personality-disorder-face-higher-risk-of-death-296686",
      "published": "2026-11-29T17:41:54Z",
      "summary": "",
@@ -439,44 +469,14 @@
      "author": "Otis Williams, Medical Researcher, Department of Psychological Medicine, University of Otago"
     },
     {
-     "title": "When a CEO becomes too big to fire, who holds them accountable?",
+     "title": "What gift does your dog really want for Christmas?",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/when-a-ceo-becomes-too-big-to-fire-who-holds-them-accountable-297793",
-     "published": "2026-11-29T14:33:06Z",
+     "link": "https://theconversation.com/what-gift-does-your-dog-really-want-for-christmas-296228",
+     "published": "2026-11-29T14:42:57Z",
      "summary": "",
      "stale": false,
-     "author": "Michael Parent, Professor Emeritus, Management Information Systems, Simon Fraser University"
-    },
-    {
-     "title": "One Nation in Victoria managed a strong primary vote, but few lower house seats to show for it",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/one-nation-in-victoria-managed-a-strong-primary-vote-but-few-lower-house-seats-to-show-for-it-296499",
-     "published": "2026-11-29T05:04:51Z",
-     "summary": "",
-     "stale": false,
-     "author": "Emily Foley, Postdoctoral research fellow, Flinders University; University of Canberra"
-    },
-    {
-     "title": "A ‘loveless landslide’ and a government vanquished – the Victorian election reveals our changing political landscape",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/a-loveless-landslide-and-a-government-vanquished-the-victorian-election-reveals-our-changing-political-landscape-293536",
-     "published": "2026-11-29T03:40:03Z",
-     "summary": "",
-     "stale": false,
-     "author": "Paul Strangio, Emeritus Professor of Politics, Monash University"
-    },
-    {
-     "title": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/spacex-plans-to-launch-a-million-new-satellites-but-their-environmental-impact-has-barely-been-assessed-297767",
-     "published": "2026-11-28T10:44:20Z",
-     "summary": "",
-     "stale": false,
-     "author": "Eloise Marais, Professor of Atmospheric Chemistry and Air Quality, UCL"
+     "author": "Andrea V. Breen, Associate Professor, Family Relations and Human Development, University of Guelph"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -913,32 +913,32 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "The soil gives us food, clothing and clean air. But no international treaty protects it",
+   "published": "2026-11-29 19:14 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "What happens when one rogue kid tells other children the truth about Santa",
+   "published": "2026-11-29 19:14 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "‘You can fake anything nowadays’: new study unpacks assumptions about online news",
+   "published": "2026-11-29 19:09 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "NZ study: why people with borderline personality disorder face higher risk of death",
    "published": "2026-11-29 17:41 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "When a CEO becomes too big to fire, who holds them accountable?",
-   "published": "2026-11-29 14:33 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "One Nation in Victoria managed a strong primary vote, but few lower house seats to show for it",
-   "published": "2026-11-29 05:04 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "A ‘loveless landslide’ and a government vanquished – the Victorian election reveals our changing political landscape",
-   "published": "2026-11-29 03:40 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed",
-   "published": "2026-11-28 10:44 UTC"
+   "title": "What gift does your dog really want for Christmas?",
+   "published": "2026-11-29 14:42 UTC"
   },
   {
    "region": "Oceania",
