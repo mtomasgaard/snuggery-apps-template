@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-29T08:01:26Z",
+ "generatedAt": "2026-11-29T09:01:21Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Justice reforms advance in courts, but stall at the top in Senegal",
+     "source": "Global Voices",
+     "feed": "gv-africa",
+     "link": "https://globalvoices.org/2026/11/29/justice-reforms-advance-in-courts-but-stall-at-the-top-in-senegal/",
+     "published": "2026-11-29T08:44:02Z",
+     "summary": "Two and a half years after Bassirou Diomaye Faye took power in Senegal, judicial reforms have come to a standstill at the highest levels of government.",
+     "stale": false,
+     "author": "Laura"
+    },
+    {
      "title": "Why local government elections matter and why national politicians fear them: lessons from Angola",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -242,16 +252,6 @@
      "published": "2026-11-24T12:00:00Z",
      "summary": "Staff from the World Health Organization (WHO) and Ebola responders remain trapped in a hospital in Ituri province, Democratic Republic of the Congo (DRC), as heavy fighting continues in the vicinity, the UN agency said…",
      "stale": false
-    },
-    {
-     "title": "Nigerien women lose their rights before ever reaching a courtroom",
-     "source": "Global Voices",
-     "feed": "gv-africa",
-     "link": "https://globalvoices.org/2026/11/23/nigerien-women-lose-their-rights-before-ever-reaching-a-courtroom/",
-     "published": "2026-11-23T06:45:21Z",
-     "summary": "Long before reaching any courtroom, women face barriers not only within their families and communities, but also in the resolution of disputes, often over land, inheritance, and child custody.",
-     "stale": false,
-     "author": "Laura"
     }
    ]
   },
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "Global Voices",
+   "title": "Justice reforms advance in courts, but stall at the top in Senegal",
+   "published": "2026-11-29 08:44 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "The Conversation",
    "title": "Why local government elections matter and why national politicians fear them: lessons from Angola",
    "published": "2026-11-29 06:30 UTC"
@@ -807,12 +813,6 @@
    "source": "UN News",
    "title": "DR Congo: Concern for trapped Ebola workers as violence against women and girls deepens",
    "published": "2026-11-24 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "Global Voices",
-   "title": "Nigerien women lose their rights before ever reaching a courtroom",
-   "published": "2026-11-23 06:45 UTC"
   },
   {
    "region": "Middle East",
