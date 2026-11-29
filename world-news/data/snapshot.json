@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-29T18:01:27Z",
+ "generatedAt": "2026-11-29T19:01:22Z",
  "regions": [
   {
    "key": "europe",
@@ -431,7 +431,7 @@
     {
      "title": "NZ study: why people with borderline personality disorder face higher risk of death",
      "source": "The Conversation",
-     "feed": "tc-nz",
+     "feed": "tc-au",
      "link": "https://theconversation.com/nz-study-why-people-with-borderline-personality-disorder-face-higher-risk-of-death-296686",
      "published": "2026-11-29T17:41:54Z",
      "summary": "",
@@ -469,14 +469,14 @@
      "author": "Paul Strangio, Emeritus Professor of Politics, Monash University"
     },
     {
-     "title": "View from The Hill: Victoria’s message to federal Labor – voters can turn on a dime",
+     "title": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed",
      "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/view-from-the-hill-victorias-message-to-federal-labor-voters-can-turn-on-a-dime-297275",
-     "published": "2026-11-28T12:27:00Z",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/spacex-plans-to-launch-a-million-new-satellites-but-their-environmental-impact-has-barely-been-assessed-297767",
+     "published": "2026-11-28T10:44:20Z",
      "summary": "",
      "stale": false,
-     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+     "author": "Eloise Marais, Professor of Atmospheric Chemistry and Air Quality, UCL"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -937,8 +937,8 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "View from The Hill: Victoria’s message to federal Labor – voters can turn on a dime",
-   "published": "2026-11-28 12:27 UTC"
+   "title": "SpaceX plans to launch a million new satellites – but their environmental impact has barely been assessed",
+   "published": "2026-11-28 10:44 UTC"
   },
   {
    "region": "Oceania",
