@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-29T21:01:20Z",
+ "generatedAt": "2026-11-29T22:01:30Z",
  "regions": [
   {
    "key": "europe",
@@ -429,9 +429,29 @@
    "stale": false,
    "items": [
     {
-     "title": "The soil gives us food, clothing and clean air. But no international treaty protects it",
+     "title": "Your say: week beginning November 30",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/your-say-week-beginning-november-30-297810",
+     "published": "2026-11-29T21:14:25Z",
+     "summary": "",
+     "stale": false,
+     "author": "Judy Ingham, Newsletter Producer, The Conversation"
+    },
+    {
+     "title": "Renters’ odds of having a mental disorder are 45% higher than homeowners’ – new study",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/renters-odds-of-having-a-mental-disorder-are-45-higher-than-homeowners-new-study-296159",
+     "published": "2026-11-29T20:30:59Z",
+     "summary": "",
+     "stale": false,
+     "author": "Marlee Bower, Senior Research Fellow, Matilda Centre for Research in Mental Health and Substance Use, University of Sydney"
+    },
+    {
+     "title": "The soil gives us food, clothing and clean air. But no international treaty protects it",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/the-soil-gives-us-food-clothing-and-clean-air-but-no-international-treaty-protects-it-296949",
      "published": "2026-11-29T19:14:20Z",
      "summary": "",
@@ -449,16 +469,6 @@
      "author": "Gretchen Geng, Professor in Innovative Education Futures, Flinders University"
     },
     {
-     "title": "‘You can fake anything nowadays’: new study unpacks assumptions about online news",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/you-can-fake-anything-nowadays-new-study-unpacks-assumptions-about-online-news-297503",
-     "published": "2026-11-29T19:09:07Z",
-     "summary": "",
-     "stale": false,
-     "author": "T.J. Thomson, Associate Professor of Visual Communication & Digital Media, RMIT University"
-    },
-    {
      "title": "NZ study: why people with borderline personality disorder face higher risk of death",
      "source": "The Conversation",
      "feed": "tc-nz",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Otis Williams, Medical Researcher, Department of Psychological Medicine, University of Otago"
-    },
-    {
-     "title": "What gift does your dog really want for Christmas?",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/what-gift-does-your-dog-really-want-for-christmas-296228",
-     "published": "2026-11-29T14:42:57Z",
-     "summary": "",
-     "stale": false,
-     "author": "Andrea V. Breen, Associate Professor, Family Relations and Human Development, University of Guelph"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -913,6 +913,18 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Your say: week beginning November 30",
+   "published": "2026-11-29 21:14 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Renters’ odds of having a mental disorder are 45% higher than homeowners’ – new study",
+   "published": "2026-11-29 20:30 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "The soil gives us food, clothing and clean air. But no international treaty protects it",
    "published": "2026-11-29 19:14 UTC"
   },
@@ -925,20 +937,8 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "‘You can fake anything nowadays’: new study unpacks assumptions about online news",
-   "published": "2026-11-29 19:09 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
    "title": "NZ study: why people with borderline personality disorder face higher risk of death",
    "published": "2026-11-29 17:41 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "What gift does your dog really want for Christmas?",
-   "published": "2026-11-29 14:42 UTC"
   },
   {
    "region": "Oceania",
