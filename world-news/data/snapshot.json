@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-29T07:01:23Z",
+ "generatedAt": "2026-11-29T08:01:26Z",
  "regions": [
   {
    "key": "europe",
@@ -177,14 +177,24 @@
    "stale": false,
    "items": [
     {
-     "title": "Lutte contre le paludisme : le climat et les coupes budgétaires menacent les progrès en Afrique australe",
+     "title": "Why local government elections matter and why national politicians fear them: lessons from Angola",
      "source": "The Conversation",
      "feed": "tc-africa",
-     "link": "https://theconversation.com/lutte-contre-le-paludisme-le-climat-et-les-coupes-budgetaires-menacent-les-progres-en-afrique-australe-297533",
-     "published": "2026-11-27T10:40:20Z",
+     "link": "https://theconversation.com/why-local-government-elections-matter-and-why-national-politicians-fear-them-lessons-from-angola-295984",
+     "published": "2026-11-29T06:30:03Z",
      "summary": "",
      "stale": false,
-     "author": "Jaishree Raman, Principal Medical Scientist and Head of Laboratory for Antimalarial Resistance Monitoring and Malaria Operational Research, National Institute…"
+     "author": "Sylvia Croese, Assistant Professor, University of California, Irvine"
+    },
+    {
+     "title": "Nigeria’s 2027 elections: why an independent election body matters when campaigns turn ugly",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/nigerias-2027-elections-why-an-independent-election-body-matters-when-campaigns-turn-ugly-294830",
+     "published": "2026-11-29T06:29:42Z",
+     "summary": "",
+     "stale": false,
+     "author": "Kelechi Amakoh, Visiting Assistant Professor, University of Tampa; Michigan State University"
     },
     {
      "title": "Who speaks for the voiceless in Tanzania?",
@@ -195,16 +205,6 @@
      "summary": "\"The law guarantees freedom of expression, but people who criticize the government face arrest, intimidation, and, in some cases, alleged abduction.\"",
      "stale": false,
      "author": "Zita Zage"
-    },
-    {
-     "title": "A new fossil from South Africa offers clues to how giant plant-eating dinosaurs evolved",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/a-new-fossil-from-south-africa-offers-clues-to-how-giant-plant-eating-dinosaurs-evolved-297204",
-     "published": "2026-11-26T13:43:22Z",
-     "summary": "",
-     "stale": false,
-     "author": "Atashni Moopen, PhD candidate, University of the Witwatersrand"
     },
     {
      "title": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
@@ -769,20 +769,20 @@
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Lutte contre le paludisme : le climat et les coupes budgétaires menacent les progrès en Afrique australe",
-   "published": "2026-11-27 10:40 UTC"
+   "title": "Why local government elections matter and why national politicians fear them: lessons from Angola",
+   "published": "2026-11-29 06:30 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "The Conversation",
+   "title": "Nigeria’s 2027 elections: why an independent election body matters when campaigns turn ugly",
+   "published": "2026-11-29 06:29 UTC"
   },
   {
    "region": "Africa",
    "source": "Global Voices",
    "title": "Who speaks for the voiceless in Tanzania?",
    "published": "2026-11-27 07:54 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "A new fossil from South Africa offers clues to how giant plant-eating dinosaurs evolved",
-   "published": "2026-11-26 13:43 UTC"
   },
   {
    "region": "Africa",
