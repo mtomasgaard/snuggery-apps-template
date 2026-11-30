@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-30T07:01:32Z",
+ "generatedAt": "2026-11-30T08:01:33Z",
  "regions": [
   {
    "key": "europe",
@@ -344,6 +344,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Netflix to debut first Pakistani original series amid a silent ban in India",
+     "source": "Global Voices",
+     "feed": "gv-south-asia",
+     "link": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india/",
+     "published": "2026-11-30T07:46:06Z",
+     "summary": "Netflix’s first Urdu-language series faces an uncertain India release amid political pressure, boycott calls and a wider debate over the place of Pakistani artists and culture.",
+     "stale": false,
+     "author": "Rai M Azlan"
+    },
+    {
      "title": "Indonesia’s Mama Aleta: Don’t wait for permission to protect Mother Nature",
      "source": "Global Voices",
      "feed": "gv-east-asia",
@@ -410,16 +420,6 @@
      "summary": "The prevalence of online hate speech is to a large extent related to a lack of effective domestic legislation and human rights education.",
      "stale": false,
      "author": "Jo Carter"
-    },
-    {
-     "title": "The dreamer who wants the world to read Nepali literature",
-     "source": "Global Voices",
-     "feed": "gv-south-asia",
-     "link": "https://globalvoices.org/2026/11/09/the-dreamer-who-wants-the-world-to-read-nepali-literature/",
-     "published": "2026-11-09T05:00:27Z",
-     "summary": "Rishi Ram Adhikari, founder of Kitab Yatra and Kitab Jatra Festival, discusses his mission to promote Nepali literature globally, build libraries and connect readers across borders through cultural exchange.",
-     "stale": false,
-     "author": "Sangita Swechcha"
     }
    ]
   },
@@ -865,6 +865,12 @@
   {
    "region": "Asia",
    "source": "Global Voices",
+   "title": "Netflix to debut first Pakistani original series amid a silent ban in India",
+   "published": "2026-11-30 07:46 UTC"
+  },
+  {
+   "region": "Asia",
+   "source": "Global Voices",
    "title": "Indonesia’s Mama Aleta: Don’t wait for permission to protect Mother Nature",
    "published": "2026-11-28 08:32 UTC"
   },
@@ -903,12 +909,6 @@
    "source": "Global Voices",
    "title": "Why Japan’s anti-hate measures fall short",
    "published": "2026-11-20 00:00 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "Global Voices",
-   "title": "The dreamer who wants the world to read Nepali literature",
-   "published": "2026-11-09 05:00 UTC"
   },
   {
    "region": "Oceania",
