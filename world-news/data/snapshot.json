@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-30T06:01:31Z",
+ "generatedAt": "2026-11-30T07:01:32Z",
  "regions": [
   {
    "key": "europe",
@@ -429,24 +429,34 @@
    "stale": false,
    "items": [
     {
-     "title": "Former Philippine President Rodrigo Duterte goes on trial at the ICC – this is why the case is so important",
+     "title": "View from The Hill: No pressure, Jim, but the budget update just became a tougher test",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/former-philippine-president-rodrigo-duterte-goes-on-trial-at-the-icc-this-is-why-the-case-is-so-important-296289",
-     "published": "2026-11-30T02:42:17Z",
+     "link": "https://theconversation.com/view-from-the-hill-no-pressure-jim-but-the-budget-update-just-became-a-tougher-test-296265",
+     "published": "2026-11-30T06:19:40Z",
      "summary": "",
      "stale": false,
-     "author": "Melanie O'Brien, Professor of International Law, The University of Western Australia"
+     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
     },
     {
-     "title": "Do we really need to drink two litres of water a day?",
+     "title": "Labor’s primary vote at Victorian election was its lowest since 1902",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/do-we-really-need-to-drink-two-litres-of-water-a-day-292358",
-     "published": "2026-11-30T01:30:51Z",
+     "link": "https://theconversation.com/labors-primary-vote-at-victorian-election-was-its-lowest-since-1902-297823",
+     "published": "2026-11-30T06:11:30Z",
      "summary": "",
      "stale": false,
-     "author": "Emma Beckett, Senior Lecturer, Nutrition and Food Science, Australian Catholic University"
+     "author": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne"
+    },
+    {
+     "title": "While attention was on One Nation, the Greens had a historic result in Victoria – and may yet be the opposition",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/while-attention-was-on-one-nation-the-greens-had-a-historic-result-in-victoria-and-may-yet-be-the-opposition-297827",
+     "published": "2026-11-30T05:43:50Z",
+     "summary": "",
+     "stale": false,
+     "author": "Phoebe Hayman, PhD Candidate and Casual Academic in Politics, La Trobe University"
     },
     {
      "title": "All Blacks’ bruising season: are players paying the price of commercial demands?",
@@ -457,16 +467,6 @@
      "summary": "",
      "stale": false,
      "author": "Hoani Smith, Lecturer in Sport Management and Sport Science, Lincoln University, New Zealand; University of Southern Queensland"
-    },
-    {
-     "title": "Overcrowding, overserving, understaffing: live music punters on venues and sexual safety",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/overcrowding-overserving-understaffing-live-music-punters-on-venues-and-sexual-safety-295973",
-     "published": "2026-11-30T00:36:25Z",
-     "summary": "",
-     "stale": false,
-     "author": "Gabriel Caluzzi, Research Fellow, Centre for Alcohol Policy Research, La Trobe University"
     },
     {
      "title": "The soil gives us food, clothing and clean air. But no international treaty protects it",
@@ -913,26 +913,26 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Former Philippine President Rodrigo Duterte goes on trial at the ICC – this is why the case is so important",
-   "published": "2026-11-30 02:42 UTC"
+   "title": "View from The Hill: No pressure, Jim, but the budget update just became a tougher test",
+   "published": "2026-11-30 06:19 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Do we really need to drink two litres of water a day?",
-   "published": "2026-11-30 01:30 UTC"
+   "title": "Labor’s primary vote at Victorian election was its lowest since 1902",
+   "published": "2026-11-30 06:11 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "While attention was on One Nation, the Greens had a historic result in Victoria – and may yet be the opposition",
+   "published": "2026-11-30 05:43 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
    "title": "All Blacks’ bruising season: are players paying the price of commercial demands?",
    "published": "2026-11-30 01:08 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Overcrowding, overserving, understaffing: live music punters on venues and sexual safety",
-   "published": "2026-11-30 00:36 UTC"
   },
   {
    "region": "Oceania",
