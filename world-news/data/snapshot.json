@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-30T20:01:25Z",
+ "generatedAt": "2026-11-30T21:01:38Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "How to save the Congo Basin’s tropical forests from the wildfire fate of the Amazon",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/how-to-save-the-congo-basins-tropical-forests-from-the-wildfire-fate-of-the-amazon-297532",
+     "published": "2026-11-30T20:02:08Z",
+     "summary": "",
+     "stale": false,
+     "author": "Hannah Stouter, Ph.D. Candidate in Ecology and Evolutionary Biology, University of California, Los Angeles"
+    },
+    {
      "title": "Venezuela’s transition journey: A narrative on the crucial role of the judiciary",
      "source": "Global Voices",
      "feed": "gv-latin-america",
@@ -111,16 +121,6 @@
      "summary": "",
      "stale": false,
      "author": "Jason Wollschleger, Professor of Sociology, Whitworth University"
-    },
-    {
-     "title": "Why grid-scale battery storage locations explode and burn",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/why-grid-scale-battery-storage-locations-explode-and-burn-295696",
-     "published": "2026-11-30T13:37:33Z",
-     "summary": "",
-     "stale": false,
-     "author": "Najmedin Meshkati, Professor of Engineering and International Relations, University of Southern California"
     },
     {
      "title": "Colombia: Guterres urges renewed commitment to landmark peace deal",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Balance of power: why Qiulae Wong’s golden opportunity also carries real risk",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/balance-of-power-why-qiulae-wongs-golden-opportunity-also-carries-real-risk-297729",
+     "published": "2026-11-30T20:52:08Z",
+     "summary": "",
+     "stale": false,
+     "author": "Richard Shaw, Professor of Politics, Te Kunenga ki Pūrehuroa – Massey University"
+    },
+    {
      "title": "Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Julia Scott, Public Health and Sexual Health Physician, PhD Candidate, University of Auckland, Waipapa Taumata Rau"
-    },
-    {
-     "title": "Spain election: Europe’s left-wing holdout lurches to the right",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/spain-election-europes-left-wing-holdout-lurches-to-the-right-296983",
-     "published": "2026-11-30T12:33:47Z",
-     "summary": "",
-     "stale": false,
-     "author": "Asbel Bohigues, Profesor de Ciencia Política, Universitat de València"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -720,6 +720,12 @@
   },
   {
    "region": "Americas",
+   "source": "The Conversation",
+   "title": "How to save the Congo Basin’s tropical forests from the wildfire fate of the Amazon",
+   "published": "2026-11-30 20:02 UTC"
+  },
+  {
+   "region": "Americas",
    "source": "Global Voices",
    "title": "Venezuela’s transition journey: A narrative on the crucial role of the judiciary",
    "published": "2026-11-30 18:57 UTC"
@@ -728,12 +734,6 @@
    "region": "Americas",
    "source": "The Conversation",
    "title": "US churches are closing at record rates. Some congregations are choosing a ‘good death’",
-   "published": "2026-11-30 13:37 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "The Conversation",
-   "title": "Why grid-scale battery storage locations explode and burn",
    "published": "2026-11-30 13:37 UTC"
   },
   {
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Balance of power: why Qiulae Wong’s golden opportunity also carries real risk",
+   "published": "2026-11-30 20:52 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h",
    "published": "2026-11-30 19:11 UTC"
   },
@@ -933,12 +939,6 @@
    "source": "The Conversation",
    "title": "NZ is closer to ending HIV transmission. What will it take to get there?",
    "published": "2026-11-30 18:13 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Spain election: Europe’s left-wing holdout lurches to the right",
-   "published": "2026-11-30 12:33 UTC"
   },
   {
    "region": "Oceania",
