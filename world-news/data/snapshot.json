@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-30T13:01:32Z",
+ "generatedAt": "2026-11-30T14:01:41Z",
  "regions": [
   {
    "key": "europe",
@@ -93,24 +93,24 @@
    "stale": false,
    "items": [
     {
-     "title": "Ancient Cahokia was transformed amid droughts and flooding – climate change is reshaping modern communities in similar ways",
+     "title": "US churches are closing at record rates. Some congregations are choosing a ‘good death’",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/ancient-cahokia-was-transformed-amid-droughts-and-flooding-climate-change-is-reshaping-modern-communities-in-similar-ways-294435",
-     "published": "2026-11-25T13:39:48Z",
+     "link": "https://theconversation.com/us-churches-are-closing-at-record-rates-some-congregations-are-choosing-a-good-death-293649",
+     "published": "2026-11-30T13:37:47Z",
      "summary": "",
      "stale": false,
-     "author": "AJ White, Assistant Professor of Anthropology, Indiana University"
+     "author": "Jason Wollschleger, Professor of Sociology, Whitworth University"
     },
     {
-     "title": "Sewing an infinity of phalluses – how Japanese artist Yayoi Kusama confronted the male-dominated art world by mocking it",
+     "title": "Why grid-scale battery storage locations explode and burn",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/sewing-an-infinity-of-phalluses-how-japanese-artist-yayoi-kusama-confronted-the-male-dominated-art-world-by-mocking-it-290804",
-     "published": "2026-11-25T13:39:13Z",
+     "link": "https://theconversation.com/why-grid-scale-battery-storage-locations-explode-and-burn-295696",
+     "published": "2026-11-30T13:37:33Z",
      "summary": "",
      "stale": false,
-     "author": "Midori Yamamura, Associate Professor of Art History, City University of New York"
+     "author": "Najmedin Meshkati, Professor of Engineering and International Relations, University of Southern California"
     },
     {
      "title": "Colombia: Guterres urges renewed commitment to landmark peace deal",
@@ -261,6 +261,15 @@
    "stale": false,
    "items": [
     {
+     "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/11/1168898",
+     "published": "2026-11-30T12:00:00Z",
+     "summary": "The UN World Food Programme (WFP) is ramping up emergency food and nutrition assistance in three governorates in southern Yemen as escalating conflict drives up hunger and displacement, it said on Monday.",
+     "stale": false
+    },
+    {
      "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
      "source": "UN News",
      "feed": "un-middle-east",
@@ -285,15 +294,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/11/1168875",
      "published": "2026-11-25T12:00:00Z",
      "summary": "For women in Gaza who lost their husbands in the war, providing for a family no longer means just putting food on the table. Now it also means finding shelter, hauling water and keeping children in school – all from a…",
-     "stale": false
-    },
-    {
-     "title": "Yemen war: Emergency aid chief calls for access to war-hit communities",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/11/1168872",
-     "published": "2026-11-25T12:00:00Z",
-     "summary": "The UN’s top aid official, Tom Fletcher, arrived in Yemen on Wednesday warning that the war there is preventing families from accessing the food and medicine they need to survive, particularly those in Taiz City.",
      "stale": false
     },
     {
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Ancient Cahokia was transformed amid droughts and flooding – climate change is reshaping modern communities in similar ways",
-   "published": "2026-11-25 13:39 UTC"
+   "title": "US churches are closing at record rates. Some congregations are choosing a ‘good death’",
+   "published": "2026-11-30 13:37 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Sewing an infinity of phalluses – how Japanese artist Yayoi Kusama confronted the male-dominated art world by mocking it",
-   "published": "2026-11-25 13:39 UTC"
+   "title": "Why grid-scale battery storage locations explode and burn",
+   "published": "2026-11-30 13:37 UTC"
   },
   {
    "region": "Americas",
@@ -817,6 +817,12 @@
   {
    "region": "Middle East",
    "source": "UN News",
+   "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
+   "published": "2026-11-30 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
+   "source": "UN News",
    "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
    "published": "2026-11-29 12:00 UTC"
   },
@@ -830,12 +836,6 @@
    "region": "Middle East",
    "source": "UN News",
    "title": "Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’",
-   "published": "2026-11-25 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Yemen war: Emergency aid chief calls for access to war-hit communities",
    "published": "2026-11-25 12:00 UTC"
   },
   {
