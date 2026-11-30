@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-30T11:01:34Z",
+ "generatedAt": "2026-11-30T12:01:33Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Élection présidentielle en Gambie : qui sont les candidats et quels sont les enjeux du scrutin ?",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/election-presidentielle-en-gambie-qui-sont-les-candidats-et-quels-sont-les-enjeux-du-scrutin-297784",
+     "published": "2026-11-30T11:27:24Z",
+     "summary": "",
+     "stale": false,
+     "author": "Alieu B. Sanneh, Assistant Professor, Central Methodist University"
+    },
+    {
      "title": "Justice reforms advance in courts, but stall at the top in Senegal",
      "source": "Global Voices",
      "feed": "gv-africa",
@@ -195,16 +205,6 @@
      "summary": "",
      "stale": false,
      "author": "Sylvia Croese, Assistant Professor, University of California, Irvine"
-    },
-    {
-     "title": "Nigeria’s 2027 elections: why an independent election body matters when campaigns turn ugly",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/nigerias-2027-elections-why-an-independent-election-body-matters-when-campaigns-turn-ugly-294830",
-     "published": "2026-11-29T06:29:42Z",
-     "summary": "",
-     "stale": false,
-     "author": "Kelechi Amakoh, Visiting Assistant Professor, University of Tampa; Michigan State University"
     },
     {
      "title": "Who speaks for the voiceless in Tanzania?",
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "The Conversation",
+   "title": "Élection présidentielle en Gambie : qui sont les candidats et quels sont les enjeux du scrutin ?",
+   "published": "2026-11-30 11:27 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "Global Voices",
    "title": "Justice reforms advance in courts, but stall at the top in Senegal",
    "published": "2026-11-29 08:44 UTC"
@@ -777,12 +783,6 @@
    "source": "The Conversation",
    "title": "Why local government elections matter and why national politicians fear them: lessons from Angola",
    "published": "2026-11-29 06:30 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "Nigeria’s 2027 elections: why an independent election body matters when campaigns turn ugly",
-   "published": "2026-11-29 06:29 UTC"
   },
   {
    "region": "Africa",
