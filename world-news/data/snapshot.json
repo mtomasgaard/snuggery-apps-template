@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-30T14:01:41Z",
+ "generatedAt": "2026-11-30T15:01:49Z",
  "regions": [
   {
    "key": "europe",
@@ -13,7 +13,7 @@
      "feed": "un-europe",
      "link": "https://news.un.org/feed/view/en/story/2026/11/1168897",
      "published": "2026-11-30T12:00:00Z",
-     "summary": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Friday.",
+     "summary": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Monday.",
      "stale": false
     },
     {
@@ -177,14 +177,24 @@
    "stale": false,
    "items": [
     {
-     "title": "Élection présidentielle en Gambie : qui sont les candidats et quels sont les enjeux du scrutin ?",
+     "title": "Reliable electricity reduces deaths in health facilities: DRC study shows how much is enough to save lives",
      "source": "The Conversation",
      "feed": "tc-africa",
-     "link": "https://theconversation.com/election-presidentielle-en-gambie-qui-sont-les-candidats-et-quels-sont-les-enjeux-du-scrutin-297784",
-     "published": "2026-11-30T11:27:24Z",
+     "link": "https://theconversation.com/reliable-electricity-reduces-deaths-in-health-facilities-drc-study-shows-how-much-is-enough-to-save-lives-292961",
+     "published": "2026-11-30T13:30:32Z",
      "summary": "",
      "stale": false,
-     "author": "Alieu B. Sanneh, Assistant Professor, Central Methodist University"
+     "author": "Ryan McCord, Postdoctoral associate, Duke University"
+    },
+    {
+     "title": "Ending AIDS by 2030: five essential reads on Africa’s progress and challenges",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/ending-aids-by-2030-five-essential-reads-on-africas-progress-and-challenges-297864",
+     "published": "2026-11-30T13:29:49Z",
+     "summary": "",
+     "stale": false,
+     "author": "Adejuwon Soyinka, Regional Editor West Africa, The Conversation"
     },
     {
      "title": "Justice reforms advance in courts, but stall at the top in Senegal",
@@ -195,16 +205,6 @@
      "summary": "Two and a half years after Bassirou Diomaye Faye took power in Senegal, judicial reforms have come to a standstill at the highest levels of government.",
      "stale": false,
      "author": "Laura"
-    },
-    {
-     "title": "Why local government elections matter and why national politicians fear them: lessons from Angola",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/why-local-government-elections-matter-and-why-national-politicians-fear-them-lessons-from-angola-295984",
-     "published": "2026-11-29T06:30:03Z",
-     "summary": "",
-     "stale": false,
-     "author": "Sylvia Croese, Assistant Professor, University of California, Irvine"
     },
     {
      "title": "Who speaks for the voiceless in Tanzania?",
@@ -769,20 +769,20 @@
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Élection présidentielle en Gambie : qui sont les candidats et quels sont les enjeux du scrutin ?",
-   "published": "2026-11-30 11:27 UTC"
+   "title": "Reliable electricity reduces deaths in health facilities: DRC study shows how much is enough to save lives",
+   "published": "2026-11-30 13:30 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "The Conversation",
+   "title": "Ending AIDS by 2030: five essential reads on Africa’s progress and challenges",
+   "published": "2026-11-30 13:29 UTC"
   },
   {
    "region": "Africa",
    "source": "Global Voices",
    "title": "Justice reforms advance in courts, but stall at the top in Senegal",
    "published": "2026-11-29 08:44 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "Why local government elections matter and why national politicians fear them: lessons from Angola",
-   "published": "2026-11-29 06:30 UTC"
   },
   {
    "region": "Africa",
