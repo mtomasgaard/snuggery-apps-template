@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-30T00:01:28Z",
+ "generatedAt": "2026-11-30T01:01:22Z",
  "regions": [
   {
    "key": "europe",
@@ -429,24 +429,34 @@
    "stale": false,
    "items": [
     {
-     "title": "Your say: week beginning November 30",
+     "title": "The Strangers: an animal consoles a grieving author in this gloriously odd mix of memoir and fiction",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/your-say-week-beginning-november-30-297810",
-     "published": "2026-11-29T21:14:25Z",
+     "link": "https://theconversation.com/the-strangers-an-animal-consoles-a-grieving-author-in-this-gloriously-odd-mix-of-memoir-and-fiction-294242",
+     "published": "2026-11-30T00:13:47Z",
      "summary": "",
      "stale": false,
-     "author": "Judy Ingham, Newsletter Producer, The Conversation"
+     "author": "Joanne Anderton, Assistant Researcher, School of Languages and Culture, The University of Queensland"
     },
     {
-     "title": "Renters’ odds of having a mental disorder are 45% higher than homeowners’ – new study",
+     "title": "Lead levels in the blood of Port Pirie’s children are rising once again",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/renters-odds-of-having-a-mental-disorder-are-45-higher-than-homeowners-new-study-296159",
-     "published": "2026-11-29T20:30:59Z",
+     "link": "https://theconversation.com/lead-levels-in-the-blood-of-port-piries-children-are-rising-once-again-297154",
+     "published": "2026-11-30T00:07:39Z",
      "summary": "",
      "stale": false,
-     "author": "Marlee Bower, Senior Research Fellow, Matilda Centre for Research in Mental Health and Substance Use, University of Sydney"
+     "author": "Edward D. Burton, Professor of Environmental Geochemistry and Mineralogy, Southern Cross University"
+    },
+    {
+     "title": "Should we have our own ‘big tech’ alternatives? What Australia can learn from Europe’s successes",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/should-we-have-our-own-big-tech-alternatives-what-australia-can-learn-from-europes-successes-297387",
+     "published": "2026-11-29T23:58:36Z",
+     "summary": "",
+     "stale": false,
+     "author": "Sarah Webber, Researcher in Human-Computer Interaction; Associate Director of Melbourne Climate Futures, The University of Melbourne"
     },
     {
      "title": "The soil gives us food, clothing and clean air. But no international treaty protects it",
@@ -457,16 +467,6 @@
      "summary": "",
      "stale": false,
      "author": "Quentin Styc, Postdoctoral Research Associate, Digital Soil Mapping and Soil Security, University of Sydney"
-    },
-    {
-     "title": "What happens when one rogue kid tells other children the truth about Santa",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/what-happens-when-one-rogue-kid-tells-other-children-the-truth-about-santa-297651",
-     "published": "2026-11-29T19:14:08Z",
-     "summary": "",
-     "stale": false,
-     "author": "Gretchen Geng, Professor in Innovative Education Futures, Flinders University"
     },
     {
      "title": "NZ study: why people with borderline personality disorder face higher risk of death",
@@ -913,25 +913,25 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Your say: week beginning November 30",
-   "published": "2026-11-29 21:14 UTC"
+   "title": "The Strangers: an animal consoles a grieving author in this gloriously odd mix of memoir and fiction",
+   "published": "2026-11-30 00:13 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Renters’ odds of having a mental disorder are 45% higher than homeowners’ – new study",
-   "published": "2026-11-29 20:30 UTC"
+   "title": "Lead levels in the blood of Port Pirie’s children are rising once again",
+   "published": "2026-11-30 00:07 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Should we have our own ‘big tech’ alternatives? What Australia can learn from Europe’s successes",
+   "published": "2026-11-29 23:58 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
    "title": "The soil gives us food, clothing and clean air. But no international treaty protects it",
-   "published": "2026-11-29 19:14 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "What happens when one rogue kid tells other children the truth about Santa",
    "published": "2026-11-29 19:14 UTC"
   },
   {
