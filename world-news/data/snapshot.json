@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-30T12:01:33Z",
+ "generatedAt": "2026-11-30T13:01:32Z",
  "regions": [
   {
    "key": "europe",
@@ -8,21 +8,21 @@
    "stale": false,
    "items": [
     {
+     "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+     "source": "UN News",
+     "feed": "un-europe",
+     "link": "https://news.un.org/feed/view/en/story/2026/11/1168897",
+     "published": "2026-11-30T12:00:00Z",
+     "summary": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Friday.",
+     "stale": false
+    },
+    {
      "title": "Security Council LIVE: Winter attacks on Ukraine's power grid and Black Sea shipping threaten lives and global food supplies",
      "source": "UN News",
      "feed": "un-europe",
      "link": "https://news.un.org/feed/view/en/story/2026/11/1168859",
      "published": "2026-11-23T12:00:00Z",
      "summary": "As winter sets in, the Security Council held a high stakes meeting Monday to discuss how Russian attacks on Ukraine's energy grid are leaving civilians without heat, power and water. It will also look at how strikes on…",
-     "stale": false
-    },
-    {
-     "title": "Shattered playgrounds and freezing classrooms: Inside Ukraine’s deadliest year for children",
-     "source": "UN News",
-     "feed": "un-europe",
-     "link": "https://news.un.org/feed/view/en/story/2026/11/1168847",
-     "published": "2026-11-20T12:00:00Z",
-     "summary": "Amid the ruins of a twice-bombed Kyiv kindergarten as a day-long power cut continued, the UN Children’s Fund (UNICEF) on Friday highlighted the dangers to youngsters enduring another brutal winter in Ukraine, as child…",
      "stale": false
     },
     {
@@ -673,14 +673,14 @@
   {
    "region": "Europe",
    "source": "UN News",
-   "title": "Security Council LIVE: Winter attacks on Ukraine's power grid and Black Sea shipping threaten lives and global food supplies",
-   "published": "2026-11-23 12:00 UTC"
+   "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+   "published": "2026-11-30 12:00 UTC"
   },
   {
    "region": "Europe",
    "source": "UN News",
-   "title": "Shattered playgrounds and freezing classrooms: Inside Ukraine’s deadliest year for children",
-   "published": "2026-11-20 12:00 UTC"
+   "title": "Security Council LIVE: Winter attacks on Ukraine's power grid and Black Sea shipping threaten lives and global food supplies",
+   "published": "2026-11-23 12:00 UTC"
   },
   {
    "region": "Europe",
