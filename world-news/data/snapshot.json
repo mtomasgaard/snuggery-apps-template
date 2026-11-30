@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-30T03:01:37Z",
+ "generatedAt": "2026-11-30T04:01:27Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Former Philippine President Rodrigo Duterte goes on trial at the ICC – this is why the case is so important",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/former-philippine-president-rodrigo-duterte-goes-on-trial-at-the-icc-this-is-why-the-case-is-so-important-296289",
+     "published": "2026-11-30T02:42:17Z",
+     "summary": "",
+     "stale": false,
+     "author": "Melanie O'Brien, Professor of International Law, The University of Western Australia"
+    },
+    {
      "title": "Do we really need to drink two litres of water a day?",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -457,16 +467,6 @@
      "summary": "",
      "stale": false,
      "author": "Gabriel Caluzzi, Research Fellow, Centre for Alcohol Policy Research, La Trobe University"
-    },
-    {
-     "title": "The Strangers: an animal consoles a grieving author in this gloriously odd mix of memoir and fiction",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/the-strangers-an-animal-consoles-a-grieving-author-in-this-gloriously-odd-mix-of-memoir-and-fiction-294242",
-     "published": "2026-11-30T00:13:47Z",
-     "summary": "",
-     "stale": false,
-     "author": "Joanne Anderton, Assistant Researcher, School of Languages and Culture, The University of Queensland"
     },
     {
      "title": "The soil gives us food, clothing and clean air. But no international treaty protects it",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Former Philippine President Rodrigo Duterte goes on trial at the ICC – this is why the case is so important",
+   "published": "2026-11-30 02:42 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Do we really need to drink two litres of water a day?",
    "published": "2026-11-30 01:30 UTC"
   },
@@ -927,12 +933,6 @@
    "source": "The Conversation",
    "title": "Overcrowding, overserving, understaffing: live music punters on venues and sexual safety",
    "published": "2026-11-30 00:36 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "The Strangers: an animal consoles a grieving author in this gloriously odd mix of memoir and fiction",
-   "published": "2026-11-30 00:13 UTC"
   },
   {
    "region": "Oceania",
