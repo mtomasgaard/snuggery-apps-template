@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-30T23:01:39Z",
+ "generatedAt": "2026-12-01T00:01:39Z",
  "regions": [
   {
    "key": "europe",
@@ -429,9 +429,19 @@
    "stale": false,
    "items": [
     {
-     "title": "Balance of power: why Qiulae Wong’s golden opportunity also carries real risk",
+     "title": "Can we really trust anyone involved in You Can See Everything, in front of or behind the camera?",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/can-we-really-trust-anyone-involved-in-you-can-see-everything-in-front-of-or-behind-the-camera-297744",
+     "published": "2026-11-30T23:22:58Z",
+     "summary": "",
+     "stale": false,
+     "author": "Kim Munro, Senior Lecturer, Film & Television, Adelaide University"
+    },
+    {
+     "title": "Balance of power: why Qiulae Wong’s golden opportunity also carries real risk",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/balance-of-power-why-qiulae-wongs-golden-opportunity-also-carries-real-risk-297729",
      "published": "2026-11-30T20:52:08Z",
      "summary": "",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Julia Scott, Public Health and Sexual Health Physician, PhD Candidate, University of Auckland, Waipapa Taumata Rau"
-    },
-    {
-     "title": "Spain election: Europe’s left-wing holdout lurches to the right",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/spain-election-europes-left-wing-holdout-lurches-to-the-right-296983",
-     "published": "2026-11-30T12:33:47Z",
-     "summary": "",
-     "stale": false,
-     "author": "Asbel Bohigues, Profesor de Ciencia Política, Universitat de València"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Can we really trust anyone involved in You Can See Everything, in front of or behind the camera?",
+   "published": "2026-11-30 23:22 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Balance of power: why Qiulae Wong’s golden opportunity also carries real risk",
    "published": "2026-11-30 20:52 UTC"
   },
@@ -933,12 +939,6 @@
    "source": "The Conversation",
    "title": "NZ is closer to ending HIV transmission. What will it take to get there?",
    "published": "2026-11-30 18:13 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Spain election: Europe’s left-wing holdout lurches to the right",
-   "published": "2026-11-30 12:33 UTC"
   },
   {
    "region": "Oceania",
