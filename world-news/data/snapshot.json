@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-01T14:01:29Z",
+ "generatedAt": "2026-12-01T15:01:34Z",
  "regions": [
   {
    "key": "europe",
@@ -177,24 +177,24 @@
    "stale": false,
    "items": [
     {
-     "title": "Is Africa’s homegrown rice less competitive than what’s imported?",
+     "title": "Biogas from farm waste can offer clean energy and organic fertiliser – building a value chain in rural South Africa",
      "source": "The Conversation",
      "feed": "tc-africa",
-     "link": "https://theconversation.com/is-africas-homegrown-rice-less-competitive-than-whats-imported-290917",
-     "published": "2026-12-01T12:02:31Z",
+     "link": "https://theconversation.com/biogas-from-farm-waste-can-offer-clean-energy-and-organic-fertiliser-building-a-value-chain-in-rural-south-africa-293905",
+     "published": "2026-12-01T14:25:32Z",
      "summary": "",
      "stale": false,
-     "author": "Pape Abdoulaye Seck, chercheur, Académie nationale des sciences et techniques du Sénégal (ANSTS)"
+     "author": "Thilivhali Rasimphi, Post-Doctoral Research Fellow, Department of Physics, University of Venda"
     },
     {
-     "title": "Francophonie : quel avenir pour un soft power culturel à l’heure de la recomposition mondiale ?",
+     "title": "Bad men, good policies: why 4 east African dictators were so generous to refugees",
      "source": "The Conversation",
      "feed": "tc-africa",
-     "link": "https://theconversation.com/francophonie-quel-avenir-pour-un-soft-power-culturel-a-lheure-de-la-recomposition-mondiale-297543",
-     "published": "2026-12-01T06:48:20Z",
+     "link": "https://theconversation.com/bad-men-good-policies-why-4-east-african-dictators-were-so-generous-to-refugees-281255",
+     "published": "2026-12-01T14:25:22Z",
      "summary": "",
      "stale": false,
-     "author": "Christophe Premat, Professor, Canadian and Cultural Studies, Stockholm University"
+     "author": "Julia Schweers, Research fellow, European University Institute"
     },
     {
      "title": "Justice reforms advance in courts, but stall at the top in Senegal",
@@ -769,14 +769,14 @@
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Is Africa’s homegrown rice less competitive than what’s imported?",
-   "published": "2026-12-01 12:02 UTC"
+   "title": "Biogas from farm waste can offer clean energy and organic fertiliser – building a value chain in rural South Africa",
+   "published": "2026-12-01 14:25 UTC"
   },
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Francophonie : quel avenir pour un soft power culturel à l’heure de la recomposition mondiale ?",
-   "published": "2026-12-01 06:48 UTC"
+   "title": "Bad men, good policies: why 4 east African dictators were so generous to refugees",
+   "published": "2026-12-01 14:25 UTC"
   },
   {
    "region": "Africa",
