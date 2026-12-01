@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-01T13:01:29Z",
+ "generatedAt": "2026-12-01T14:01:29Z",
  "regions": [
   {
    "key": "europe",
@@ -93,24 +93,34 @@
    "stale": false,
    "items": [
     {
-     "title": "Why the US ranks 17th in human development but 124th in its relationship with nature",
+     "title": "How AI data centers feed on farmland and the nation’s agricultural crisis",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/why-the-us-ranks-17th-in-human-development-but-124th-in-its-relationship-with-nature-297278",
-     "published": "2026-12-01T05:00:27Z",
+     "link": "https://theconversation.com/how-ai-data-centers-feed-on-farmland-and-the-nations-agricultural-crisis-295237",
+     "published": "2026-12-01T13:40:27Z",
      "summary": "",
      "stale": false,
-     "author": "Erle C. Ellis, Professor of Geography and Environmental Systems, University of Maryland, Baltimore County"
+     "author": "Tevis Garrett Graddy-Lovelace, Provost Associate Professor of Environment, Development and Health, American University School of International Service"
     },
     {
-     "title": "How to save the Congo Basin’s tropical forests from the wildfire fate of the Amazon",
+     "title": "AI is writing police reports, but studies find it doesn’t save time and can introduce errors even when officers review them",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/how-to-save-the-congo-basins-tropical-forests-from-the-wildfire-fate-of-the-amazon-297532",
-     "published": "2026-11-30T20:02:08Z",
+     "link": "https://theconversation.com/ai-is-writing-police-reports-but-studies-find-it-doesnt-save-time-and-can-introduce-errors-even-when-officers-review-them-295389",
+     "published": "2026-12-01T13:40:14Z",
      "summary": "",
      "stale": false,
-     "author": "Hannah Stouter, Ph.D. Candidate in Ecology and Evolutionary Biology, University of California, Los Angeles"
+     "author": "Henry F. Fradella, Professor of Criminology and Criminal Justice; Professor of Interdisciplinary Forensics; Affiliate Professor of Law, Arizona State University"
+    },
+    {
+     "title": "COP 31 was a flop — so where do Small Island Developing States go from here?",
+     "source": "Global Voices",
+     "feed": "gv-latin-america",
+     "link": "https://globalvoices.org/2026/12/01/cop-31-was-a-flop-so-where-do-small-island-developing-states-go-from-here/",
+     "published": "2026-12-01T13:25:43Z",
+     "summary": "“For CARICOM [Caribbean Community] countries, given their vulnerabilities, this can’t be the end of the process. But it was important to draw red lines.”",
+     "stale": false,
+     "author": "Emma Lewis"
     },
     {
      "title": "Venezuela’s transition journey: A narrative on the crucial role of the judiciary",
@@ -158,16 +168,6 @@
      "summary": "Despite government shifts, a UN report confirms Venezuela's repressive system remains active, documenting how medical neglect in state custody led to the death of regional leader and politician Alfredo Díaz.",
      "stale": false,
      "author": "Luis Carlos Diaz"
-    },
-    {
-     "title": "Ecuadorian youth unite against neoliberal models and state violence",
-     "source": "Global Voices",
-     "feed": "gv-latin-america",
-     "link": "https://globalvoices.org/2026/11/12/ecuadorian-youth-unite-against-neoliberal-models-and-state-violence/",
-     "published": "2026-11-12T14:00:33Z",
-     "summary": "Thousands of Ecuadorian students have taken to the streets to reject President Noboa’s temporary job plans, demanding permanent solutions for public healthcare, education funding, and rising insecurity.",
-     "stale": false,
-     "author": "Gina Yauri"
     }
    ]
   },
@@ -721,14 +721,20 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Why the US ranks 17th in human development but 124th in its relationship with nature",
-   "published": "2026-12-01 05:00 UTC"
+   "title": "How AI data centers feed on farmland and the nation’s agricultural crisis",
+   "published": "2026-12-01 13:40 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "How to save the Congo Basin’s tropical forests from the wildfire fate of the Amazon",
-   "published": "2026-11-30 20:02 UTC"
+   "title": "AI is writing police reports, but studies find it doesn’t save time and can introduce errors even when officers review them",
+   "published": "2026-12-01 13:40 UTC"
+  },
+  {
+   "region": "Americas",
+   "source": "Global Voices",
+   "title": "COP 31 was a flop — so where do Small Island Developing States go from here?",
+   "published": "2026-12-01 13:25 UTC"
   },
   {
    "region": "Americas",
@@ -759,12 +765,6 @@
    "source": "Global Voices",
    "title": "How medical neglect killed Alfredo Díaz in a Venezuelan cell",
    "published": "2026-11-13 03:00 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "Global Voices",
-   "title": "Ecuadorian youth unite against neoliberal models and state violence",
-   "published": "2026-11-12 14:00 UTC"
   },
   {
    "region": "Africa",
