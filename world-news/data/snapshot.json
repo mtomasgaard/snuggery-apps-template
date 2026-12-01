@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-01T17:01:33Z",
+ "generatedAt": "2026-12-01T18:01:29Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Michael Caine ‘blew the bloody doors off’: charming, complex and very colourful",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/michael-caine-blew-the-bloody-doors-off-charming-complex-and-very-colourful-237466",
+     "published": "2026-12-01T17:43:46Z",
+     "summary": "",
+     "stale": false,
+     "author": "Ben McCann, Associate Professor of French Studies, Adelaide University"
+    },
+    {
      "title": "Ed Husic tells ministers to pull their heads in",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -457,16 +467,6 @@
      "summary": "",
      "stale": false,
      "author": "Julie Deslippe, Associate Professor of Plant Ecology, Te Herenga Waka — Victoria University of Wellington"
-    },
-    {
-     "title": "The new Victorian government has vowed to repeal the First Nations Treaty, but how would this actually work?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/the-new-victorian-government-has-vowed-to-repeal-the-first-nations-treaty-but-how-would-this-actually-work-297832",
-     "published": "2026-12-01T02:09:01Z",
-     "summary": "",
-     "stale": false,
-     "author": "Harry Hobbs, Associate Professor, Faculty of Law and Justice, UNSW"
     },
     {
      "title": "Balance of power: why Qiulae Wong’s golden opportunity also carries real risk",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Michael Caine ‘blew the bloody doors off’: charming, complex and very colourful",
+   "published": "2026-12-01 17:43 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Ed Husic tells ministers to pull their heads in",
    "published": "2026-12-01 06:40 UTC"
   },
@@ -927,12 +933,6 @@
    "source": "The Conversation",
    "title": "Fire in a precious NZ wetland has been contained. What now for its unique ecosystems?",
    "published": "2026-12-01 03:11 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "The new Victorian government has vowed to repeal the First Nations Treaty, but how would this actually work?",
-   "published": "2026-12-01 02:09 UTC"
   },
   {
    "region": "Oceania",
