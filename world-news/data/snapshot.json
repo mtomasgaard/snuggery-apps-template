@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-01T16:01:32Z",
+ "generatedAt": "2026-12-01T17:01:33Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "31% of Americans are volunteering – marking a 24-year high",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/31-of-americans-are-volunteering-marking-a-24-year-high-297345",
+     "published": "2026-12-01T16:04:10Z",
+     "summary": "",
+     "stale": false,
+     "author": "Jennifer Crittenden, Associate Professor of Social Work, University of Maine"
+    },
+    {
      "title": "How AI data centers feed on farmland and the nation’s agricultural crisis",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -103,16 +113,6 @@
      "author": "Tevis Garrett Graddy-Lovelace, Provost Associate Professor of Environment, Development and Health, American University School of International Service"
     },
     {
-     "title": "AI is writing police reports, but studies find it doesn’t save time and can introduce errors even when officers review them",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/ai-is-writing-police-reports-but-studies-find-it-doesnt-save-time-and-can-introduce-errors-even-when-officers-review-them-295389",
-     "published": "2026-12-01T13:40:14Z",
-     "summary": "",
-     "stale": false,
-     "author": "Henry F. Fradella, Professor of Criminology and Criminal Justice; Professor of Interdisciplinary Forensics; Affiliate Professor of Law, Arizona State University"
-    },
-    {
      "title": "COP 31 was a flop — so where do Small Island Developing States go from here?",
      "source": "Global Voices",
      "feed": "gv-latin-america",
@@ -121,6 +121,15 @@
      "summary": "“For CARICOM [Caribbean Community] countries, given their vulnerabilities, this can’t be the end of the process. But it was important to draw red lines.”",
      "stale": false,
      "author": "Emma Lewis"
+    },
+    {
+     "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
+     "source": "UN News",
+     "feed": "un-americas",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168907",
+     "published": "2026-12-01T12:00:00Z",
+     "summary": "Roughly 1.5 million people are internally displaced across Haiti, the highest number ever recorded by the International Organization for Migration (IOM), while more than 283,000 citizens were forcibly returned from…",
+     "stale": false
     },
     {
      "title": "Venezuela’s transition journey: A narrative on the crucial role of the judiciary",
@@ -148,15 +157,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/11/1168856",
      "published": "2026-11-22T12:00:00Z",
      "summary": "Secretary-General António Guterres on Sunday expressed deep disappointment over the collapse of COP31 climate negotiations, using a visit to Barbados to call for stronger action on fossil fuels, climate finance and…",
-     "stale": false
-    },
-    {
-     "title": "Homes abandoned, harvests failing: Haiti’s farmers rebuild amid violence, hunger and El Niño",
-     "source": "UN News",
-     "feed": "un-americas",
-     "link": "https://news.un.org/feed/view/en/story/2026/11/1168834",
-     "published": "2026-11-21T12:00:00Z",
-     "summary": "Years of insecurity, violence perpetrated by murderous armed gangs and economic instability, combined with displacement, poor agricultural performance and climate shocks, have left millions of Haitians struggling to…",
      "stale": false
     },
     {
@@ -261,6 +261,24 @@
    "stale": false,
    "items": [
     {
+     "title": "Search for Syria’s 250,000 missing crucial for peace and stability",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168908",
+     "published": "2026-12-01T12:00:00Z",
+     "summary": "Around 250,000 people are still missing in Syria and determining what happened to them is critical for the country’s progress.",
+     "stale": false
+    },
+    {
+     "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168906",
+     "published": "2026-12-01T12:00:00Z",
+     "summary": "UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to allow displaced Lebanese to return to their homes in the country’s shattered south, alleging that their forced displacement and many other…",
+     "stale": false
+    },
+    {
      "title": "A year after losing hospital coverage, Syrian refugees in Lebanon still struggle for care",
      "source": "Global Voices",
      "feed": "gv-west-asia",
@@ -286,24 +304,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/11/1168896",
      "published": "2026-11-29T12:00:00Z",
      "summary": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza…",
-     "stale": false
-    },
-    {
-     "title": "Türk warns of widening risk of atrocity crimes against Palestinians",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/11/1168879",
-     "published": "2026-11-25T12:00:00Z",
-     "summary": "UN human rights chief Volker Türk on Wednesday warned of a widening risk of further atrocity crimes by Israel against Palestinians, saying violence in the occupied West Bank in recent months has heightened existential…",
-     "stale": false
-    },
-    {
-     "title": "Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/11/1168875",
-     "published": "2026-11-25T12:00:00Z",
-     "summary": "For women in Gaza who lost their husbands in the war, providing for a family no longer means just putting food on the table. Now it also means finding shelter, hauling water and keeping children in school – all from a…",
      "stale": false
     },
     {
@@ -721,13 +721,13 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "How AI data centers feed on farmland and the nation’s agricultural crisis",
-   "published": "2026-12-01 13:40 UTC"
+   "title": "31% of Americans are volunteering – marking a 24-year high",
+   "published": "2026-12-01 16:04 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "AI is writing police reports, but studies find it doesn’t save time and can introduce errors even when officers review them",
+   "title": "How AI data centers feed on farmland and the nation’s agricultural crisis",
    "published": "2026-12-01 13:40 UTC"
   },
   {
@@ -735,6 +735,12 @@
    "source": "Global Voices",
    "title": "COP 31 was a flop — so where do Small Island Developing States go from here?",
    "published": "2026-12-01 13:25 UTC"
+  },
+  {
+   "region": "Americas",
+   "source": "UN News",
+   "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
+   "published": "2026-12-01 12:00 UTC"
   },
   {
    "region": "Americas",
@@ -753,12 +759,6 @@
    "source": "UN News",
    "title": "Guterres laments COP31 outcome, urges climate justice from Barbados",
    "published": "2026-11-22 12:00 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "UN News",
-   "title": "Homes abandoned, harvests failing: Haiti’s farmers rebuild amid violence, hunger and El Niño",
-   "published": "2026-11-21 12:00 UTC"
   },
   {
    "region": "Americas",
@@ -816,6 +816,18 @@
   },
   {
    "region": "Middle East",
+   "source": "UN News",
+   "title": "Search for Syria’s 250,000 missing crucial for peace and stability",
+   "published": "2026-12-01 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
+   "source": "UN News",
+   "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+   "published": "2026-12-01 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
    "source": "Global Voices",
    "title": "A year after losing hospital coverage, Syrian refugees in Lebanon still struggle for care",
    "published": "2026-12-01 05:30 UTC"
@@ -831,18 +843,6 @@
    "source": "UN News",
    "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
    "published": "2026-11-29 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Türk warns of widening risk of atrocity crimes against Palestinians",
-   "published": "2026-11-25 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’",
-   "published": "2026-11-25 12:00 UTC"
   },
   {
    "region": "Middle East",
