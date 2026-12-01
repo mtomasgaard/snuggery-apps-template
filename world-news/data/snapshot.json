@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-01T03:01:25Z",
+ "generatedAt": "2026-12-01T04:01:35Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Fire in a precious NZ wetland has been contained. What now for its unique ecosystems?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/fire-in-a-precious-nz-wetland-has-been-contained-what-now-for-its-unique-ecosystems-297837",
+     "published": "2026-12-01T03:11:12Z",
+     "summary": "",
+     "stale": false,
+     "author": "Julie Deslippe, Associate Professor of Plant Ecology, Te Herenga Waka — Victoria University of Wellington"
+    },
+    {
      "title": "The new Victorian government has vowed to repeal the First Nations Treaty, but how would this actually work?",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Donald Rothwell, Professor of International Law, Australian National University"
-    },
-    {
-     "title": "Your email may be read by an AI agent instead of a human. Should you write for the machine?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/your-email-may-be-read-by-an-ai-agent-instead-of-a-human-should-you-write-for-the-machine-297829",
-     "published": "2026-12-01T00:45:24Z",
-     "summary": "",
-     "stale": false,
-     "author": "Celeste Rodriguez Louro, Associate Professor of Linguistics and Director of Language Lab, The University of Western Australia"
     },
     {
      "title": "Balance of power: why Qiulae Wong’s golden opportunity also carries real risk",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Fire in a precious NZ wetland has been contained. What now for its unique ecosystems?",
+   "published": "2026-12-01 03:11 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "The new Victorian government has vowed to repeal the First Nations Treaty, but how would this actually work?",
    "published": "2026-12-01 02:09 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Trump is trying to dismantle the International Criminal Court. What can the rest of the world do?",
    "published": "2026-12-01 01:21 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Your email may be read by an AI agent instead of a human. Should you write for the machine?",
-   "published": "2026-12-01 00:45 UTC"
   },
   {
    "region": "Oceania",
