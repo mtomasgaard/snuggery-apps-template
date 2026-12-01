@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-01T02:01:39Z",
+ "generatedAt": "2026-12-01T03:01:25Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "The new Victorian government has vowed to repeal the First Nations Treaty, but how would this actually work?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/the-new-victorian-government-has-vowed-to-repeal-the-first-nations-treaty-but-how-would-this-actually-work-297832",
+     "published": "2026-12-01T02:09:01Z",
+     "summary": "",
+     "stale": false,
+     "author": "Harry Hobbs, Associate Professor, Faculty of Law and Justice, UNSW"
+    },
+    {
      "title": "Trump is trying to dismantle the International Criminal Court. What can the rest of the world do?",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Celeste Rodriguez Louro, Associate Professor of Linguistics and Director of Language Lab, The University of Western Australia"
-    },
-    {
-     "title": "Can we really trust anyone involved in You Can See Everything, in front of or behind the camera?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/can-we-really-trust-anyone-involved-in-you-can-see-everything-in-front-of-or-behind-the-camera-297744",
-     "published": "2026-11-30T23:22:58Z",
-     "summary": "",
-     "stale": false,
-     "author": "Kim Munro, Senior Lecturer, Film & Television, Adelaide University"
     },
     {
      "title": "Balance of power: why Qiulae Wong’s golden opportunity also carries real risk",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "The new Victorian government has vowed to repeal the First Nations Treaty, but how would this actually work?",
+   "published": "2026-12-01 02:09 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Trump is trying to dismantle the International Criminal Court. What can the rest of the world do?",
    "published": "2026-12-01 01:21 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Your email may be read by an AI agent instead of a human. Should you write for the machine?",
    "published": "2026-12-01 00:45 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Can we really trust anyone involved in You Can See Everything, in front of or behind the camera?",
-   "published": "2026-11-30 23:22 UTC"
   },
   {
    "region": "Oceania",
