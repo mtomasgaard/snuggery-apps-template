@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-01T12:01:32Z",
+ "generatedAt": "2026-12-01T13:01:29Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Is Africa’s homegrown rice less competitive than what’s imported?",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/is-africas-homegrown-rice-less-competitive-than-whats-imported-290917",
+     "published": "2026-12-01T12:02:31Z",
+     "summary": "",
+     "stale": false,
+     "author": "Pape Abdoulaye Seck, chercheur, Académie nationale des sciences et techniques du Sénégal (ANSTS)"
+    },
+    {
      "title": "Francophonie : quel avenir pour un soft power culturel à l’heure de la recomposition mondiale ?",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -185,16 +195,6 @@
      "summary": "",
      "stale": false,
      "author": "Christophe Premat, Professor, Canadian and Cultural Studies, Stockholm University"
-    },
-    {
-     "title": "Reliable electricity reduces deaths in health facilities: DRC study shows how much is enough to save lives",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/reliable-electricity-reduces-deaths-in-health-facilities-drc-study-shows-how-much-is-enough-to-save-lives-292961",
-     "published": "2026-11-30T13:30:32Z",
-     "summary": "",
-     "stale": false,
-     "author": "Ryan McCord, Postdoctoral associate, Duke University"
     },
     {
      "title": "Justice reforms advance in courts, but stall at the top in Senegal",
@@ -769,14 +769,14 @@
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Francophonie : quel avenir pour un soft power culturel à l’heure de la recomposition mondiale ?",
-   "published": "2026-12-01 06:48 UTC"
+   "title": "Is Africa’s homegrown rice less competitive than what’s imported?",
+   "published": "2026-12-01 12:02 UTC"
   },
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Reliable electricity reduces deaths in health facilities: DRC study shows how much is enough to save lives",
-   "published": "2026-11-30 13:30 UTC"
+   "title": "Francophonie : quel avenir pour un soft power culturel à l’heure de la recomposition mondiale ?",
+   "published": "2026-12-01 06:48 UTC"
   },
   {
    "region": "Africa",
