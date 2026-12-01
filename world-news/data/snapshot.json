@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-01T07:01:26Z",
+ "generatedAt": "2026-12-01T08:01:24Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Francophonie : quel avenir pour un soft power culturel à l’heure de la recomposition mondiale ?",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/francophonie-quel-avenir-pour-un-soft-power-culturel-a-lheure-de-la-recomposition-mondiale-297543",
+     "published": "2026-12-01T06:48:20Z",
+     "summary": "",
+     "stale": false,
+     "author": "Christophe Premat, Professor, Canadian and Cultural Studies, Stockholm University"
+    },
+    {
      "title": "Reliable electricity reduces deaths in health facilities: DRC study shows how much is enough to save lives",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -185,16 +195,6 @@
      "summary": "",
      "stale": false,
      "author": "Ryan McCord, Postdoctoral associate, Duke University"
-    },
-    {
-     "title": "Ending AIDS by 2030: five essential reads on Africa’s progress and challenges",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/ending-aids-by-2030-five-essential-reads-on-africas-progress-and-challenges-297864",
-     "published": "2026-11-30T13:29:49Z",
-     "summary": "",
-     "stale": false,
-     "author": "Adejuwon Soyinka, Regional Editor West Africa, The Conversation"
     },
     {
      "title": "Justice reforms advance in courts, but stall at the top in Senegal",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Ed Husic tells ministers to pull their heads in",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/ed-husic-tells-ministers-to-pull-their-heads-in-297524",
+     "published": "2026-12-01T06:40:37Z",
+     "summary": "",
+     "stale": false,
+     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+    },
+    {
      "title": "Jess Wilson’s sewerage lease plan could deliver $9 billion in debt relief – but it’s not a done deal",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -457,16 +467,6 @@
      "summary": "",
      "stale": false,
      "author": "Harry Hobbs, Associate Professor, Faculty of Law and Justice, UNSW"
-    },
-    {
-     "title": "Trump is trying to dismantle the International Criminal Court. What can the rest of the world do?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/trump-is-trying-to-dismantle-the-international-criminal-court-what-can-the-rest-of-the-world-do-297739",
-     "published": "2026-12-01T01:21:21Z",
-     "summary": "",
-     "stale": false,
-     "author": "Donald Rothwell, Professor of International Law, Australian National University"
     },
     {
      "title": "Balance of power: why Qiulae Wong’s golden opportunity also carries real risk",
@@ -769,14 +769,14 @@
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Reliable electricity reduces deaths in health facilities: DRC study shows how much is enough to save lives",
-   "published": "2026-11-30 13:30 UTC"
+   "title": "Francophonie : quel avenir pour un soft power culturel à l’heure de la recomposition mondiale ?",
+   "published": "2026-12-01 06:48 UTC"
   },
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Ending AIDS by 2030: five essential reads on Africa’s progress and challenges",
-   "published": "2026-11-30 13:29 UTC"
+   "title": "Reliable electricity reduces deaths in health facilities: DRC study shows how much is enough to save lives",
+   "published": "2026-11-30 13:30 UTC"
   },
   {
    "region": "Africa",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Ed Husic tells ministers to pull their heads in",
+   "published": "2026-12-01 06:40 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Jess Wilson’s sewerage lease plan could deliver $9 billion in debt relief – but it’s not a done deal",
    "published": "2026-12-01 05:05 UTC"
   },
@@ -927,12 +933,6 @@
    "source": "The Conversation",
    "title": "The new Victorian government has vowed to repeal the First Nations Treaty, but how would this actually work?",
    "published": "2026-12-01 02:09 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Trump is trying to dismantle the International Criminal Court. What can the rest of the world do?",
-   "published": "2026-12-01 01:21 UTC"
   },
   {
    "region": "Oceania",
