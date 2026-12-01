@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-01T01:01:38Z",
+ "generatedAt": "2026-12-01T02:01:39Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Trump is trying to dismantle the International Criminal Court. What can the rest of the world do?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/trump-is-trying-to-dismantle-the-international-criminal-court-what-can-the-rest-of-the-world-do-297739",
+     "published": "2026-12-01T01:21:21Z",
+     "summary": "",
+     "stale": false,
+     "author": "Donald Rothwell, Professor of International Law, Australian National University"
+    },
+    {
      "title": "Your email may be read by an AI agent instead of a human. Should you write for the machine?",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -457,16 +467,6 @@
      "summary": "",
      "stale": false,
      "author": "Richard Shaw, Professor of Politics, Te Kunenga ki Pūrehuroa – Massey University"
-    },
-    {
-     "title": "Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/companies-are-manufacturing-medicines-in-space-and-returning-them-to-earth-at-29-000-km-h-296936",
-     "published": "2026-11-30T19:11:29Z",
-     "summary": "",
-     "stale": false,
-     "author": "Chris James, Senior Lecturer, Centre for Hypersonics, School of Mechanical and Mining Engineering, The University of Queensland"
     },
     {
      "title": "NZ is closer to ending HIV transmission. What will it take to get there?",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Trump is trying to dismantle the International Criminal Court. What can the rest of the world do?",
+   "published": "2026-12-01 01:21 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Your email may be read by an AI agent instead of a human. Should you write for the machine?",
    "published": "2026-12-01 00:45 UTC"
   },
@@ -927,12 +933,6 @@
    "source": "The Conversation",
    "title": "Balance of power: why Qiulae Wong’s golden opportunity also carries real risk",
    "published": "2026-11-30 20:52 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Companies are manufacturing medicines in space and returning them to Earth at 29,000 km/h",
-   "published": "2026-11-30 19:11 UTC"
   },
   {
    "region": "Oceania",
