@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-01T21:01:59Z",
+ "generatedAt": "2026-12-01T22:01:23Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Where cities flood isn’t always where the rain falls",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/where-cities-flood-isnt-always-where-the-rain-falls-297145",
+     "published": "2026-12-01T20:44:18Z",
+     "summary": "",
+     "stale": false,
+     "author": "Ashish Sharma, Head, Climate Hub & Climate and Urban Sustainability Lead, Discovery Partners Institute, University of Illinois Urbana–Champaign, University of…"
+    },
+    {
      "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Richard Forno, Teaching Professor of Computer Science and Electrical Engineering, and Associate Director, UMBC Cybersecurity Institute, University of Maryland…"
-    },
-    {
-     "title": "31% of Americans are volunteering – marking a 24-year high",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/31-of-americans-are-volunteering-marking-a-24-year-high-297345",
-     "published": "2026-12-01T16:04:10Z",
-     "summary": "",
-     "stale": false,
-     "author": "Jennifer Crittenden, Associate Professor of Social Work, University of Maine"
     },
     {
      "title": "COP 31 was a flop — so where do Small Island Developing States go from here?",
@@ -431,7 +431,7 @@
     {
      "title": "‘100% Pure’? New scorecard ranks NZ just 75th for its relationship with nature",
      "source": "The Conversation",
-     "feed": "tc-nz",
+     "feed": "tc-au",
      "link": "https://theconversation.com/100-pure-new-scorecard-ranks-nz-just-75th-for-its-relationship-with-nature-296926",
      "published": "2026-12-01T20:28:57Z",
      "summary": "",
@@ -469,14 +469,14 @@
      "author": "Michelle Smith, Associate Professor in Literary Studies, Monash University"
     },
     {
-     "title": "Online food and shopping orders surge when it’s boiling hot. But delivery workers pay the price",
+     "title": "Turmeric supplements have little to no effect on knee pain or function, a major new review has found",
      "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/online-food-and-shopping-orders-surge-when-its-boiling-hot-but-delivery-workers-pay-the-price-296475",
-     "published": "2026-12-01T19:14:57Z",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/turmeric-supplements-have-little-to-no-effect-on-knee-pain-or-function-a-major-new-review-has-found-297835",
+     "published": "2026-12-01T19:14:31Z",
      "summary": "",
      "stale": false,
-     "author": "Luke Munn, Research Fellow, Digital Cultures & Societies, The University of Queensland"
+     "author": "Kyle Hewitt, Associate Lecturer in Neuropsychopharmacology, University of Wollongong"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
-   "published": "2026-12-01 19:47 UTC"
+   "title": "Where cities flood isn’t always where the rain falls",
+   "published": "2026-12-01 20:44 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "31% of Americans are volunteering – marking a 24-year high",
-   "published": "2026-12-01 16:04 UTC"
+   "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
+   "published": "2026-12-01 19:47 UTC"
   },
   {
    "region": "Americas",
@@ -937,7 +937,7 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Online food and shopping orders surge when it’s boiling hot. But delivery workers pay the price",
+   "title": "Turmeric supplements have little to no effect on knee pain or function, a major new review has found",
    "published": "2026-12-01 19:14 UTC"
   },
   {
