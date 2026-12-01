@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-01T22:01:23Z",
+ "generatedAt": "2026-12-01T23:01:25Z",
  "regions": [
   {
    "key": "europe",
@@ -429,9 +429,19 @@
    "stale": false,
    "items": [
     {
-     "title": "‘100% Pure’? New scorecard ranks NZ just 75th for its relationship with nature",
+     "title": "Food allergies have dropped by 30% since parents were advised to introduce peanuts early",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/food-allergies-have-dropped-by-30-since-parents-were-advised-to-introduce-peanuts-early-296602",
+     "published": "2026-12-01T21:22:13Z",
+     "summary": "",
+     "stale": false,
+     "author": "Jennifer Koplin, Evidence and Translation Lead, National Allergy Centre of Excellence; Chief Investigator, Centre of Food Allergy Research; Associate Professor…"
+    },
+    {
+     "title": "‘100% Pure’? New scorecard ranks NZ just 75th for its relationship with nature",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/100-pure-new-scorecard-ranks-nz-just-75th-for-its-relationship-with-nature-296926",
      "published": "2026-12-01T20:28:57Z",
      "summary": "",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Michelle Smith, Associate Professor in Literary Studies, Monash University"
-    },
-    {
-     "title": "Turmeric supplements have little to no effect on knee pain or function, a major new review has found",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/turmeric-supplements-have-little-to-no-effect-on-knee-pain-or-function-a-major-new-review-has-found-297835",
-     "published": "2026-12-01T19:14:31Z",
-     "summary": "",
-     "stale": false,
-     "author": "Kyle Hewitt, Associate Lecturer in Neuropsychopharmacology, University of Wollongong"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Food allergies have dropped by 30% since parents were advised to introduce peanuts early",
+   "published": "2026-12-01 21:22 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "‘100% Pure’? New scorecard ranks NZ just 75th for its relationship with nature",
    "published": "2026-12-01 20:28 UTC"
   },
@@ -933,12 +939,6 @@
    "source": "The Conversation",
    "title": "From petrol companies to biscuit brands: how marketers once infiltrated kids’ books",
    "published": "2026-12-01 19:15 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Turmeric supplements have little to no effect on knee pain or function, a major new review has found",
-   "published": "2026-12-01 19:14 UTC"
   },
   {
    "region": "Oceania",
