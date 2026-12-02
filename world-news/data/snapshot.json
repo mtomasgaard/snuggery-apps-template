@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-02T01:01:26Z",
+ "generatedAt": "2026-12-02T02:01:35Z",
  "regions": [
   {
    "key": "europe",
@@ -429,34 +429,44 @@
    "stale": false,
    "items": [
     {
-     "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
+     "title": "Victorian Labor is on its knees. History shows a recovery can happen sooner than expected",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/victorian-labor-is-on-its-knees-history-shows-a-recovery-can-happen-sooner-than-expected-297976",
+     "published": "2026-12-02T01:48:36Z",
+     "summary": "",
+     "stale": false,
+     "author": "Shirleene Robinson, Visiting Fellow, School of Communication and Social Sciences, University of Technology Sydney"
+    },
+    {
+     "title": "Anthropic’s AI has poked new holes in global cyber security. How worried should we be?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/anthropics-ai-has-poked-new-holes-in-global-cyber-security-how-worried-should-we-be-298001",
+     "published": "2026-12-02T01:18:26Z",
+     "summary": "",
+     "stale": false,
+     "author": "Mahmoud Elkhodr, Senior Lecturer in Information and Communication Technologies, CQUniversity Australia"
+    },
+    {
+     "title": "Bunnings will soon start scanning customers’ faces around Australia. Why is this allowed?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/bunnings-will-soon-start-scanning-customers-faces-around-australia-why-is-this-allowed-298002",
+     "published": "2026-12-02T00:59:18Z",
+     "summary": "",
+     "stale": false,
+     "author": "Margarita Vladimirova, Sessional Academic, Faculty of Law, Monash University"
+    },
+    {
+     "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/warren-buffett-titan-of-the-investment-world-taught-the-power-of-patience-in-markets-270073",
      "published": "2026-12-01T23:22:32Z",
      "summary": "",
      "stale": false,
      "author": "Angel Zhong, Professor of Finance, RMIT University"
-    },
-    {
-     "title": "Rising seas threaten ancestral sites along the Gippsland coast. This new map will help Indigenous rangers respond",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/rising-seas-threaten-ancestral-sites-along-the-gippsland-coast-this-new-map-will-help-indigenous-rangers-respond-294678",
-     "published": "2026-12-01T22:16:37Z",
-     "summary": "",
-     "stale": false,
-     "author": "Russell Mullett, Traditional Custodian – Kurnai, Indigenous Knowledge"
-    },
-    {
-     "title": "Food allergies have dropped by 30% since parents were advised to introduce peanuts early",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/food-allergies-have-dropped-by-30-since-parents-were-advised-to-introduce-peanuts-early-296602",
-     "published": "2026-12-01T21:22:13Z",
-     "summary": "",
-     "stale": false,
-     "author": "Jennifer Koplin, Evidence and Translation Lead, National Allergy Centre of Excellence; Chief Investigator, Centre of Food Allergy Research; Associate Professor…"
     },
     {
      "title": "‘100% Pure’? New scorecard ranks NZ just 75th for its relationship with nature",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Krushil Watene, Peter Kraus Associate Professor in Philosophy, University of Auckland, Waipapa Taumata Rau"
-    },
-    {
-     "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-national-security-297357",
-     "published": "2026-12-01T19:47:12Z",
-     "summary": "",
-     "stale": false,
-     "author": "Richard Forno, Teaching Professor of Computer Science and Electrical Engineering, and Associate Director, UMBC Cybersecurity Institute, University of Maryland…"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -913,32 +913,32 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Victorian Labor is on its knees. History shows a recovery can happen sooner than expected",
+   "published": "2026-12-02 01:48 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Anthropic’s AI has poked new holes in global cyber security. How worried should we be?",
+   "published": "2026-12-02 01:18 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Bunnings will soon start scanning customers’ faces around Australia. Why is this allowed?",
+   "published": "2026-12-02 00:59 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
    "published": "2026-12-01 23:22 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Rising seas threaten ancestral sites along the Gippsland coast. This new map will help Indigenous rangers respond",
-   "published": "2026-12-01 22:16 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Food allergies have dropped by 30% since parents were advised to introduce peanuts early",
-   "published": "2026-12-01 21:22 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
    "title": "‘100% Pure’? New scorecard ranks NZ just 75th for its relationship with nature",
    "published": "2026-12-01 20:28 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
-   "published": "2026-12-01 19:47 UTC"
   },
   {
    "region": "Oceania",
