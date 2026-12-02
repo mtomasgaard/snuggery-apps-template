@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-02T02:01:35Z",
+ "generatedAt": "2026-12-02T03:01:28Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Warren Buffett’s enormous charitable gifts reflected the ‘inner scorecard’ that guided his life",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/warren-buffetts-enormous-charitable-gifts-reflected-the-inner-scorecard-that-guided-his-life-297119",
+     "published": "2026-12-02T01:49:53Z",
+     "summary": "",
+     "stale": false,
+     "author": "John M. Longo, Distinguished Professor of Finance, Rutgers University - Newark"
+    },
+    {
      "title": "Where cities flood isn’t always where the rain falls",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Ashish Sharma, Head, Climate Hub & Climate and Urban Sustainability Lead, Discovery Partners Institute, University of Illinois Urbana–Champaign, University of…"
-    },
-    {
-     "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-national-security-297357",
-     "published": "2026-12-01T19:47:12Z",
-     "summary": "",
-     "stale": false,
-     "author": "Richard Forno, Teaching Professor of Computer Science and Electrical Engineering, and Associate Director, UMBC Cybersecurity Institute, University of Maryland…"
     },
     {
      "title": "COP 31 was a flop — so where do Small Island Developing States go from here?",
@@ -429,6 +429,26 @@
    "stale": false,
    "items": [
     {
+     "title": "The 2026 NAPLAN school results are out. Do they tell you how good your school is?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/the-2026-naplan-school-results-are-out-do-they-tell-you-how-good-your-school-is-298009",
+     "published": "2026-12-02T02:03:38Z",
+     "summary": "",
+     "stale": false,
+     "author": "Steven Lewis, Associate Professor of Education Policy, Australian Catholic University"
+    },
+    {
+     "title": "Politics with Michelle Grattan: David Shoebridge on why ‘urgent’ data centre moratorium is needed",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/politics-with-michelle-grattan-david-shoebridge-on-why-urgent-data-centre-moratorium-is-needed-298000",
+     "published": "2026-12-02T01:54:07Z",
+     "summary": "",
+     "stale": false,
+     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+    },
+    {
      "title": "Victorian Labor is on its knees. History shows a recovery can happen sooner than expected",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -437,26 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Shirleene Robinson, Visiting Fellow, School of Communication and Social Sciences, University of Technology Sydney"
-    },
-    {
-     "title": "Anthropic’s AI has poked new holes in global cyber security. How worried should we be?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/anthropics-ai-has-poked-new-holes-in-global-cyber-security-how-worried-should-we-be-298001",
-     "published": "2026-12-02T01:18:26Z",
-     "summary": "",
-     "stale": false,
-     "author": "Mahmoud Elkhodr, Senior Lecturer in Information and Communication Technologies, CQUniversity Australia"
-    },
-    {
-     "title": "Bunnings will soon start scanning customers’ faces around Australia. Why is this allowed?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/bunnings-will-soon-start-scanning-customers-faces-around-australia-why-is-this-allowed-298002",
-     "published": "2026-12-02T00:59:18Z",
-     "summary": "",
-     "stale": false,
-     "author": "Margarita Vladimirova, Sessional Academic, Faculty of Law, Monash University"
     },
     {
      "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Where cities flood isn’t always where the rain falls",
-   "published": "2026-12-01 20:44 UTC"
+   "title": "Warren Buffett’s enormous charitable gifts reflected the ‘inner scorecard’ that guided his life",
+   "published": "2026-12-02 01:49 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
-   "published": "2026-12-01 19:47 UTC"
+   "title": "Where cities flood isn’t always where the rain falls",
+   "published": "2026-12-01 20:44 UTC"
   },
   {
    "region": "Americas",
@@ -913,20 +913,20 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "The 2026 NAPLAN school results are out. Do they tell you how good your school is?",
+   "published": "2026-12-02 02:03 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Politics with Michelle Grattan: David Shoebridge on why ‘urgent’ data centre moratorium is needed",
+   "published": "2026-12-02 01:54 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Victorian Labor is on its knees. History shows a recovery can happen sooner than expected",
    "published": "2026-12-02 01:48 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Anthropic’s AI has poked new holes in global cyber security. How worried should we be?",
-   "published": "2026-12-02 01:18 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Bunnings will soon start scanning customers’ faces around Australia. Why is this allowed?",
-   "published": "2026-12-02 00:59 UTC"
   },
   {
    "region": "Oceania",
