@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-01T23:01:25Z",
+ "generatedAt": "2026-12-02T00:00:40Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,26 @@
    "stale": false,
    "items": [
     {
+     "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/warren-buffett-titan-of-the-investment-world-taught-the-power-of-patience-in-markets-270073",
+     "published": "2026-12-01T23:22:32Z",
+     "summary": "",
+     "stale": false,
+     "author": "Angel Zhong, Professor of Finance, RMIT University"
+    },
+    {
+     "title": "Rising seas threaten ancestral sites along the Gippsland coast. This new map will help Indigenous rangers respond",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/rising-seas-threaten-ancestral-sites-along-the-gippsland-coast-this-new-map-will-help-indigenous-rangers-respond-294678",
+     "published": "2026-12-01T22:16:37Z",
+     "summary": "",
+     "stale": false,
+     "author": "Russell Mullett, Traditional Custodian – Kurnai, Indigenous Knowledge"
+    },
+    {
      "title": "Food allergies have dropped by 30% since parents were advised to introduce peanuts early",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -457,26 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Richard Forno, Teaching Professor of Computer Science and Electrical Engineering, and Associate Director, UMBC Cybersecurity Institute, University of Maryland…"
-    },
-    {
-     "title": "Goblin turns 10: How a K-drama about an immortal being finding human love enchanted global audiences",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/goblin-turns-10-how-a-k-drama-about-an-immortal-being-finding-human-love-enchanted-global-audiences-296831",
-     "published": "2026-12-01T19:16:29Z",
-     "summary": "",
-     "stale": false,
-     "author": "Yanyan Hong, Lecturer, Common Core and Communication, Media and Film, Adelaide University"
-    },
-    {
-     "title": "From petrol companies to biscuit brands: how marketers once infiltrated kids’ books",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/from-petrol-companies-to-biscuit-brands-how-marketers-once-infiltrated-kids-books-295161",
-     "published": "2026-12-01T19:15:10Z",
-     "summary": "",
-     "stale": false,
-     "author": "Michelle Smith, Associate Professor in Literary Studies, Monash University"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -913,6 +913,18 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
+   "published": "2026-12-01 23:22 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Rising seas threaten ancestral sites along the Gippsland coast. This new map will help Indigenous rangers respond",
+   "published": "2026-12-01 22:16 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Food allergies have dropped by 30% since parents were advised to introduce peanuts early",
    "published": "2026-12-01 21:22 UTC"
   },
@@ -927,18 +939,6 @@
    "source": "The Conversation",
    "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
    "published": "2026-12-01 19:47 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Goblin turns 10: How a K-drama about an immortal being finding human love enchanted global audiences",
-   "published": "2026-12-01 19:16 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "From petrol companies to biscuit brands: how marketers once infiltrated kids’ books",
-   "published": "2026-12-01 19:15 UTC"
   },
   {
    "region": "Oceania",
