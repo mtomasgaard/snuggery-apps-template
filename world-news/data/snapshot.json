@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-02T19:01:37Z",
+ "generatedAt": "2026-12-02T20:01:48Z",
  "regions": [
   {
    "key": "europe",
@@ -13,7 +13,7 @@
      "feed": "un-europe",
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168916",
      "published": "2026-12-02T12:00:00Z",
-     "summary": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from Mauritania trying to reach the Canary Islands, along one of the world’s deadliest migration routes.",
+     "summary": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from West Africa trying to reach the Canary Islands, along one of the world’s deadliest migration routes.",
      "stale": false
     },
     {
@@ -197,12 +197,21 @@
      "author": "Charlene Janion-Scheepers, Lecturer - Biological Sciences, University of Cape Town"
     },
     {
+     "title": "Horn of Africa: ‘Famine is never inevitable’: Guterres calls for immediate action to save lives",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168919",
+     "published": "2026-12-02T12:00:00Z",
+     "summary": "The warning signs of famine are “flashing red” in Somalia, South Sudan and Sudan, UN Secretary-General António Guterres said on Wednesday, urging the world to act now rather than “wait until children are dying in their…",
+     "stale": false
+    },
+    {
      "title": "New West Africa sea tragedy believed to leave more than 100 dead",
      "source": "UN News",
      "feed": "un-africa",
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168916",
      "published": "2026-12-02T12:00:00Z",
-     "summary": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from Mauritania trying to reach the Canary Islands, along one of the world’s deadliest migration routes.",
+     "summary": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from West Africa trying to reach the Canary Islands, along one of the world’s deadliest migration routes.",
      "stale": false
     },
     {
@@ -232,15 +241,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/11/1168883",
      "published": "2026-11-26T12:00:00Z",
      "summary": "United Nations peacekeepers in the Democratic Republic of the Congo (DRC) have stepped up efforts to protect civilians in Ebola-hit Ituri province following renewed armed clashes in Djugu territory.",
-     "stale": false
-    },
-    {
-     "title": "Somalia: Famine risk decreases in Baidoa – but millions still going hungry",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/11/1168874",
-     "published": "2026-11-25T12:00:00Z",
-     "summary": "Millions of people in Somalia still face severe food shortages and malnutrition despite the reduced risk of famine in Baidoa, global food security experts warned on Wednesday.",
      "stale": false
     },
     {
@@ -429,34 +429,34 @@
    "stale": false,
    "items": [
     {
-     "title": "Astronomers unveil the most precise 3D map of the Milky Way ever compiled",
+     "title": "Cyber attacks are on the rise in NZ – here’s how households and businesses can limit the impact",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/astronomers-unveil-the-most-precise-3d-map-of-the-milky-way-ever-compiled-297980",
-     "published": "2026-12-02T09:01:24Z",
+     "link": "https://theconversation.com/cyber-attacks-are-on-the-rise-in-nz-heres-how-households-and-businesses-can-limit-the-impact-297641",
+     "published": "2026-12-02T18:55:38Z",
      "summary": "",
      "stale": false,
-     "author": "Joss Bland-Hawthorn, Laureate Professor, Director of Sydney Institute for Astronomy, Faculty of Science, University of Sydney"
+     "author": "Abhinav Chopra, Researcher in Cyber Security and Critical Infra, University of Auckland, Waipapa Taumata Rau"
     },
     {
-     "title": "View from The Hill: Chalmers sends strong message about federal implications of Victoria after PM plays them down",
+     "title": "With glitter, grief and a little rebellion, Miss Sultanah puts the disability community in focus",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/view-from-the-hill-chalmers-sends-strong-message-about-federal-implications-of-victoria-after-pm-plays-them-down-297525",
-     "published": "2026-12-02T08:38:21Z",
+     "link": "https://theconversation.com/with-glitter-grief-and-a-little-rebellion-miss-sultanah-puts-the-disability-community-in-focus-296950",
+     "published": "2026-12-02T18:55:20Z",
      "summary": "",
      "stale": false,
-     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+     "author": "Radha O'Meara, Seinor Lecturer in Screenwriting, The University of Melbourne"
     },
     {
-     "title": "Michael Caine came from the working class. Today, he’d struggle to make it in the arts",
+     "title": "Buffel grass won’t be declared one of Australia’s worst weeds. Why not?",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/michael-caine-came-from-the-working-class-today-hed-struggle-to-make-it-in-the-arts-298120",
-     "published": "2026-12-02T06:02:14Z",
+     "link": "https://theconversation.com/buffel-grass-wont-be-declared-one-of-australias-worst-weeds-why-not-298004",
+     "published": "2026-12-02T18:55:07Z",
      "summary": "",
      "stale": false,
-     "author": "Dean Law, Lecturer in Screen Production, Griffith University"
+     "author": "Ellen Ryan-Colton, Lecturer in Restoration Ecology, Flinders University"
     },
     {
      "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
@@ -781,6 +781,12 @@
   {
    "region": "Africa",
    "source": "UN News",
+   "title": "Horn of Africa: ‘Famine is never inevitable’: Guterres calls for immediate action to save lives",
+   "published": "2026-12-02 12:00 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "UN News",
    "title": "New West Africa sea tragedy believed to leave more than 100 dead",
    "published": "2026-12-02 12:00 UTC"
   },
@@ -801,12 +807,6 @@
    "source": "UN News",
    "title": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
    "published": "2026-11-26 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "Somalia: Famine risk decreases in Baidoa – but millions still going hungry",
-   "published": "2026-11-25 12:00 UTC"
   },
   {
    "region": "Africa",
@@ -913,20 +913,20 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Astronomers unveil the most precise 3D map of the Milky Way ever compiled",
-   "published": "2026-12-02 09:01 UTC"
+   "title": "Cyber attacks are on the rise in NZ – here’s how households and businesses can limit the impact",
+   "published": "2026-12-02 18:55 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "View from The Hill: Chalmers sends strong message about federal implications of Victoria after PM plays them down",
-   "published": "2026-12-02 08:38 UTC"
+   "title": "With glitter, grief and a little rebellion, Miss Sultanah puts the disability community in focus",
+   "published": "2026-12-02 18:55 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Michael Caine came from the working class. Today, he’d struggle to make it in the arts",
-   "published": "2026-12-02 06:02 UTC"
+   "title": "Buffel grass won’t be declared one of Australia’s worst weeds. Why not?",
+   "published": "2026-12-02 18:55 UTC"
   },
   {
    "region": "Oceania",
