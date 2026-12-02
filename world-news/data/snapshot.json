@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-02T08:01:35Z",
+ "generatedAt": "2026-12-02T09:01:28Z",
  "regions": [
   {
    "key": "europe",
@@ -344,6 +344,16 @@
    "stale": false,
    "items": [
     {
+     "title": "A veteran labour rights activist discusses Hong Kong’s high construction industry fatality rate",
+     "source": "Global Voices",
+     "feed": "gv-east-asia",
+     "link": "https://globalvoices.org/2026/12/02/a-veteran-labour-rights-activist-discusses-hong-kongs-high-construction-industry-fatality-rate/",
+     "published": "2026-12-02T08:18:15Z",
+     "summary": "Global Voices interviewed Fay Siu, director of the Association for the Rights of Industrial Accident Victims, to get the labour rights activist's opinion on Hong Kong’s poor construction safety track record.",
+     "stale": false,
+     "author": "Oiwan Lam"
+    },
+    {
      "title": "Netflix to debut first Pakistani original series amid a silent ban in India",
      "source": "Global Voices",
      "feed": "gv-south-asia",
@@ -410,16 +420,6 @@
      "summary": "Sanjib Chaudhary of Global Voices caught up with Binti Gurung, a food historian and founder of Natural Roots Foundation, to talk about her work on the food heritage of Nepal.",
      "stale": false,
      "author": "Sanjib Chaudhary"
-    },
-    {
-     "title": "Why Japan’s anti-hate measures fall short",
-     "source": "Global Voices",
-     "feed": "gv-east-asia",
-     "link": "https://globalvoices.org/2026/11/20/why-japans-anti-hate-measures-fall-short/",
-     "published": "2026-11-20T00:00:00Z",
-     "summary": "The prevalence of online hate speech is to a large extent related to a lack of effective domestic legislation and human rights education.",
-     "stale": false,
-     "author": "Jo Carter"
     }
    ]
   },
@@ -428,6 +428,16 @@
    "name": "Oceania",
    "stale": false,
    "items": [
+    {
+     "title": "View from The Hill: Chalmers sends strong message about federal implications of Victoria after PM plays them down",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/view-from-the-hill-chalmers-sends-strong-message-about-federal-implications-of-victoria-after-pm-plays-them-down-297525",
+     "published": "2026-12-02T08:38:21Z",
+     "summary": "",
+     "stale": false,
+     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+    },
     {
      "title": "Michael Caine came from the working class. Today, he’d struggle to make it in the arts",
      "source": "The Conversation",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Isaac Gross, Lecturer in Economics, Monash University"
-    },
-    {
-     "title": "High-speed police pursuits: do the ends justify the risks?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/high-speed-police-pursuits-do-the-ends-justify-the-risks-294944",
-     "published": "2026-12-02T04:00:40Z",
-     "summary": "",
-     "stale": false,
-     "author": "Louise Porter, Associate Professor in the School of Criminology & Criminal Justice and member of the Griffith Criminology Institute, Griffith University"
     },
     {
      "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
@@ -865,6 +865,12 @@
   {
    "region": "Asia",
    "source": "Global Voices",
+   "title": "A veteran labour rights activist discusses Hong Kong’s high construction industry fatality rate",
+   "published": "2026-12-02 08:18 UTC"
+  },
+  {
+   "region": "Asia",
+   "source": "Global Voices",
    "title": "Netflix to debut first Pakistani original series amid a silent ban in India",
    "published": "2026-11-30 07:46 UTC"
   },
@@ -905,10 +911,10 @@
    "published": "2026-11-21 06:12 UTC"
   },
   {
-   "region": "Asia",
-   "source": "Global Voices",
-   "title": "Why Japan’s anti-hate measures fall short",
-   "published": "2026-11-20 00:00 UTC"
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "View from The Hill: Chalmers sends strong message about federal implications of Victoria after PM plays them down",
+   "published": "2026-12-02 08:38 UTC"
   },
   {
    "region": "Oceania",
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Australia’s economic growth has slowed, making another RBA rate hike less likely",
    "published": "2026-12-02 04:17 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "High-speed police pursuits: do the ends justify the risks?",
-   "published": "2026-12-02 04:00 UTC"
   },
   {
    "region": "Oceania",
