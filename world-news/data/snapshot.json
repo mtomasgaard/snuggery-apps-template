@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-02T04:01:24Z",
+ "generatedAt": "2026-12-02T05:01:36Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,26 @@
    "stale": false,
    "items": [
     {
+     "title": "Australia’s economic growth has slowed, making another RBA rate hike less likely",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/australias-economic-growth-has-slowed-making-another-rba-rate-hike-less-likely-297838",
+     "published": "2026-12-02T04:17:44Z",
+     "summary": "",
+     "stale": false,
+     "author": "Isaac Gross, Lecturer in Economics, Monash University"
+    },
+    {
+     "title": "High-speed police pursuits: do the ends justify the risks?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/high-speed-police-pursuits-do-the-ends-justify-the-risks-294944",
+     "published": "2026-12-02T04:00:40Z",
+     "summary": "",
+     "stale": false,
+     "author": "Louise Porter, Associate Professor in the School of Criminology & Criminal Justice and member of the Griffith Criminology Institute, Griffith University"
+    },
+    {
      "title": "Australia’s Digital Duty of Care takes aim at online misogyny, but might be missing the target",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -437,26 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Luke Heemsbergen, Senior Lecturer in Communication, Faculty of Arts and Education, Deakin University"
-    },
-    {
-     "title": "The 2026 NAPLAN school results are out. Do they tell you how good your school is?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/the-2026-naplan-school-results-are-out-do-they-tell-you-how-good-your-school-is-298009",
-     "published": "2026-12-02T02:03:38Z",
-     "summary": "",
-     "stale": false,
-     "author": "Steven Lewis, Associate Professor of Education Policy, Australian Catholic University"
-    },
-    {
-     "title": "Politics with Michelle Grattan: David Shoebridge on why ‘urgent’ data centre moratorium is needed",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/politics-with-michelle-grattan-david-shoebridge-on-why-urgent-data-centre-moratorium-is-needed-298000",
-     "published": "2026-12-02T01:54:07Z",
-     "summary": "",
-     "stale": false,
-     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
     },
     {
      "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
@@ -913,20 +913,20 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Australia’s economic growth has slowed, making another RBA rate hike less likely",
+   "published": "2026-12-02 04:17 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "High-speed police pursuits: do the ends justify the risks?",
+   "published": "2026-12-02 04:00 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Australia’s Digital Duty of Care takes aim at online misogyny, but might be missing the target",
    "published": "2026-12-02 03:36 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "The 2026 NAPLAN school results are out. Do they tell you how good your school is?",
-   "published": "2026-12-02 02:03 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Politics with Michelle Grattan: David Shoebridge on why ‘urgent’ data centre moratorium is needed",
-   "published": "2026-12-02 01:54 UTC"
   },
   {
    "region": "Oceania",
