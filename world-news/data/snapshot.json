@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-02T03:01:28Z",
+ "generatedAt": "2026-12-02T04:01:24Z",
  "regions": [
   {
    "key": "europe",
@@ -8,21 +8,21 @@
    "stale": false,
    "items": [
     {
+     "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
+     "source": "UN News",
+     "feed": "un-europe",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168913",
+     "published": "2026-12-01T12:00:00Z",
+     "summary": "Thousands of miles from Siberia, visitors to UN Headquarters in New York are being drawn into the world of Lake Baikal – the deepest lake on Earth and home to roughly 20 per cent of the world’s lake freshwater.",
+     "stale": false
+    },
+    {
      "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
      "source": "UN News",
      "feed": "un-europe",
      "link": "https://news.un.org/feed/view/en/story/2026/11/1168897",
      "published": "2026-11-30T12:00:00Z",
      "summary": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Monday.",
-     "stale": false
-    },
-    {
-     "title": "Security Council LIVE: Winter attacks on Ukraine's power grid and Black Sea shipping threaten lives and global food supplies",
-     "source": "UN News",
-     "feed": "un-europe",
-     "link": "https://news.un.org/feed/view/en/story/2026/11/1168859",
-     "published": "2026-11-23T12:00:00Z",
-     "summary": "As winter sets in, the Security Council held a high stakes meeting Monday to discuss how Russian attacks on Ukraine's energy grid are leaving civilians without heat, power and water. It will also look at how strikes on…",
      "stale": false
     },
     {
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Australia’s Digital Duty of Care takes aim at online misogyny, but might be missing the target",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/australias-digital-duty-of-care-takes-aim-at-online-misogyny-but-might-be-missing-the-target-297627",
+     "published": "2026-12-02T03:36:04Z",
+     "summary": "",
+     "stale": false,
+     "author": "Luke Heemsbergen, Senior Lecturer in Communication, Faculty of Arts and Education, Deakin University"
+    },
+    {
      "title": "The 2026 NAPLAN school results are out. Do they tell you how good your school is?",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
-    },
-    {
-     "title": "Victorian Labor is on its knees. History shows a recovery can happen sooner than expected",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/victorian-labor-is-on-its-knees-history-shows-a-recovery-can-happen-sooner-than-expected-297976",
-     "published": "2026-12-02T01:48:36Z",
-     "summary": "",
-     "stale": false,
-     "author": "Shirleene Robinson, Visiting Fellow, School of Communication and Social Sciences, University of Technology Sydney"
     },
     {
      "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
@@ -673,14 +673,14 @@
   {
    "region": "Europe",
    "source": "UN News",
-   "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
-   "published": "2026-11-30 12:00 UTC"
+   "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
+   "published": "2026-12-01 12:00 UTC"
   },
   {
    "region": "Europe",
    "source": "UN News",
-   "title": "Security Council LIVE: Winter attacks on Ukraine's power grid and Black Sea shipping threaten lives and global food supplies",
-   "published": "2026-11-23 12:00 UTC"
+   "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
+   "published": "2026-11-30 12:00 UTC"
   },
   {
    "region": "Europe",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Australia’s Digital Duty of Care takes aim at online misogyny, but might be missing the target",
+   "published": "2026-12-02 03:36 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "The 2026 NAPLAN school results are out. Do they tell you how good your school is?",
    "published": "2026-12-02 02:03 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Politics with Michelle Grattan: David Shoebridge on why ‘urgent’ data centre moratorium is needed",
    "published": "2026-12-02 01:54 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Victorian Labor is on its knees. History shows a recovery can happen sooner than expected",
-   "published": "2026-12-02 01:48 UTC"
   },
   {
    "region": "Oceania",
