@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-02T06:01:22Z",
+ "generatedAt": "2026-12-02T07:01:40Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Michael Caine came from the working class. Today, he’d struggle to make it in the arts",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/michael-caine-came-from-the-working-class-today-hed-struggle-to-make-it-in-the-arts-298120",
+     "published": "2026-12-02T06:02:14Z",
+     "summary": "",
+     "stale": false,
+     "author": "Dean Law, Lecturer in Screen Production, Griffith University"
+    },
+    {
      "title": "Australia’s economic growth has slowed, making another RBA rate hike less likely",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Louise Porter, Associate Professor in the School of Criminology & Criminal Justice and member of the Griffith Criminology Institute, Griffith University"
-    },
-    {
-     "title": "Australia’s Digital Duty of Care takes aim at online misogyny, but might be missing the target",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/australias-digital-duty-of-care-takes-aim-at-online-misogyny-but-might-be-missing-the-target-297627",
-     "published": "2026-12-02T03:36:04Z",
-     "summary": "",
-     "stale": false,
-     "author": "Luke Heemsbergen, Senior Lecturer in Communication, Faculty of Arts and Education, Deakin University"
     },
     {
      "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Michael Caine came from the working class. Today, he’d struggle to make it in the arts",
+   "published": "2026-12-02 06:02 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Australia’s economic growth has slowed, making another RBA rate hike less likely",
    "published": "2026-12-02 04:17 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "High-speed police pursuits: do the ends justify the risks?",
    "published": "2026-12-02 04:00 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Australia’s Digital Duty of Care takes aim at online misogyny, but might be missing the target",
-   "published": "2026-12-02 03:36 UTC"
   },
   {
    "region": "Oceania",
