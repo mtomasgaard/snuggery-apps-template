@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-02T16:01:44Z",
+ "generatedAt": "2026-12-02T17:01:34Z",
  "regions": [
   {
    "key": "europe",
@@ -8,21 +8,21 @@
    "stale": false,
    "items": [
     {
+     "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+     "source": "UN News",
+     "feed": "un-europe",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168916",
+     "published": "2026-12-02T12:00:00Z",
+     "summary": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from Mauritania trying to reach the Canary Islands, along one of the world’s deadliest migration routes.",
+     "stale": false
+    },
+    {
      "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
      "source": "UN News",
      "feed": "un-europe",
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168913",
      "published": "2026-12-01T12:00:00Z",
      "summary": "Thousands of miles from Siberia, visitors to UN Headquarters in New York are being drawn into the world of Lake Baikal – the deepest lake on Earth and home to roughly 20 per cent of the world’s lake freshwater.",
-     "stale": false
-    },
-    {
-     "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
-     "source": "UN News",
-     "feed": "un-europe",
-     "link": "https://news.un.org/feed/view/en/story/2026/11/1168897",
-     "published": "2026-11-30T12:00:00Z",
-     "summary": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Monday.",
      "stale": false
     },
     {
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Is Latin America ready to grow old?",
+     "source": "Global Voices",
+     "feed": "gv-latin-america",
+     "link": "https://globalvoices.org/2026/12/02/is-latin-america-ready-to-grow-old/",
+     "published": "2026-12-02T16:30:05Z",
+     "summary": "In Latin America, the population is aging faster than its safety nets and institutions can adapt.",
+     "stale": false,
+     "author": "Connectas"
+    },
+    {
      "title": "Why a growing number of newborns are missing a vitamin K shot – and what parents should know before delivery day",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -158,16 +168,6 @@
      "published": "2026-11-22T12:00:00Z",
      "summary": "Secretary-General António Guterres on Sunday expressed deep disappointment over the collapse of COP31 climate negotiations, using a visit to Barbados to call for stronger action on fossil fuels, climate finance and…",
      "stale": false
-    },
-    {
-     "title": "How medical neglect killed Alfredo Díaz in a Venezuelan cell",
-     "source": "Global Voices",
-     "feed": "gv-latin-america",
-     "link": "https://globalvoices.org/2026/11/13/how-medical-neglect-killed-alfredo-diaz-in-a-venezuelan-cell/",
-     "published": "2026-11-13T03:00:41Z",
-     "summary": "Despite government shifts, a UN report confirms Venezuela's repressive system remains active, documenting how medical neglect in state custody led to the death of regional leader and politician Alfredo Díaz.",
-     "stale": false,
-     "author": "Luis Carlos Diaz"
     }
    ]
   },
@@ -673,14 +673,14 @@
   {
    "region": "Europe",
    "source": "UN News",
-   "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
-   "published": "2026-12-01 12:00 UTC"
+   "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+   "published": "2026-12-02 12:00 UTC"
   },
   {
    "region": "Europe",
    "source": "UN News",
-   "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
-   "published": "2026-11-30 12:00 UTC"
+   "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
+   "published": "2026-12-01 12:00 UTC"
   },
   {
    "region": "Europe",
@@ -717,6 +717,12 @@
    "source": "Global Voices",
    "title": "What telecoms leave behind when they exit a country",
    "published": "2026-10-22 12:20 UTC"
+  },
+  {
+   "region": "Americas",
+   "source": "Global Voices",
+   "title": "Is Latin America ready to grow old?",
+   "published": "2026-12-02 16:30 UTC"
   },
   {
    "region": "Americas",
@@ -759,12 +765,6 @@
    "source": "UN News",
    "title": "Guterres laments COP31 outcome, urges climate justice from Barbados",
    "published": "2026-11-22 12:00 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "Global Voices",
-   "title": "How medical neglect killed Alfredo Díaz in a Venezuelan cell",
-   "published": "2026-11-13 03:00 UTC"
   },
   {
    "region": "Africa",
