@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-02T22:01:28Z",
+ "generatedAt": "2026-12-02T23:01:27Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,26 @@
    "stale": false,
    "items": [
     {
+     "title": "Scientists find hidden traces of an ancient mountain range bigger than anything on Earth today",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/scientists-find-hidden-traces-of-an-ancient-mountain-range-bigger-than-anything-on-earth-today-297510",
+     "published": "2026-12-02T22:40:15Z",
+     "summary": "",
+     "stale": false,
+     "author": "Alan Collins, Douglas Mawson Professor of Earth Sciences, Adelaide University"
+    },
+    {
+     "title": "‘I refuse to be an absentee dad.’ Kieran McAnulty and the dilemmas of being a parent in power",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/i-refuse-to-be-an-absentee-dad-kieran-mcanulty-and-the-dilemmas-of-being-a-parent-in-power-298122",
+     "published": "2026-12-02T22:32:59Z",
+     "summary": "",
+     "stale": false,
+     "author": "Claire Timperley, Associate Professor of Politics, Te Herenga Waka — Victoria University of Wellington"
+    },
+    {
      "title": "Cyber attacks are on the rise in NZ – here’s how households and businesses can limit the impact",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -449,34 +469,14 @@
      "author": "Radha O'Meara, Seinor Lecturer in Screenwriting, The University of Melbourne"
     },
     {
-     "title": "Buffel grass won’t be declared one of Australia’s worst weeds. Why not?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/buffel-grass-wont-be-declared-one-of-australias-worst-weeds-why-not-298004",
-     "published": "2026-12-02T18:55:07Z",
-     "summary": "",
-     "stale": false,
-     "author": "Ellen Ryan-Colton, Lecturer in Restoration Ecology, Flinders University"
-    },
-    {
-     "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
+     "title": "Does the climate crisis threaten cricket’s future? It might depend on what level you play at",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/warren-buffett-titan-of-the-investment-world-taught-the-power-of-patience-in-markets-270073",
-     "published": "2026-12-01T23:22:32Z",
+     "link": "https://theconversation.com/does-the-climate-crisis-threaten-crickets-future-it-might-depend-on-what-level-you-play-at-291768",
+     "published": "2026-12-02T18:53:46Z",
      "summary": "",
      "stale": false,
-     "author": "Angel Zhong, Professor of Finance, RMIT University"
-    },
-    {
-     "title": "‘100% Pure’? New scorecard ranks NZ just 75th for its relationship with nature",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/100-pure-new-scorecard-ranks-nz-just-75th-for-its-relationship-with-nature-296926",
-     "published": "2026-12-01T20:28:57Z",
-     "summary": "",
-     "stale": false,
-     "author": "Krushil Watene, Peter Kraus Associate Professor in Philosophy, University of Auckland, Waipapa Taumata Rau"
+     "author": "Chris McMillan, Professional Teaching Fellow in Sociology, University of Auckland, Waipapa Taumata Rau"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -913,6 +913,18 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Scientists find hidden traces of an ancient mountain range bigger than anything on Earth today",
+   "published": "2026-12-02 22:40 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "‘I refuse to be an absentee dad.’ Kieran McAnulty and the dilemmas of being a parent in power",
+   "published": "2026-12-02 22:32 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Cyber attacks are on the rise in NZ – here’s how households and businesses can limit the impact",
    "published": "2026-12-02 18:55 UTC"
   },
@@ -925,20 +937,8 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Buffel grass won’t be declared one of Australia’s worst weeds. Why not?",
-   "published": "2026-12-02 18:55 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
-   "published": "2026-12-01 23:22 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "‘100% Pure’? New scorecard ranks NZ just 75th for its relationship with nature",
-   "published": "2026-12-01 20:28 UTC"
+   "title": "Does the climate crisis threaten cricket’s future? It might depend on what level you play at",
+   "published": "2026-12-02 18:53 UTC"
   },
   {
    "region": "Oceania",
