@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-02T14:01:32Z",
+ "generatedAt": "2026-12-02T15:01:30Z",
  "regions": [
   {
    "key": "europe",
@@ -197,6 +197,15 @@
      "author": "Charlene Janion-Scheepers, Lecturer - Biological Sciences, University of Cape Town"
     },
     {
+     "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168916",
+     "published": "2026-12-02T12:00:00Z",
+     "summary": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from Mauritania trying to reach the Canary Islands, along one of the world’s deadliest migration routes.",
+     "stale": false
+    },
+    {
      "title": "Justice reforms advance in courts, but stall at the top in Senegal",
      "source": "Global Voices",
      "feed": "gv-africa",
@@ -243,15 +252,6 @@
      "summary": "The Nigerian Correctional Service said that most people in its custody were still waiting for trial. They have not been found guilty of any crime.",
      "stale": false,
      "author": "Guest Contributor"
-    },
-    {
-     "title": "DR Congo: Concern for trapped Ebola workers as violence against women and girls deepens",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/11/1168865",
-     "published": "2026-11-24T12:00:00Z",
-     "summary": "Staff from the World Health Organization (WHO) and Ebola responders remain trapped in a hospital in Ituri province, Democratic Republic of the Congo (DRC), as heavy fighting continues in the vicinity, the UN agency said…",
-     "stale": false
     }
    ]
   },
@@ -780,6 +780,12 @@
   },
   {
    "region": "Africa",
+   "source": "UN News",
+   "title": "New West Africa sea tragedy believed to leave more than 100 dead",
+   "published": "2026-12-02 12:00 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "Global Voices",
    "title": "Justice reforms advance in courts, but stall at the top in Senegal",
    "published": "2026-11-29 08:44 UTC"
@@ -807,12 +813,6 @@
    "source": "Global Voices",
    "title": "Jailed for being poor, forgotten by slow courts in Nigeria, saved by strangers online",
    "published": "2026-11-25 08:33 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "DR Congo: Concern for trapped Ebola workers as violence against women and girls deepens",
-   "published": "2026-11-24 12:00 UTC"
   },
   {
    "region": "Middle East",
