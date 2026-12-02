@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-02T09:01:28Z",
+ "generatedAt": "2026-12-02T10:01:27Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Astronomers unveil the most precise 3D map of the Milky Way ever compiled",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/astronomers-unveil-the-most-precise-3d-map-of-the-milky-way-ever-compiled-297980",
+     "published": "2026-12-02T09:01:24Z",
+     "summary": "",
+     "stale": false,
+     "author": "Joss Bland-Hawthorn, Laureate Professor, Director of Sydney Institute for Astronomy, Faculty of Science, University of Sydney"
+    },
+    {
      "title": "View from The Hill: Chalmers sends strong message about federal implications of Victoria after PM plays them down",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Dean Law, Lecturer in Screen Production, Griffith University"
-    },
-    {
-     "title": "Australia’s economic growth has slowed, making another RBA rate hike less likely",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/australias-economic-growth-has-slowed-making-another-rba-rate-hike-less-likely-297838",
-     "published": "2026-12-02T04:17:44Z",
-     "summary": "",
-     "stale": false,
-     "author": "Isaac Gross, Lecturer in Economics, Monash University"
     },
     {
      "title": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Astronomers unveil the most precise 3D map of the Milky Way ever compiled",
+   "published": "2026-12-02 09:01 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "View from The Hill: Chalmers sends strong message about federal implications of Victoria after PM plays them down",
    "published": "2026-12-02 08:38 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Michael Caine came from the working class. Today, he’d struggle to make it in the arts",
    "published": "2026-12-02 06:02 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Australia’s economic growth has slowed, making another RBA rate hike less likely",
-   "published": "2026-12-02 04:17 UTC"
   },
   {
    "region": "Oceania",
