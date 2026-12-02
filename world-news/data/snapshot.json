@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-02T07:01:40Z",
+ "generatedAt": "2026-12-02T08:01:35Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "La course à la présidence en Gambie est-elle serrée ? Ce qu'indiquent les sondages",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/la-course-a-la-presidence-en-gambie-est-elle-serree-ce-quindiquent-les-sondages-298012",
+     "published": "2026-12-02T06:55:00Z",
+     "summary": "",
+     "stale": false,
+     "author": "David Perfect, Visiting professor, University of Chester"
+    },
+    {
      "title": "Biogas from farm waste can offer clean energy and organic fertiliser – building a value chain in rural South Africa",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -185,16 +195,6 @@
      "summary": "",
      "stale": false,
      "author": "Thilivhali Rasimphi, Post-Doctoral Research Fellow, Department of Physics, University of Venda"
-    },
-    {
-     "title": "Bad men, good policies: why 4 east African dictators were so generous to refugees",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/bad-men-good-policies-why-4-east-african-dictators-were-so-generous-to-refugees-281255",
-     "published": "2026-12-01T14:25:22Z",
-     "summary": "",
-     "stale": false,
-     "author": "Julia Schweers, Research fellow, European University Institute"
     },
     {
      "title": "Justice reforms advance in courts, but stall at the top in Senegal",
@@ -769,13 +769,13 @@
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Biogas from farm waste can offer clean energy and organic fertiliser – building a value chain in rural South Africa",
-   "published": "2026-12-01 14:25 UTC"
+   "title": "La course à la présidence en Gambie est-elle serrée ? Ce qu'indiquent les sondages",
+   "published": "2026-12-02 06:55 UTC"
   },
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Bad men, good policies: why 4 east African dictators were so generous to refugees",
+   "title": "Biogas from farm waste can offer clean energy and organic fertiliser – building a value chain in rural South Africa",
    "published": "2026-12-01 14:25 UTC"
   },
   {
