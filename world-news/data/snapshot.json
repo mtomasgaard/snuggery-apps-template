@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-02T13:01:41Z",
+ "generatedAt": "2026-12-02T14:01:32Z",
  "regions": [
   {
    "key": "europe",
@@ -93,24 +93,24 @@
    "stale": false,
    "items": [
     {
-     "title": "Warren Buffett’s enormous charitable gifts reflected the ‘inner scorecard’ that guided his life",
+     "title": "Why a growing number of newborns are missing a vitamin K shot – and what parents should know before delivery day",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/warren-buffetts-enormous-charitable-gifts-reflected-the-inner-scorecard-that-guided-his-life-297119",
-     "published": "2026-12-02T01:49:53Z",
+     "link": "https://theconversation.com/why-a-growing-number-of-newborns-are-missing-a-vitamin-k-shot-and-what-parents-should-know-before-delivery-day-294865",
+     "published": "2026-12-02T13:37:12Z",
      "summary": "",
      "stale": false,
-     "author": "John M. Longo, Distinguished Professor of Finance, Rutgers University - Newark"
+     "author": "Katheryn D. Hudon, Associate Professor of Medicine, Pacific Northwest University of Health Sciences"
     },
     {
-     "title": "Where cities flood isn’t always where the rain falls",
+     "title": "Why MLB owners are willing to risk a lost season to get a salary cap",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/where-cities-flood-isnt-always-where-the-rain-falls-297145",
-     "published": "2026-12-01T20:44:18Z",
+     "link": "https://theconversation.com/why-mlb-owners-are-willing-to-risk-a-lost-season-to-get-a-salary-cap-298056",
+     "published": "2026-12-02T13:37:00Z",
      "summary": "",
      "stale": false,
-     "author": "Ashish Sharma, Head, Climate Hub & Climate and Urban Sustainability Lead, Discovery Partners Institute, University of Illinois Urbana–Champaign, University of…"
+     "author": "Mitchell Nathanson, Professor of Law, Villanova University"
     },
     {
      "title": "COP 31 was a flop — so where do Small Island Developing States go from here?",
@@ -177,24 +177,24 @@
    "stale": false,
    "items": [
     {
-     "title": "La course à la présidence en Gambie est-elle serrée ? Ce qu'indiquent les sondages",
+     "title": "Nigeria and Kenya have a money laundering problem – what reforms have missed",
      "source": "The Conversation",
      "feed": "tc-africa",
-     "link": "https://theconversation.com/la-course-a-la-presidence-en-gambie-est-elle-serree-ce-quindiquent-les-sondages-298012",
-     "published": "2026-12-02T06:55:00Z",
+     "link": "https://theconversation.com/nigeria-and-kenya-have-a-money-laundering-problem-what-reforms-have-missed-291407",
+     "published": "2026-12-02T13:20:48Z",
      "summary": "",
      "stale": false,
-     "author": "David Perfect, Visiting professor, University of Chester"
+     "author": "Joy Malala, Associate Professor, University of Warwick"
     },
     {
-     "title": "Biogas from farm waste can offer clean energy and organic fertiliser – building a value chain in rural South Africa",
+     "title": "South Africa’s insects are under threat, but conservation is being held back by knowledge gaps",
      "source": "The Conversation",
      "feed": "tc-africa",
-     "link": "https://theconversation.com/biogas-from-farm-waste-can-offer-clean-energy-and-organic-fertiliser-building-a-value-chain-in-rural-south-africa-293905",
-     "published": "2026-12-01T14:25:32Z",
+     "link": "https://theconversation.com/south-africas-insects-are-under-threat-but-conservation-is-being-held-back-by-knowledge-gaps-293047",
+     "published": "2026-12-02T13:20:18Z",
      "summary": "",
      "stale": false,
-     "author": "Thilivhali Rasimphi, Post-Doctoral Research Fellow, Department of Physics, University of Venda"
+     "author": "Charlene Janion-Scheepers, Lecturer - Biological Sciences, University of Cape Town"
     },
     {
      "title": "Justice reforms advance in courts, but stall at the top in Senegal",
@@ -344,6 +344,15 @@
    "stale": false,
    "items": [
     {
+     "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
+     "source": "UN News",
+     "feed": "un-asia-pacific",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168915",
+     "published": "2026-12-02T12:00:00Z",
+     "summary": "More than a dozen children have been killed in recent airstrikes in Myanmar, the UN Children’s Fund (UNICEF) reported on Wednesday, calling for greater protection of boys and girls as escalating violence continues…",
+     "stale": false
+    },
+    {
      "title": "A veteran labour rights activist discusses Hong Kong’s high construction industry fatality rate",
      "source": "Global Voices",
      "feed": "gv-east-asia",
@@ -390,15 +399,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/11/1168878",
      "published": "2026-11-26T12:00:00Z",
      "summary": "Irina* paced the apartment. Her husband had come home drunk again, and she knew the beatings would follow.",
-     "stale": false
-    },
-    {
-     "title": "‘I had a better life in Iran’: Afghan women forced home struggle to rebuild",
-     "source": "UN News",
-     "feed": "un-asia-pacific",
-     "link": "https://news.un.org/feed/view/en/story/2026/11/1168852",
-     "published": "2026-11-22T12:00:00Z",
-     "summary": "For five years, Zahra cared for an elderly woman in Iran and earned enough to get by. Now back in Herat, western Afghanistan, the 28-year-old trained midwife is unemployed. She lives with her parents and siblings, apart…",
      "stale": false
     },
     {
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Warren Buffett’s enormous charitable gifts reflected the ‘inner scorecard’ that guided his life",
-   "published": "2026-12-02 01:49 UTC"
+   "title": "Why a growing number of newborns are missing a vitamin K shot – and what parents should know before delivery day",
+   "published": "2026-12-02 13:37 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Where cities flood isn’t always where the rain falls",
-   "published": "2026-12-01 20:44 UTC"
+   "title": "Why MLB owners are willing to risk a lost season to get a salary cap",
+   "published": "2026-12-02 13:37 UTC"
   },
   {
    "region": "Americas",
@@ -769,14 +769,14 @@
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "La course à la présidence en Gambie est-elle serrée ? Ce qu'indiquent les sondages",
-   "published": "2026-12-02 06:55 UTC"
+   "title": "Nigeria and Kenya have a money laundering problem – what reforms have missed",
+   "published": "2026-12-02 13:20 UTC"
   },
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Biogas from farm waste can offer clean energy and organic fertiliser – building a value chain in rural South Africa",
-   "published": "2026-12-01 14:25 UTC"
+   "title": "South Africa’s insects are under threat, but conservation is being held back by knowledge gaps",
+   "published": "2026-12-02 13:20 UTC"
   },
   {
    "region": "Africa",
@@ -864,6 +864,12 @@
   },
   {
    "region": "Asia",
+   "source": "UN News",
+   "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
+   "published": "2026-12-02 12:00 UTC"
+  },
+  {
+   "region": "Asia",
    "source": "Global Voices",
    "title": "A veteran labour rights activist discusses Hong Kong’s high construction industry fatality rate",
    "published": "2026-12-02 08:18 UTC"
@@ -891,12 +897,6 @@
    "source": "UN News",
    "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
    "published": "2026-11-26 12:00 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "UN News",
-   "title": "‘I had a better life in Iran’: Afghan women forced home struggle to rebuild",
-   "published": "2026-11-22 12:00 UTC"
   },
   {
    "region": "Asia",
