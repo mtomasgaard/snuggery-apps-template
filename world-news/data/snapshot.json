@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-03T01:01:36Z",
+ "generatedAt": "2026-12-03T02:01:25Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Is Myanmar’s military regime gaining legitimacy from the international community?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/is-myanmars-military-regime-gaining-legitimacy-from-the-international-community-296055",
+     "published": "2026-12-03T00:47:32Z",
+     "summary": "",
+     "stale": false,
+     "author": "Nicholas Coppel, Honorary Fellow, School of Social and Political Sciences, The University of Melbourne"
+    },
+    {
      "title": "Energy-efficient homes can cut costs for renters – but what’s in it for landlords? This approach could bridge the divide",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Abhinav Chopra, Researcher in Cyber Security and Critical Infra, University of Auckland, Waipapa Taumata Rau"
-    },
-    {
-     "title": "With glitter, grief and a little rebellion, Miss Sultanah puts the disability community in focus",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/with-glitter-grief-and-a-little-rebellion-miss-sultanah-puts-the-disability-community-in-focus-296950",
-     "published": "2026-12-02T18:55:20Z",
-     "summary": "",
-     "stale": false,
-     "author": "Radha O'Meara, Seinor Lecturer in Screenwriting, The University of Melbourne"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Is Myanmar’s military regime gaining legitimacy from the international community?",
+   "published": "2026-12-03 00:47 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Energy-efficient homes can cut costs for renters – but what’s in it for landlords? This approach could bridge the divide",
    "published": "2026-12-02 23:00 UTC"
   },
@@ -932,12 +938,6 @@
    "region": "Oceania",
    "source": "The Conversation",
    "title": "Cyber attacks are on the rise in NZ – here’s how households and businesses can limit the impact",
-   "published": "2026-12-02 18:55 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "With glitter, grief and a little rebellion, Miss Sultanah puts the disability community in focus",
    "published": "2026-12-02 18:55 UTC"
   },
   {
