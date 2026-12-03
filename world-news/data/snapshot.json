@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-03T19:01:37Z",
+ "generatedAt": "2026-12-03T20:01:31Z",
  "regions": [
   {
    "key": "europe",
@@ -429,9 +429,39 @@
    "stale": false,
    "items": [
     {
-     "title": "The science of summer: El Niño isn’t the only ingredient in NZ’s climate mix this season",
+     "title": "Study finds Middle Eastern music more likely to sound ‘scary’ to Westerners than other traditions",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/study-finds-middle-eastern-music-more-likely-to-sound-scary-to-westerners-than-other-traditions-291459",
+     "published": "2026-12-03T19:15:21Z",
+     "summary": "",
+     "stale": false,
+     "author": "Marjorie G. Li, PhD in Cross-Cultural Music Psychology, Macquarie University"
+    },
+    {
+     "title": "Once again, Kathi-Thanda Lake Eyre and its free flowing rivers are under threat",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/once-again-kathi-thanda-lake-eyre-and-its-free-flowing-rivers-are-under-threat-297644",
+     "published": "2026-12-03T19:15:03Z",
+     "summary": "",
+     "stale": false,
+     "author": "Richard Kingsford, Professor, School of Biological, Earth and Environmental Sciences, UNSW"
+    },
+    {
+     "title": "Friday essay: literary feuds are often personal, but they are evidence of a culture that takes literature seriously",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/friday-essay-literary-feuds-are-often-personal-but-they-are-evidence-of-a-culture-that-takes-literature-seriously-280720",
+     "published": "2026-12-03T19:14:49Z",
+     "summary": "",
+     "stale": false,
+     "author": "Dan Dixon, Associate Lecturer in English and Writing, University of Sydney"
+    },
+    {
+     "title": "The science of summer: El Niño isn’t the only ingredient in NZ’s climate mix this season",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/the-science-of-summer-el-nino-isnt-the-only-ingredient-in-nzs-climate-mix-this-season-298003",
      "published": "2026-12-03T16:51:28Z",
      "summary": "",
@@ -439,44 +469,14 @@
      "author": "Jim Salinger, Adjunct Research Fellow, School of Geography, Environmental and Earth Sciences, Te Herenga Waka — Victoria University of Wellington"
     },
     {
-     "title": "Europe’s nationalist turn reveals what happens when economic anxiety meets new media",
+     "title": "AI breakthroughs in maths and science are posing existential questions for scientists",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/europes-nationalist-turn-reveals-what-happens-when-economic-anxiety-meets-new-media-298042",
-     "published": "2026-12-03T13:57:24Z",
+     "link": "https://theconversation.com/ai-breakthroughs-in-maths-and-science-are-posing-existential-questions-for-scientists-298030",
+     "published": "2026-12-03T16:02:17Z",
      "summary": "",
      "stale": false,
-     "author": "Amir Keshtiban, Associate Professor in Critical Organisation Studies, York St John University"
-    },
-    {
-     "title": "Politics with Michelle Grattan: Angus Taylor promises not to break election commitments",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/politics-with-michelle-grattan-angus-taylor-promises-not-to-break-election-commitments-298231",
-     "published": "2026-12-03T09:29:53Z",
-     "summary": "",
-     "stale": false,
-     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
-    },
-    {
-     "title": "Netflix Pride and Prejudice: a winning blend of tradition and modern reinterpretation",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/netflix-pride-and-prejudice-a-winning-blend-of-tradition-and-modern-reinterpretation-298054",
-     "published": "2026-12-03T08:33:39Z",
-     "summary": "",
-     "stale": false,
-     "author": "Emrys D. Jones, Senior Lecturer in Eighteenth-Century Literature and Culture, King's College London"
-    },
-    {
-     "title": "Grattan on Friday: a ‘savings’ mini-budget could be quite tart for some voters",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/grattan-on-friday-a-savings-mini-budget-could-be-quite-tart-for-some-voters-297526",
-     "published": "2026-12-03T06:39:33Z",
-     "summary": "",
-     "stale": false,
-     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+     "author": "Gemma Ware, Head of Audio, The Conversation UK, The Conversation"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -913,32 +913,32 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Study finds Middle Eastern music more likely to sound ‘scary’ to Westerners than other traditions",
+   "published": "2026-12-03 19:15 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Once again, Kathi-Thanda Lake Eyre and its free flowing rivers are under threat",
+   "published": "2026-12-03 19:15 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Friday essay: literary feuds are often personal, but they are evidence of a culture that takes literature seriously",
+   "published": "2026-12-03 19:14 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "The science of summer: El Niño isn’t the only ingredient in NZ’s climate mix this season",
    "published": "2026-12-03 16:51 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Europe’s nationalist turn reveals what happens when economic anxiety meets new media",
-   "published": "2026-12-03 13:57 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Politics with Michelle Grattan: Angus Taylor promises not to break election commitments",
-   "published": "2026-12-03 09:29 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Netflix Pride and Prejudice: a winning blend of tradition and modern reinterpretation",
-   "published": "2026-12-03 08:33 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Grattan on Friday: a ‘savings’ mini-budget could be quite tart for some voters",
-   "published": "2026-12-03 06:39 UTC"
+   "title": "AI breakthroughs in maths and science are posing existential questions for scientists",
+   "published": "2026-12-03 16:02 UTC"
   },
   {
    "region": "Oceania",
