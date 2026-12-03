@@ -1,12 +1,22 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-03T16:01:28Z",
+ "generatedAt": "2026-12-03T17:01:51Z",
  "regions": [
   {
    "key": "europe",
    "name": "Europe",
    "stale": false,
    "items": [
+    {
+     "title": "Albania’s recent protests sparked misleading claims cross borders and screens",
+     "source": "Global Voices",
+     "feed": "gv-eastern-europe",
+     "link": "https://globalvoices.org/2026/12/03/albanias-recent-protests-sparked-misleading-claims-cross-borders-and-screens/",
+     "published": "2026-12-03T17:00:23Z",
+     "summary": "As youth-led protests sparked street clashes in Albania, a parallel battle unfolded online. Recycled foreign footage, AI-generated images, and unverified claims attempted to distort the perceptions of the demonstrations.",
+     "stale": false,
+     "author": "Faktoje Center"
+    },
     {
      "title": "From techno dance parties to podcasting: Multitalented Cúán de Búrca’s efforts to revitalize the Irish language",
      "source": "Global Voices",
@@ -64,16 +74,6 @@
      "summary": "Macau recorded its first conviction under the city’s national security law on November 6, 2026, sentencing 69-year-old former lawmaker Au Kam San to 12.5 years in prison. Observers call it an “unfair” “sham trial”",
      "stale": false,
      "author": "Global Voices East Asia"
-    },
-    {
-     "title": "How people in Montenegro are making their country cleaner",
-     "source": "Global Voices",
-     "feed": "gv-eastern-europe",
-     "link": "https://globalvoices.org/2026/11/07/how-people-in-montenegro-are-making-their-country-cleaner/",
-     "published": "2026-11-07T08:09:15Z",
-     "summary": "While Montenegro works to align its waste management with EU directives, ordinary citizens are taking practical steps to improve the situation now.",
-     "stale": false,
-     "author": "Daria Dergacheva"
     },
     {
      "title": "When chatbots become ‘answer engines’: AI, geopolitics and truth",
@@ -187,6 +187,15 @@
      "author": "Nikolaos Kargopoulos, Post-doctoral fellow, Department of Biological Sciences, University of Cape Town"
     },
     {
+     "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168923",
+     "published": "2026-12-03T12:00:00Z",
+     "summary": "The top United Nations official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala on Wednesday night.",
+     "stale": false
+    },
+    {
      "title": "Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -243,15 +252,6 @@
      "summary": "\"The law guarantees freedom of expression, but people who criticize the government face arrest, intimidation, and, in some cases, alleged abduction.\"",
      "stale": false,
      "author": "Zita Zage"
-    },
-    {
-     "title": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/11/1168883",
-     "published": "2026-11-26T12:00:00Z",
-     "summary": "United Nations peacekeepers in the Democratic Republic of the Congo (DRC) have stepped up efforts to protect civilians in Ebola-hit Ituri province following renewed armed clashes in Djugu territory.",
-     "stale": false
     }
    ]
   },
@@ -429,6 +429,26 @@
    "stale": false,
    "items": [
     {
+     "title": "The science of summer: El Niño isn’t the only ingredient in NZ’s climate mix this season",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/the-science-of-summer-el-nino-isnt-the-only-ingredient-in-nzs-climate-mix-this-season-298003",
+     "published": "2026-12-03T16:51:28Z",
+     "summary": "",
+     "stale": false,
+     "author": "Jim Salinger, Adjunct Research Fellow, School of Geography, Environmental and Earth Sciences, Te Herenga Waka — Victoria University of Wellington"
+    },
+    {
+     "title": "Europe’s nationalist turn reveals what happens when economic anxiety meets new media",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/europes-nationalist-turn-reveals-what-happens-when-economic-anxiety-meets-new-media-298042",
+     "published": "2026-12-03T13:57:24Z",
+     "summary": "",
+     "stale": false,
+     "author": "Amir Keshtiban, Associate Professor in Critical Organisation Studies, York St John University"
+    },
+    {
      "title": "Politics with Michelle Grattan: Angus Taylor promises not to break election commitments",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -457,26 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Margaret Murray, Senior Lecturer, Nutrition, Swinburne University of Technology"
-    },
-    {
-     "title": "Scientists find hidden traces of an ancient mountain range bigger than anything on Earth today",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/scientists-find-hidden-traces-of-an-ancient-mountain-range-bigger-than-anything-on-earth-today-297510",
-     "published": "2026-12-02T22:40:15Z",
-     "summary": "",
-     "stale": false,
-     "author": "Alan Collins, Douglas Mawson Professor of Earth Sciences, Adelaide University"
-    },
-    {
-     "title": "‘I refuse to be an absentee dad.’ Kieran McAnulty and the dilemmas of being a parent in power",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/i-refuse-to-be-an-absentee-dad-kieran-mcanulty-and-the-dilemmas-of-being-a-parent-in-power-298122",
-     "published": "2026-12-02T22:32:59Z",
-     "summary": "",
-     "stale": false,
-     "author": "Claire Timperley, Associate Professor of Politics, Te Herenga Waka — Victoria University of Wellington"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -673,6 +673,12 @@
   {
    "region": "Europe",
    "source": "Global Voices",
+   "title": "Albania’s recent protests sparked misleading claims cross borders and screens",
+   "published": "2026-12-03 17:00 UTC"
+  },
+  {
+   "region": "Europe",
+   "source": "Global Voices",
    "title": "From techno dance parties to podcasting: Multitalented Cúán de Búrca’s efforts to revitalize the Irish language",
    "published": "2026-12-03 08:55 UTC"
   },
@@ -705,12 +711,6 @@
    "source": "Global Voices",
    "title": "Ex-lawmaker sentenced to 12.5 years in prison in closed-door trial in Macau",
    "published": "2026-11-10 05:36 UTC"
-  },
-  {
-   "region": "Europe",
-   "source": "Global Voices",
-   "title": "How people in Montenegro are making their country cleaner",
-   "published": "2026-11-07 08:09 UTC"
   },
   {
    "region": "Europe",
@@ -774,6 +774,12 @@
   },
   {
    "region": "Africa",
+   "source": "UN News",
+   "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+   "published": "2026-12-03 12:00 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "The Conversation",
    "title": "Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud",
    "published": "2026-12-03 08:21 UTC"
@@ -807,12 +813,6 @@
    "source": "Global Voices",
    "title": "Who speaks for the voiceless in Tanzania?",
    "published": "2026-11-27 07:54 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "DR Congo: Peacekepers step up civilian protection amid fighting in Ituri",
-   "published": "2026-11-26 12:00 UTC"
   },
   {
    "region": "Middle East",
@@ -913,6 +913,18 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "The science of summer: El Niño isn’t the only ingredient in NZ’s climate mix this season",
+   "published": "2026-12-03 16:51 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Europe’s nationalist turn reveals what happens when economic anxiety meets new media",
+   "published": "2026-12-03 13:57 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Politics with Michelle Grattan: Angus Taylor promises not to break election commitments",
    "published": "2026-12-03 09:29 UTC"
   },
@@ -927,18 +939,6 @@
    "source": "The Conversation",
    "title": "Is it OK to eat red meat? Is fruit juice actually healthy? New dietary advice has the answers",
    "published": "2026-12-03 05:02 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Scientists find hidden traces of an ancient mountain range bigger than anything on Earth today",
-   "published": "2026-12-02 22:40 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "‘I refuse to be an absentee dad.’ Kieran McAnulty and the dilemmas of being a parent in power",
-   "published": "2026-12-02 22:32 UTC"
   },
   {
    "region": "Oceania",
