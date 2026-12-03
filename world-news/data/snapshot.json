@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-03T05:18:11Z",
+ "generatedAt": "2026-12-03T06:01:26Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Is it OK to eat red meat? Is fruit juice actually healthy? New dietary advice has the answers",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/is-it-ok-to-eat-red-meat-is-fruit-juice-actually-healthy-new-dietary-advice-has-the-answers-297634",
+     "published": "2026-12-03T05:02:44Z",
+     "summary": "",
+     "stale": false,
+     "author": "Margaret Murray, Senior Lecturer, Nutrition, Swinburne University of Technology"
+    },
+    {
      "title": "Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Isabelle Hesse, Associate Professor, English and Writing, University of Sydney"
-    },
-    {
-     "title": "Is Myanmar’s military regime gaining legitimacy from the international community?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/is-myanmars-military-regime-gaining-legitimacy-from-the-international-community-296055",
-     "published": "2026-12-03T00:47:32Z",
-     "summary": "",
-     "stale": false,
-     "author": "Nicholas Coppel, Honorary Fellow, School of Social and Political Sciences, The University of Melbourne"
     },
     {
      "title": "Scientists find hidden traces of an ancient mountain range bigger than anything on Earth today",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Is it OK to eat red meat? Is fruit juice actually healthy? New dietary advice has the answers",
+   "published": "2026-12-03 05:02 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too",
    "published": "2026-12-03 02:47 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Calls to remove a classic novel from the high school curriculum misconstrue the meaning of its violence",
    "published": "2026-12-03 02:38 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Is Myanmar’s military regime gaining legitimacy from the international community?",
-   "published": "2026-12-03 00:47 UTC"
   },
   {
    "region": "Oceania",
