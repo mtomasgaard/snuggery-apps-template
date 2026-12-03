@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-03T09:01:33Z",
+ "generatedAt": "2026-12-03T10:01:28Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Politics with Michelle Grattan: Angus Taylor promises not to break election commitments",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/politics-with-michelle-grattan-angus-taylor-promises-not-to-break-election-commitments-298231",
+     "published": "2026-12-03T09:29:53Z",
+     "summary": "",
+     "stale": false,
+     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+    },
+    {
      "title": "Grattan on Friday: a ‘savings’ mini-budget could be quite tart for some voters",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Margaret Murray, Senior Lecturer, Nutrition, Swinburne University of Technology"
-    },
-    {
-     "title": "Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/garment-workers-in-cambodia-are-feeling-the-heat-from-climate-change-fashion-brands-soon-will-too-295335",
-     "published": "2026-12-03T02:47:59Z",
-     "summary": "",
-     "stale": false,
-     "author": "Alice Payne, Professor and Dean of the School of Fashion and Textiles, RMIT, RMIT University"
     },
     {
      "title": "Scientists find hidden traces of an ancient mountain range bigger than anything on Earth today",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Politics with Michelle Grattan: Angus Taylor promises not to break election commitments",
+   "published": "2026-12-03 09:29 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Grattan on Friday: a ‘savings’ mini-budget could be quite tart for some voters",
    "published": "2026-12-03 06:39 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Is it OK to eat red meat? Is fruit juice actually healthy? New dietary advice has the answers",
    "published": "2026-12-03 05:02 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too",
-   "published": "2026-12-03 02:47 UTC"
   },
   {
    "region": "Oceania",
