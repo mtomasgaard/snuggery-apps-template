@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-03T20:01:31Z",
+ "generatedAt": "2026-12-03T21:01:30Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Prehistoric seafarers carried live wallabies to a remote Indonesian island 42,000 years ago",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/prehistoric-seafarers-carried-live-wallabies-to-a-remote-indonesian-island-42-000-years-ago-294466",
+     "published": "2026-12-03T19:39:38Z",
+     "summary": "",
+     "stale": false,
+     "author": "Shimona Kealy, Postdoctoral Researcher, College of Asia & the Pacific, Australian National University"
+    },
+    {
      "title": "Study finds Middle Eastern music more likely to sound ‘scary’ to Westerners than other traditions",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Richard Kingsford, Professor, School of Biological, Earth and Environmental Sciences, UNSW"
-    },
-    {
-     "title": "Friday essay: literary feuds are often personal, but they are evidence of a culture that takes literature seriously",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/friday-essay-literary-feuds-are-often-personal-but-they-are-evidence-of-a-culture-that-takes-literature-seriously-280720",
-     "published": "2026-12-03T19:14:49Z",
-     "summary": "",
-     "stale": false,
-     "author": "Dan Dixon, Associate Lecturer in English and Writing, University of Sydney"
     },
     {
      "title": "The science of summer: El Niño isn’t the only ingredient in NZ’s climate mix this season",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Prehistoric seafarers carried live wallabies to a remote Indonesian island 42,000 years ago",
+   "published": "2026-12-03 19:39 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Study finds Middle Eastern music more likely to sound ‘scary’ to Westerners than other traditions",
    "published": "2026-12-03 19:15 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Once again, Kathi-Thanda Lake Eyre and its free flowing rivers are under threat",
    "published": "2026-12-03 19:15 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Friday essay: literary feuds are often personal, but they are evidence of a culture that takes literature seriously",
-   "published": "2026-12-03 19:14 UTC"
   },
   {
    "region": "Oceania",
