@@ -1,12 +1,22 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-03T08:01:37Z",
+ "generatedAt": "2026-12-03T09:01:33Z",
  "regions": [
   {
    "key": "europe",
    "name": "Europe",
    "stale": false,
    "items": [
+    {
+     "title": "From techno dance parties to podcasting: Multitalented Cúán de Búrca’s efforts to revitalize the Irish language",
+     "source": "Global Voices",
+     "feed": "gv-western-europe",
+     "link": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language/",
+     "published": "2026-12-03T08:55:13Z",
+     "summary": "“If you live outside a city or the Gaeltacht, it can be difficult to find opportunities to use your Irish in person, so it’s good to have that online community.”",
+     "stale": false,
+     "author": "Eduardo Avila"
+    },
     {
      "title": "New West Africa sea tragedy believed to leave more than 100 dead",
      "source": "UN News",
@@ -74,16 +84,6 @@
      "summary": "As AI chatbots become everyday sources of information, research from Kosovo raises questions about how these systems present and sometimes distort geopolitical narratives.",
      "stale": false,
      "author": "Guest Contributor"
-    },
-    {
-     "title": "What telecoms leave behind when they exit a country",
-     "source": "Global Voices",
-     "feed": "gv-western-europe",
-     "link": "https://globalvoices.org/2026/10/22/what-telecoms-leave-behind-when-they-exit-a-country/",
-     "published": "2026-10-22T12:20:06Z",
-     "summary": "“While the network will continue to provide service to users, the transparency practices and internal procedures and protocols for data safeguards may change after a sale.”",
-     "stale": false,
-     "author": "Ranking Digital Rights"
     }
    ]
   },
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/comment-les-dechets-agricoles-peuvent-produire-de-lenergie-et-fertiliser-les-sols-en-afrique-du-sud-297685",
+     "published": "2026-12-03T08:21:16Z",
+     "summary": "",
+     "stale": false,
+     "author": "Thilivhali Rasimphi, Post-Doctoral Research Fellow, Department of Physics, University of Venda"
+    },
+    {
      "title": "Ugandan fishing communities wait for accountability over a conservation project that led to violence and killings",
      "source": "Global Voices",
      "feed": "gv-africa",
@@ -195,16 +205,6 @@
      "summary": "",
      "stale": false,
      "author": "Joy Malala, Associate Professor, University of Warwick"
-    },
-    {
-     "title": "South Africa’s insects are under threat, but conservation is being held back by knowledge gaps",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/south-africas-insects-are-under-threat-but-conservation-is-being-held-back-by-knowledge-gaps-293047",
-     "published": "2026-12-02T13:20:18Z",
-     "summary": "",
-     "stale": false,
-     "author": "Charlene Janion-Scheepers, Lecturer - Biological Sciences, University of Cape Town"
     },
     {
      "title": "Horn of Africa: ‘Famine is never inevitable’: Guterres calls for immediate action to save lives",
@@ -672,6 +672,12 @@
  "ask": [
   {
    "region": "Europe",
+   "source": "Global Voices",
+   "title": "From techno dance parties to podcasting: Multitalented Cúán de Búrca’s efforts to revitalize the Irish language",
+   "published": "2026-12-03 08:55 UTC"
+  },
+  {
+   "region": "Europe",
    "source": "UN News",
    "title": "New West Africa sea tragedy believed to leave more than 100 dead",
    "published": "2026-12-02 12:00 UTC"
@@ -711,12 +717,6 @@
    "source": "Global Voices",
    "title": "When chatbots become ‘answer engines’: AI, geopolitics and truth",
    "published": "2026-10-30 19:30 UTC"
-  },
-  {
-   "region": "Europe",
-   "source": "Global Voices",
-   "title": "What telecoms leave behind when they exit a country",
-   "published": "2026-10-22 12:20 UTC"
   },
   {
    "region": "Americas",
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "The Conversation",
+   "title": "Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud",
+   "published": "2026-12-03 08:21 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "Global Voices",
    "title": "Ugandan fishing communities wait for accountability over a conservation project that led to violence and killings",
    "published": "2026-12-02 23:18 UTC"
@@ -776,12 +782,6 @@
    "region": "Africa",
    "source": "The Conversation",
    "title": "Nigeria and Kenya have a money laundering problem – what reforms have missed",
-   "published": "2026-12-02 13:20 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "South Africa’s insects are under threat, but conservation is being held back by knowledge gaps",
    "published": "2026-12-02 13:20 UTC"
   },
   {
