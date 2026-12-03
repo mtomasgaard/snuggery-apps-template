@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-03T06:01:26Z",
+ "generatedAt": "2026-12-03T07:01:37Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Grattan on Friday: a ‘savings’ mini-budget could be quite tart for some voters",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/grattan-on-friday-a-savings-mini-budget-could-be-quite-tart-for-some-voters-297526",
+     "published": "2026-12-03T06:39:33Z",
+     "summary": "",
+     "stale": false,
+     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+    },
+    {
      "title": "Is it OK to eat red meat? Is fruit juice actually healthy? New dietary advice has the answers",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Alice Payne, Professor and Dean of the School of Fashion and Textiles, RMIT, RMIT University"
-    },
-    {
-     "title": "Calls to remove a classic novel from the high school curriculum misconstrue the meaning of its violence",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/calls-to-remove-a-classic-novel-from-the-high-school-curriculum-misconstrue-the-meaning-of-its-violence-298137",
-     "published": "2026-12-03T02:38:09Z",
-     "summary": "",
-     "stale": false,
-     "author": "Isabelle Hesse, Associate Professor, English and Writing, University of Sydney"
     },
     {
      "title": "Scientists find hidden traces of an ancient mountain range bigger than anything on Earth today",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Grattan on Friday: a ‘savings’ mini-budget could be quite tart for some voters",
+   "published": "2026-12-03 06:39 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Is it OK to eat red meat? Is fruit juice actually healthy? New dietary advice has the answers",
    "published": "2026-12-03 05:02 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too",
    "published": "2026-12-03 02:47 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Calls to remove a classic novel from the high school curriculum misconstrue the meaning of its violence",
-   "published": "2026-12-03 02:38 UTC"
   },
   {
    "region": "Oceania",
