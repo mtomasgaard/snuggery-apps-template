@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-03T22:01:32Z",
+ "generatedAt": "2026-12-03T23:01:24Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "‘A sharp flash of light’: the lost memoir of a Hiroshima survivor vividly recalls the blast",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/a-sharp-flash-of-light-the-lost-memoir-of-a-hiroshima-survivor-vividly-recalls-the-blast-296512",
+     "published": "2026-12-03T22:19:34Z",
+     "summary": "",
+     "stale": false,
+     "author": "Jindan Ni, Senior Lecturer, Global and Language Studies, RMIT University"
+    },
+    {
      "title": "Prehistoric seafarers carried live wallabies to a remote Indonesian island 42,000 years ago",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Marjorie G. Li, PhD in Cross-Cultural Music Psychology, Macquarie University"
-    },
-    {
-     "title": "Once again, Kathi-Thanda Lake Eyre and its free flowing rivers are under threat",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/once-again-kathi-thanda-lake-eyre-and-its-free-flowing-rivers-are-under-threat-297644",
-     "published": "2026-12-03T19:15:03Z",
-     "summary": "",
-     "stale": false,
-     "author": "Richard Kingsford, Professor, School of Biological, Earth and Environmental Sciences, UNSW"
     },
     {
      "title": "The science of summer: El Niño isn’t the only ingredient in NZ’s climate mix this season",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "‘A sharp flash of light’: the lost memoir of a Hiroshima survivor vividly recalls the blast",
+   "published": "2026-12-03 22:19 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Prehistoric seafarers carried live wallabies to a remote Indonesian island 42,000 years ago",
    "published": "2026-12-03 19:39 UTC"
   },
@@ -920,12 +926,6 @@
    "region": "Oceania",
    "source": "The Conversation",
    "title": "Study finds Middle Eastern music more likely to sound ‘scary’ to Westerners than other traditions",
-   "published": "2026-12-03 19:15 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Once again, Kathi-Thanda Lake Eyre and its free flowing rivers are under threat",
    "published": "2026-12-03 19:15 UTC"
   },
   {
