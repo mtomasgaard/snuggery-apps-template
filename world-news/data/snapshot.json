@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-03T03:01:32Z",
+ "generatedAt": "2026-12-03T04:01:31Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,26 @@
    "stale": false,
    "items": [
     {
+     "title": "Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/garment-workers-in-cambodia-are-feeling-the-heat-from-climate-change-fashion-brands-soon-will-too-295335",
+     "published": "2026-12-03T02:47:59Z",
+     "summary": "",
+     "stale": false,
+     "author": "Alice Payne, Professor and Dean of the School of Fashion and Textiles, RMIT, RMIT University"
+    },
+    {
+     "title": "Calls to remove a classic novel from the high school curriculum misconstrue the meaning of its violence",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/calls-to-remove-a-classic-novel-from-the-high-school-curriculum-misconstrue-the-meaning-of-its-violence-298137",
+     "published": "2026-12-03T02:38:09Z",
+     "summary": "",
+     "stale": false,
+     "author": "Isabelle Hesse, Associate Professor, English and Writing, University of Sydney"
+    },
+    {
      "title": "Is Myanmar’s military regime gaining legitimacy from the international community?",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -439,19 +459,9 @@
      "author": "Nicholas Coppel, Honorary Fellow, School of Social and Political Sciences, The University of Melbourne"
     },
     {
-     "title": "Energy-efficient homes can cut costs for renters – but what’s in it for landlords? This approach could bridge the divide",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/energy-efficient-homes-can-cut-costs-for-renters-but-whats-in-it-for-landlords-this-approach-could-bridge-the-divide-295976",
-     "published": "2026-12-02T23:00:27Z",
-     "summary": "",
-     "stale": false,
-     "author": "Fernanda Mata, Research Fellow, BehaviourWorks, Monash University"
-    },
-    {
      "title": "Scientists find hidden traces of an ancient mountain range bigger than anything on Earth today",
      "source": "The Conversation",
-     "feed": "tc-au",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/scientists-find-hidden-traces-of-an-ancient-mountain-range-bigger-than-anything-on-earth-today-297510",
      "published": "2026-12-02T22:40:15Z",
      "summary": "",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Claire Timperley, Associate Professor of Politics, Te Herenga Waka — Victoria University of Wellington"
-    },
-    {
-     "title": "Cyber attacks are on the rise in NZ – here’s how households and businesses can limit the impact",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/cyber-attacks-are-on-the-rise-in-nz-heres-how-households-and-businesses-can-limit-the-impact-297641",
-     "published": "2026-12-02T18:55:38Z",
-     "summary": "",
-     "stale": false,
-     "author": "Abhinav Chopra, Researcher in Cyber Security and Critical Infra, University of Auckland, Waipapa Taumata Rau"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -913,14 +913,20 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Is Myanmar’s military regime gaining legitimacy from the international community?",
-   "published": "2026-12-03 00:47 UTC"
+   "title": "Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too",
+   "published": "2026-12-03 02:47 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Energy-efficient homes can cut costs for renters – but what’s in it for landlords? This approach could bridge the divide",
-   "published": "2026-12-02 23:00 UTC"
+   "title": "Calls to remove a classic novel from the high school curriculum misconstrue the meaning of its violence",
+   "published": "2026-12-03 02:38 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Is Myanmar’s military regime gaining legitimacy from the international community?",
+   "published": "2026-12-03 00:47 UTC"
   },
   {
    "region": "Oceania",
@@ -933,12 +939,6 @@
    "source": "The Conversation",
    "title": "‘I refuse to be an absentee dad.’ Kieran McAnulty and the dilemmas of being a parent in power",
    "published": "2026-12-02 22:32 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Cyber attacks are on the rise in NZ – here’s how households and businesses can limit the impact",
-   "published": "2026-12-02 18:55 UTC"
   },
   {
    "region": "Oceania",
