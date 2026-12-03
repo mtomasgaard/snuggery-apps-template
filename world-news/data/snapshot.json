@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-03T17:01:51Z",
+ "generatedAt": "2026-12-03T18:01:30Z",
  "regions": [
   {
    "key": "europe",
@@ -431,7 +431,7 @@
     {
      "title": "The science of summer: El Niño isn’t the only ingredient in NZ’s climate mix this season",
      "source": "The Conversation",
-     "feed": "tc-nz",
+     "feed": "tc-au",
      "link": "https://theconversation.com/the-science-of-summer-el-nino-isnt-the-only-ingredient-in-nzs-climate-mix-this-season-298003",
      "published": "2026-12-03T16:51:28Z",
      "summary": "",
@@ -459,6 +459,16 @@
      "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
     },
     {
+     "title": "Netflix Pride and Prejudice: a winning blend of tradition and modern reinterpretation",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/netflix-pride-and-prejudice-a-winning-blend-of-tradition-and-modern-reinterpretation-298054",
+     "published": "2026-12-03T08:33:39Z",
+     "summary": "",
+     "stale": false,
+     "author": "Emrys D. Jones, Senior Lecturer in Eighteenth-Century Literature and Culture, King's College London"
+    },
+    {
      "title": "Grattan on Friday: a ‘savings’ mini-budget could be quite tart for some voters",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
-    },
-    {
-     "title": "Is it OK to eat red meat? Is fruit juice actually healthy? New dietary advice has the answers",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/is-it-ok-to-eat-red-meat-is-fruit-juice-actually-healthy-new-dietary-advice-has-the-answers-297634",
-     "published": "2026-12-03T05:02:44Z",
-     "summary": "",
-     "stale": false,
-     "author": "Margaret Murray, Senior Lecturer, Nutrition, Swinburne University of Technology"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -931,14 +931,14 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Grattan on Friday: a ‘savings’ mini-budget could be quite tart for some voters",
-   "published": "2026-12-03 06:39 UTC"
+   "title": "Netflix Pride and Prejudice: a winning blend of tradition and modern reinterpretation",
+   "published": "2026-12-03 08:33 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Is it OK to eat red meat? Is fruit juice actually healthy? New dietary advice has the answers",
-   "published": "2026-12-03 05:02 UTC"
+   "title": "Grattan on Friday: a ‘savings’ mini-budget could be quite tart for some voters",
+   "published": "2026-12-03 06:39 UTC"
   },
   {
    "region": "Oceania",
