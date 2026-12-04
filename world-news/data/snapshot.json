@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-04T08:01:38Z",
+ "generatedAt": "2026-12-04T09:01:29Z",
  "regions": [
   {
    "key": "europe",
@@ -344,6 +344,16 @@
    "stale": false,
    "items": [
     {
+     "title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
+     "source": "Global Voices",
+     "feed": "gv-south-asia",
+     "link": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh/",
+     "published": "2026-12-04T08:06:13Z",
+     "summary": "AI-generated deepfakes are being used to impersonate doctors and public figures in fake medicine advertisements. Despite arrests, weak platform enforcement and limited digital literacy leave consumers vulnerable.",
+     "stale": false,
+     "author": "Masudul Zarif"
+    },
+    {
      "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
      "source": "UN News",
      "feed": "un-asia-pacific",
@@ -410,16 +420,6 @@
      "summary": "Across South Asia, including Nepal, survivors of rape and child sexual abuse face not only violence but also victim-blaming social norms that perpetuate stigma, silence and impunity.",
      "stale": false,
      "author": "Susmita Aryal"
-    },
-    {
-     "title": "Reclaiming Indigenous culinary histories in Nepal",
-     "source": "Global Voices",
-     "feed": "gv-south-asia",
-     "link": "https://globalvoices.org/2026/11/21/rereclaiming-indigenous-culinary-histories-in-nepal/",
-     "published": "2026-11-21T06:12:59Z",
-     "summary": "Sanjib Chaudhary of Global Voices caught up with Binti Gurung, a food historian and founder of Natural Roots Foundation, to talk about her work on the food heritage of Nepal.",
-     "stale": false,
-     "author": "Sanjib Chaudhary"
     }
    ]
   },
@@ -864,6 +864,12 @@
   },
   {
    "region": "Asia",
+   "source": "Global Voices",
+   "title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
+   "published": "2026-12-04 08:06 UTC"
+  },
+  {
+   "region": "Asia",
    "source": "UN News",
    "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
    "published": "2026-12-02 12:00 UTC"
@@ -903,12 +909,6 @@
    "source": "Global Voices",
    "title": "Breaking the silence: Pratishta’s journey from childhood abuse to advocacy",
    "published": "2026-11-22 06:10 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "Global Voices",
-   "title": "Reclaiming Indigenous culinary histories in Nepal",
-   "published": "2026-11-21 06:12 UTC"
   },
   {
    "region": "Oceania",
