@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-04T03:01:33Z",
+ "generatedAt": "2026-12-04T04:01:32Z",
  "regions": [
   {
    "key": "europe",
@@ -261,6 +261,15 @@
    "stale": false,
    "items": [
     {
+     "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168928",
+     "published": "2026-12-03T12:00:00Z",
+     "summary": "A five-year-old boy reportedly drowned in floodwater in Gaza as winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being…",
+     "stale": false
+    },
+    {
      "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
      "source": "UN News",
      "feed": "un-middle-east",
@@ -296,15 +305,6 @@
      "summary": "UNHCR ended hospital coverage for Syrian refugees in Lebanon a year ago. Families now rely on debt and delay, and no durable solution is in sight",
      "stale": false,
      "author": "Guest Contributor"
-    },
-    {
-     "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/11/1168898",
-     "published": "2026-11-30T12:00:00Z",
-     "summary": "The UN World Food Programme (WFP) is ramping up emergency food and nutrition assistance in three governorates in southern Yemen as escalating conflict drives up hunger and displacement, it said on Monday.",
-     "stale": false
     },
     {
      "title": "Making injustice legal: How Israeli law legitimizes apartheid, genocide and impunity",
@@ -817,6 +817,12 @@
   {
    "region": "Middle East",
    "source": "UN News",
+   "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+   "published": "2026-12-03 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
+   "source": "UN News",
    "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
    "published": "2026-12-02 12:00 UTC"
   },
@@ -837,12 +843,6 @@
    "source": "Global Voices",
    "title": "A year after losing hospital coverage, Syrian refugees in Lebanon still struggle for care",
    "published": "2026-12-01 05:30 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
-   "published": "2026-11-30 12:00 UTC"
   },
   {
    "region": "Middle East",
