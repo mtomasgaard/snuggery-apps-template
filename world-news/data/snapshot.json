@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-04T17:02:04Z",
+ "generatedAt": "2026-12-04T18:01:29Z",
  "regions": [
   {
    "key": "europe",
@@ -14,7 +14,7 @@
      "link": "https://globalvoices.org/2026/12/03/albanias-recent-protests-sparked-misleading-claims-cross-borders-and-screens/",
      "published": "2026-12-03T17:00:23Z",
      "summary": "As youth-led protests sparked street clashes in Albania, a parallel battle unfolded online. Recycled foreign footage, AI-generated images, and unverified claims attempted to distort the perceptions of the demonstrations.",
-     "stale": true,
+     "stale": false,
      "author": "Faktoje Center"
     },
     {
@@ -24,7 +24,7 @@
      "link": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language/",
      "published": "2026-12-03T08:55:13Z",
      "summary": "“If you live outside a city or the Gaeltacht, it can be difficult to find opportunities to use your Irish in person, so it’s good to have that online community.”",
-     "stale": true,
+     "stale": false,
      "author": "Eduardo Avila"
     },
     {
@@ -52,7 +52,7 @@
      "link": "https://globalvoices.org/2026/11/19/in-moldova-teens-are-learning-about-democracy-and-elections-through-an-app/",
      "published": "2026-11-19T00:00:14Z",
      "summary": "VotEDU started off as a civic-education project to help young people understand democracy before they vote for the first time.",
-     "stale": true,
+     "stale": false,
      "author": "Daria Dergacheva"
     },
     {
@@ -62,7 +62,7 @@
      "link": "https://globalvoices.org/2026/11/10/in-ukraine-youth-are-finding-their-voices-in-the-digital-democracy/",
      "published": "2026-11-10T19:49:12Z",
      "summary": "We saw a gap: young people were consuming information and even participating online, but without media literacy, digital security awareness, or confidence that their voice could shape anything.",
-     "stale": true,
+     "stale": false,
      "author": "Nurbek Bekmurzaev"
     },
     {
@@ -72,7 +72,7 @@
      "link": "https://globalvoices.org/2026/11/10/ex-lawmaker-sentenced-to-12-5-years-in-prison-in-closed-door-trial-in-macau/",
      "published": "2026-11-10T05:36:17Z",
      "summary": "Macau recorded its first conviction under the city’s national security law on November 6, 2026, sentencing 69-year-old former lawmaker Au Kam San to 12.5 years in prison. Observers call it an “unfair” “sham trial”",
-     "stale": true,
+     "stale": false,
      "author": "Global Voices East Asia"
     },
     {
@@ -82,7 +82,7 @@
      "link": "https://globalvoices.org/2026/10/30/when-chatbots-become-answer-engines-ai-geopolitics-and-truth/",
      "published": "2026-10-30T19:30:47Z",
      "summary": "As AI chatbots become everyday sources of information, research from Kosovo raises questions about how these systems present and sometimes distort geopolitical narratives.",
-     "stale": true,
+     "stale": false,
      "author": "Guest Contributor"
     }
    ]
@@ -119,7 +119,7 @@
      "link": "https://globalvoices.org/2026/12/02/is-latin-america-ready-to-grow-old/",
      "published": "2026-12-02T16:30:05Z",
      "summary": "In Latin America, the population is aging faster than its safety nets and institutions can adapt.",
-     "stale": true,
+     "stale": false,
      "author": "Connectas"
     },
     {
@@ -129,7 +129,7 @@
      "link": "https://globalvoices.org/2026/12/01/cop-31-was-a-flop-so-where-do-small-island-developing-states-go-from-here/",
      "published": "2026-12-01T13:25:43Z",
      "summary": "“For CARICOM [Caribbean Community] countries, given their vulnerabilities, this can’t be the end of the process. But it was important to draw red lines.”",
-     "stale": true,
+     "stale": false,
      "author": "Emma Lewis"
     },
     {
@@ -148,7 +148,7 @@
      "link": "https://globalvoices.org/2026/11/30/venezuelas-transition-journey-a-narrative-on-the-crucial-role-of-the-judiciary/",
      "published": "2026-11-30T18:57:15Z",
      "summary": "In this month's Undertones, we explore the nuances of a narrative that demands an independent and impartial judiciary as fundamental to Venezuela’s successful democratic transition.",
-     "stale": true,
+     "stale": false,
      "author": "Civic Media Observatory"
     },
     {
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "How does farmyard manure affect soil in the long term? 20 years of Kenyan data reveals insights",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/how-does-farmyard-manure-affect-soil-in-the-long-term-20-years-of-kenyan-data-reveals-insights-298376",
+     "published": "2026-12-04T16:23:24Z",
+     "summary": "",
+     "stale": false,
+     "author": "Anna Maria Visscher, Postdoctoral researcher, Radboud University"
+    },
+    {
      "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
      "source": "UN News",
      "feed": "un-africa",
@@ -203,16 +213,6 @@
      "published": "2026-12-03T12:00:00Z",
      "summary": "The top United Nations official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala on Wednesday night.",
      "stale": false
-    },
-    {
-     "title": "Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/comment-les-dechets-agricoles-peuvent-produire-de-lenergie-et-fertiliser-les-sols-en-afrique-du-sud-297685",
-     "published": "2026-12-03T08:21:16Z",
-     "summary": "",
-     "stale": false,
-     "author": "Thilivhali Rasimphi, Post-Doctoral Research Fellow, Department of Physics, University of Venda"
     },
     {
      "title": "Ugandan fishing communities wait for accountability over a conservation project that led to violence and killings",
@@ -261,6 +261,24 @@
    "stale": false,
    "items": [
     {
+     "title": "Gaza: Suspected meningitis cases quadruple",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+     "published": "2026-12-04T12:00:00Z",
+     "summary": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures…",
+     "stale": false
+    },
+    {
+     "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+     "published": "2026-12-04T12:00:00Z",
+     "summary": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
+     "stale": false
+    },
+    {
      "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
      "source": "UN News",
      "feed": "un-middle-east",
@@ -276,24 +294,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168917",
      "published": "2026-12-02T12:00:00Z",
      "summary": "The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher. The Security Council is in session to discuss the faltering…",
-     "stale": false
-    },
-    {
-     "title": "Search for Syria’s 250,000 missing crucial for peace and stability",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168908",
-     "published": "2026-12-01T12:00:00Z",
-     "summary": "Around 250,000 people are still missing in Syria and determining what happened to them is critical for the country’s progress.",
-     "stale": false
-    },
-    {
-     "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168906",
-     "published": "2026-12-01T12:00:00Z",
-     "summary": "UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to allow displaced Lebanese to return to their homes in the country’s shattered south, alleging that their forced displacement and many other…",
      "stale": false
     },
     {
@@ -350,7 +350,7 @@
      "link": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh/",
      "published": "2026-12-04T08:06:13Z",
      "summary": "AI-generated deepfakes are being used to impersonate doctors and public figures in fake medicine advertisements. Despite arrests, weak platform enforcement and limited digital literacy leave consumers vulnerable.",
-     "stale": true,
+     "stale": false,
      "author": "Masudul Zarif"
     },
     {
@@ -379,7 +379,7 @@
      "link": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india/",
      "published": "2026-11-30T07:46:06Z",
      "summary": "Netflix’s first Urdu-language series faces an uncertain India release amid political pressure, boycott calls and a wider debate over the place of Pakistani artists and culture.",
-     "stale": true,
+     "stale": false,
      "author": "Rai M Azlan"
     },
     {
@@ -418,7 +418,7 @@
      "link": "https://globalvoices.org/2026/11/22/breaking-the-silence-pratishtas-journey-from-childhood-abuse-to-advocacy/",
      "published": "2026-11-22T06:10:07Z",
      "summary": "Across South Asia, including Nepal, survivors of rape and child sexual abuse face not only violence but also victim-blaming social norms that perpetuate stigma, silence and impunity.",
-     "stale": true,
+     "stale": false,
      "author": "Susmita Aryal"
     }
    ]
@@ -536,17 +536,17 @@
    "id": "gv-western-europe",
    "source": "Global Voices",
    "region": "Europe",
-   "ok": false,
-   "items": 3,
-   "note": "TimeoutError: The read operation timed out; kept 3 cached"
+   "ok": true,
+   "items": 15,
+   "note": null
   },
   {
    "id": "gv-eastern-europe",
    "source": "Global Voices",
    "region": "Europe",
-   "ok": false,
-   "items": 3,
-   "note": "HTTP 502; kept 3 cached"
+   "ok": true,
+   "items": 15,
+   "note": null
   },
   {
    "id": "un-europe",
@@ -560,9 +560,9 @@
    "id": "gv-latin-america",
    "source": "Global Voices",
    "region": "Americas",
-   "ok": false,
-   "items": 3,
-   "note": "TimeoutError: The read operation timed out; kept 3 cached"
+   "ok": true,
+   "items": 15,
+   "note": null
   },
   {
    "id": "un-americas",
@@ -632,9 +632,9 @@
    "id": "gv-south-asia",
    "source": "Global Voices",
    "region": "Asia",
-   "ok": false,
-   "items": 3,
-   "note": "HTTP 503; kept 3 cached"
+   "ok": true,
+   "items": 15,
+   "note": null
   },
   {
    "id": "un-asia-pacific",
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "The Conversation",
+   "title": "How does farmyard manure affect soil in the long term? 20 years of Kenyan data reveals insights",
+   "published": "2026-12-04 16:23 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "UN News",
    "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
    "published": "2026-12-04 12:00 UTC"
@@ -783,12 +789,6 @@
    "source": "UN News",
    "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
    "published": "2026-12-03 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "Comment les déchets agricoles peuvent produire de l’énergie et fertiliser les sols en Afrique du Sud",
-   "published": "2026-12-03 08:21 UTC"
   },
   {
    "region": "Africa",
@@ -817,6 +817,18 @@
   {
    "region": "Middle East",
    "source": "UN News",
+   "title": "Gaza: Suspected meningitis cases quadruple",
+   "published": "2026-12-04 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
+   "source": "UN News",
+   "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+   "published": "2026-12-04 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
+   "source": "UN News",
    "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
    "published": "2026-12-03 12:00 UTC"
   },
@@ -825,18 +837,6 @@
    "source": "UN News",
    "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
    "published": "2026-12-02 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Search for Syria’s 250,000 missing crucial for peace and stability",
-   "published": "2026-12-01 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
-   "published": "2026-12-01 12:00 UTC"
   },
   {
    "region": "Middle East",
