@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-04T13:01:30Z",
+ "generatedAt": "2026-12-04T14:01:49Z",
  "regions": [
   {
    "key": "europe",
@@ -93,24 +93,24 @@
    "stale": false,
    "items": [
     {
-     "title": "I’m a counterintelligence expert, and I’m wondering why the FBI and CIA didn’t stop Jensen Huang’s entanglement with a suspected spy – and why Congress isn’t investigating that",
+     "title": "Portal fantasies that whisk fans away to fantasy universes, like ‘The Magician’s Nephew,’ offer more than escapism – they make readers see the ‘real world’ in a different light",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/im-a-counterintelligence-expert-and-im-wondering-why-the-fbi-and-cia-didnt-stop-jensen-huangs-entanglement-with-a-suspected-spy-and-why-congress-isnt-investigating-that-298212",
-     "published": "2026-12-03T20:38:32Z",
+     "link": "https://theconversation.com/portal-fantasies-that-whisk-fans-away-to-fantasy-universes-like-the-magicians-nephew-offer-more-than-escapism-they-make-readers-see-the-real-world-in-a-different-light-294237",
+     "published": "2026-12-04T13:37:11Z",
      "summary": "",
      "stale": false,
-     "author": "Jan Goldman, Professor of Intelligence and Security Studies, The Citadel, The Military College of South Carolina"
+     "author": "Elisabeth Gruner, Professor of English, University of Richmond"
     },
     {
-     "title": "I study wearables – here are the health metrics I track and the ones I treat cautiously",
+     "title": "E-scooters may soon be legal in Pennsylvania – Pittsburgh’s intersections aren’t ready",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/i-study-wearables-here-are-the-health-metrics-i-track-and-the-ones-i-treat-cautiously-297133",
-     "published": "2026-12-03T13:40:03Z",
+     "link": "https://theconversation.com/e-scooters-may-soon-be-legal-in-pennsylvania-pittsburghs-intersections-arent-ready-296641",
+     "published": "2026-12-04T13:36:55Z",
      "summary": "",
      "stale": false,
-     "author": "Matthew Buman, Professor of Technology for Public Health and Health Solutions, Arizona State University"
+     "author": "Vikash V. Gayah, Professor of Civil Engineering, Penn State"
     },
     {
      "title": "Is Latin America ready to grow old?",
@@ -177,6 +177,15 @@
    "stale": false,
    "items": [
     {
+     "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168932",
+     "published": "2026-12-04T12:00:00Z",
+     "summary": "Cases of acute watery diarrhoea and suspected cholera have surged by more than 60 per cent in three weeks in Somalia, the World Health Organization (WHO) warned on Friday.",
+     "stale": false
+    },
+    {
      "title": "Giraffe skulls reveal a surprising number of clues about their health and social life",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -222,15 +231,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168919",
      "published": "2026-12-02T12:00:00Z",
      "summary": "The warning signs of famine are “flashing red” in Somalia, South Sudan and Sudan, UN Secretary-General António Guterres said on Wednesday, urging the world to act now rather than “wait until children are dying in their…",
-     "stale": false
-    },
-    {
-     "title": "New West Africa sea tragedy believed to leave more than 100 dead",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168916",
-     "published": "2026-12-02T12:00:00Z",
-     "summary": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from West Africa trying to reach the Canary Islands, along one of the world’s deadliest migration routes.",
      "stale": false
     },
     {
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "I’m a counterintelligence expert, and I’m wondering why the FBI and CIA didn’t stop Jensen Huang’s entanglement with a suspected spy – and why Congress isn’t investigating that",
-   "published": "2026-12-03 20:38 UTC"
+   "title": "Portal fantasies that whisk fans away to fantasy universes, like ‘The Magician’s Nephew,’ offer more than escapism – they make readers see the ‘real world’ in a different light",
+   "published": "2026-12-04 13:37 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "I study wearables – here are the health metrics I track and the ones I treat cautiously",
-   "published": "2026-12-03 13:40 UTC"
+   "title": "E-scooters may soon be legal in Pennsylvania – Pittsburgh’s intersections aren’t ready",
+   "published": "2026-12-04 13:36 UTC"
   },
   {
    "region": "Americas",
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "UN News",
+   "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+   "published": "2026-12-04 12:00 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "The Conversation",
    "title": "Giraffe skulls reveal a surprising number of clues about their health and social life",
    "published": "2026-12-03 14:02 UTC"
@@ -794,12 +800,6 @@
    "region": "Africa",
    "source": "UN News",
    "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
-   "published": "2026-12-02 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "New West Africa sea tragedy believed to leave more than 100 dead",
    "published": "2026-12-02 12:00 UTC"
   },
   {
