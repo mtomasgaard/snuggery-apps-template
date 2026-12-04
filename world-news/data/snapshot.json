@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-04T10:02:04Z",
+ "generatedAt": "2026-12-04T11:01:40Z",
  "regions": [
   {
    "key": "europe",
@@ -119,7 +119,7 @@
      "link": "https://globalvoices.org/2026/12/02/is-latin-america-ready-to-grow-old/",
      "published": "2026-12-02T16:30:05Z",
      "summary": "In Latin America, the population is aging faster than its safety nets and institutions can adapt.",
-     "stale": true,
+     "stale": false,
      "author": "Connectas"
     },
     {
@@ -129,7 +129,7 @@
      "link": "https://globalvoices.org/2026/12/01/cop-31-was-a-flop-so-where-do-small-island-developing-states-go-from-here/",
      "published": "2026-12-01T13:25:43Z",
      "summary": "“For CARICOM [Caribbean Community] countries, given their vulnerabilities, this can’t be the end of the process. But it was important to draw red lines.”",
-     "stale": true,
+     "stale": false,
      "author": "Emma Lewis"
     },
     {
@@ -148,7 +148,7 @@
      "link": "https://globalvoices.org/2026/11/30/venezuelas-transition-journey-a-narrative-on-the-crucial-role-of-the-judiciary/",
      "published": "2026-11-30T18:57:15Z",
      "summary": "In this month's Undertones, we explore the nuances of a narrative that demands an independent and impartial judiciary as fundamental to Venezuela’s successful democratic transition.",
-     "stale": true,
+     "stale": false,
      "author": "Civic Media Observatory"
     },
     {
@@ -560,9 +560,9 @@
    "id": "gv-latin-america",
    "source": "Global Voices",
    "region": "Americas",
-   "ok": false,
-   "items": 3,
-   "note": "HTTP 503; kept 3 cached"
+   "ok": true,
+   "items": 15,
+   "note": null
   },
   {
    "id": "un-americas",
