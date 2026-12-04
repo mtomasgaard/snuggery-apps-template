@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-04T20:01:37Z",
+ "generatedAt": "2026-12-04T21:01:35Z",
  "regions": [
   {
    "key": "europe",
@@ -261,6 +261,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Online and offline violence are two sides of the same coin for LGBTQ+ people in Egypt",
+     "source": "Global Voices",
+     "feed": "gv-west-asia",
+     "link": "https://globalvoices.org/2026/12/04/online-and-offline-violence-are-two-sides-of-the-same-coin-for-lgbtq-people-in-egypt/",
+     "published": "2026-12-04T20:06:47Z",
+     "summary": "In Egypt, LGBTQ+ people face escalating abuse where online harassment, state complicity, and social hostility intersect, turning digital attacks into real-world threats with little protection or accountability",
+     "stale": false,
+     "author": "UntoldMag"
+    },
+    {
      "title": "Gaza: Suspected meningitis cases quadruple",
      "source": "UN News",
      "feed": "un-middle-east",
@@ -325,16 +335,6 @@
      "summary": "October’s spotlight on Big Tech and Authoritarianism explored a range of relationships between tech companies and political actors across the global majority.",
      "stale": false,
      "author": "Rebecca MacKinnon"
-    },
-    {
-     "title": "Egypt’s crackdown on independent media reaches Mada Masr as editor faces trial",
-     "source": "Global Voices",
-     "feed": "gv-west-asia",
-     "link": "https://globalvoices.org/2026/11/03/egypts-crackdown-on-independent-media-reaches-mada-masr-as-editor-faces-trial/",
-     "published": "2026-11-03T15:56:04Z",
-     "summary": "Egypt has convicted Mada Masr’s editor-in-chief Lina Attalah and ordered the outlet closed, weeks after arresting the whole Matsada2sh newsroom.",
-     "stale": false,
-     "author": "Walid El Houri"
     }
    ]
   },
@@ -816,6 +816,12 @@
   },
   {
    "region": "Middle East",
+   "source": "Global Voices",
+   "title": "Online and offline violence are two sides of the same coin for LGBTQ+ people in Egypt",
+   "published": "2026-12-04 20:06 UTC"
+  },
+  {
+   "region": "Middle East",
    "source": "UN News",
    "title": "Gaza: Suspected meningitis cases quadruple",
    "published": "2026-12-04 12:00 UTC"
@@ -855,12 +861,6 @@
    "source": "Global Voices",
    "title": "What comes after networked authoritarianism?",
    "published": "2026-11-05 16:17 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "Global Voices",
-   "title": "Egypt’s crackdown on independent media reaches Mada Masr as editor faces trial",
-   "published": "2026-11-03 15:56 UTC"
   },
   {
    "region": "Asia",
