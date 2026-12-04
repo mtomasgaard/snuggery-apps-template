@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-04T01:02:18Z",
+ "generatedAt": "2026-12-04T02:01:28Z",
  "regions": [
   {
    "key": "europe",
@@ -429,9 +429,19 @@
    "stale": false,
    "items": [
     {
-     "title": "‘Nobody sees the whole child’: disjointed services lead to record asthma hospitalisations",
+     "title": "King Eadwig’s coronation threesome: the story of a medieval sex scandal",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/king-eadwigs-coronation-threesome-the-story-of-a-medieval-sex-scandal-295747",
+     "published": "2026-12-04T00:31:53Z",
+     "summary": "",
+     "stale": false,
+     "author": "Matthew Firth, Senior Research Fellow in Medieval History, Flinders University"
+    },
+    {
+     "title": "‘Nobody sees the whole child’: disjointed services lead to record asthma hospitalisations",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/nobody-sees-the-whole-child-disjointed-services-lead-to-record-asthma-hospitalisations-297482",
      "published": "2026-12-04T00:20:17Z",
      "summary": "",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Jim Salinger, Adjunct Research Fellow, School of Geography, Environmental and Earth Sciences, Te Herenga Waka — Victoria University of Wellington"
-    },
-    {
-     "title": "AI breakthroughs in maths and science are posing existential questions for scientists",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/ai-breakthroughs-in-maths-and-science-are-posing-existential-questions-for-scientists-298030",
-     "published": "2026-12-03T16:02:17Z",
-     "summary": "",
-     "stale": false,
-     "author": "Gemma Ware, Head of Audio, The Conversation UK, The Conversation"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "King Eadwig’s coronation threesome: the story of a medieval sex scandal",
+   "published": "2026-12-04 00:31 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "‘Nobody sees the whole child’: disjointed services lead to record asthma hospitalisations",
    "published": "2026-12-04 00:20 UTC"
   },
@@ -933,12 +939,6 @@
    "source": "The Conversation",
    "title": "The science of summer: El Niño isn’t the only ingredient in NZ’s climate mix this season",
    "published": "2026-12-03 16:51 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "AI breakthroughs in maths and science are posing existential questions for scientists",
-   "published": "2026-12-03 16:02 UTC"
   },
   {
    "region": "Oceania",
