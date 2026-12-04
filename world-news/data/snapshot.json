@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-04T02:01:28Z",
+ "generatedAt": "2026-12-04T03:01:33Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Your dinner affects the planet, new guidelines stress. Here’s why this is such a big deal",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/your-dinner-affects-the-planet-new-guidelines-stress-heres-why-this-is-such-a-big-deal-297632",
+     "published": "2026-12-04T02:07:16Z",
+     "summary": "",
+     "stale": false,
+     "author": "Katherine Sievert, Research Fellow in Food Systems, Deakin University"
+    },
+    {
      "title": "King Eadwig’s coronation threesome: the story of a medieval sex scandal",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -457,16 +467,6 @@
      "summary": "",
      "stale": false,
      "author": "Samuel Bashfield, Research Fellow, Global Security, La Trobe University"
-    },
-    {
-     "title": "‘A sharp flash of light’: the lost memoir of a Hiroshima survivor vividly recalls the blast",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/a-sharp-flash-of-light-the-lost-memoir-of-a-hiroshima-survivor-vividly-recalls-the-blast-296512",
-     "published": "2026-12-03T22:19:34Z",
-     "summary": "",
-     "stale": false,
-     "author": "Jindan Ni, Senior Lecturer, Global and Language Studies, RMIT University"
     },
     {
      "title": "The science of summer: El Niño isn’t the only ingredient in NZ’s climate mix this season",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Your dinner affects the planet, new guidelines stress. Here’s why this is such a big deal",
+   "published": "2026-12-04 02:07 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "King Eadwig’s coronation threesome: the story of a medieval sex scandal",
    "published": "2026-12-04 00:31 UTC"
   },
@@ -927,12 +933,6 @@
    "source": "The Conversation",
    "title": "The secret history behind the strategic islands Donald Trump refuses to relinquish",
    "published": "2026-12-03 23:24 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "‘A sharp flash of light’: the lost memoir of a Hiroshima survivor vividly recalls the blast",
-   "published": "2026-12-03 22:19 UTC"
   },
   {
    "region": "Oceania",
