@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-04T05:01:34Z",
+ "generatedAt": "2026-12-04T06:01:25Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,26 @@
    "stale": false,
    "items": [
     {
+     "title": "Victoria wants more selective schools. The NSW experience suggests this is not a smart plan",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/victoria-wants-more-selective-schools-the-nsw-experience-suggests-this-is-not-a-smart-plan-298236",
+     "published": "2026-12-04T04:38:35Z",
+     "summary": "",
+     "stale": false,
+     "author": "Christina Ho, Associate professor in Social and Political Sciences, University of Technology Sydney"
+    },
+    {
+     "title": "Woolworths’ discounts misled shoppers. Hundreds of millions in fines could be next: ex-ACCC chair",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/woolworths-discounts-misled-shoppers-hundreds-of-millions-in-fines-could-be-next-ex-accc-chair-298339",
+     "published": "2026-12-04T04:26:46Z",
+     "summary": "",
+     "stale": false,
+     "author": "Allan Fels, Professor of Law, Economics and Business, The University of Melbourne; Monash University"
+    },
+    {
      "title": "Your dinner affects the planet, new guidelines stress. Here’s why this is such a big deal",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -439,16 +459,6 @@
      "author": "Katherine Sievert, Research Fellow in Food Systems, Deakin University"
     },
     {
-     "title": "King Eadwig’s coronation threesome: the story of a medieval sex scandal",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/king-eadwigs-coronation-threesome-the-story-of-a-medieval-sex-scandal-295747",
-     "published": "2026-12-04T00:31:53Z",
-     "summary": "",
-     "stale": false,
-     "author": "Matthew Firth, Senior Research Fellow in Medieval History, Flinders University"
-    },
-    {
      "title": "‘Nobody sees the whole child’: disjointed services lead to record asthma hospitalisations",
      "source": "The Conversation",
      "feed": "tc-nz",
@@ -457,16 +467,6 @@
      "summary": "",
      "stale": false,
      "author": "Julie Blamires, Senior Nursing Lecturer, Auckland University of Technology"
-    },
-    {
-     "title": "The secret history behind the strategic islands Donald Trump refuses to relinquish",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/the-secret-history-behind-the-strategic-islands-donald-trump-refuses-to-relinquish-294247",
-     "published": "2026-12-03T23:24:34Z",
-     "summary": "",
-     "stale": false,
-     "author": "Samuel Bashfield, Research Fellow, Global Security, La Trobe University"
     },
     {
      "title": "The science of summer: El Niño isn’t the only ingredient in NZ’s climate mix this season",
@@ -913,26 +913,26 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Victoria wants more selective schools. The NSW experience suggests this is not a smart plan",
+   "published": "2026-12-04 04:38 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Woolworths’ discounts misled shoppers. Hundreds of millions in fines could be next: ex-ACCC chair",
+   "published": "2026-12-04 04:26 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Your dinner affects the planet, new guidelines stress. Here’s why this is such a big deal",
    "published": "2026-12-04 02:07 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "King Eadwig’s coronation threesome: the story of a medieval sex scandal",
-   "published": "2026-12-04 00:31 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
    "title": "‘Nobody sees the whole child’: disjointed services lead to record asthma hospitalisations",
    "published": "2026-12-04 00:20 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "The secret history behind the strategic islands Donald Trump refuses to relinquish",
-   "published": "2026-12-03 23:24 UTC"
   },
   {
    "region": "Oceania",
