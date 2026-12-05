@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-05T13:01:30Z",
+ "generatedAt": "2026-12-05T14:01:26Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "UN finding of likely Israeli war crimes in Lebanon may be non-binding – but that doesn’t mean it isn’t important",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121",
+     "published": "2026-12-05T12:32:36Z",
+     "summary": "",
+     "stale": false,
+     "author": "Mireille Rebeiz, Director of Dickinson Program in New Zealand, Dickinson College; University of Otago"
+    },
+    {
      "title": "Portal fantasies that whisk fans away to fantasy universes, like ‘The Magician’s Nephew,’ offer more than escapism – they make readers see the ‘real world’ in a different light",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Elisabeth Gruner, Professor of English, University of Richmond"
-    },
-    {
-     "title": "E-scooters may soon be legal in Pennsylvania – Pittsburgh’s intersections aren’t ready",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/e-scooters-may-soon-be-legal-in-pennsylvania-pittsburghs-intersections-arent-ready-296641",
-     "published": "2026-12-04T13:36:55Z",
-     "summary": "",
-     "stale": false,
-     "author": "Vikash V. Gayah, Professor of Civil Engineering, Penn State"
     },
     {
      "title": "Is Latin America ready to grow old?",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Portal fantasies that whisk fans away to fantasy universes, like ‘The Magician’s Nephew,’ offer more than escapism – they make readers see the ‘real world’ in a different light",
-   "published": "2026-12-04 13:37 UTC"
+   "title": "UN finding of likely Israeli war crimes in Lebanon may be non-binding – but that doesn’t mean it isn’t important",
+   "published": "2026-12-05 12:32 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "E-scooters may soon be legal in Pennsylvania – Pittsburgh’s intersections aren’t ready",
-   "published": "2026-12-04 13:36 UTC"
+   "title": "Portal fantasies that whisk fans away to fantasy universes, like ‘The Magician’s Nephew,’ offer more than escapism – they make readers see the ‘real world’ in a different light",
+   "published": "2026-12-04 13:37 UTC"
   },
   {
    "region": "Americas",
