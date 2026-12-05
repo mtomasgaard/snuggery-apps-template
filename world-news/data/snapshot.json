@@ -1,12 +1,22 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-05T08:01:27Z",
+ "generatedAt": "2026-12-05T09:01:35Z",
  "regions": [
   {
    "key": "europe",
    "name": "Europe",
    "stale": false,
    "items": [
+    {
+     "title": "Serbia has changed; now democracy must take root",
+     "source": "Global Voices",
+     "feed": "gv-eastern-europe",
+     "link": "https://globalvoices.org/2026/12/05/serbia-has-changed-now-democracy-must-take-root/",
+     "published": "2026-12-05T08:16:47Z",
+     "summary": "“We need an independent judiciary, effective oversight bodies, genuinely free media, a parliament that holds the government accountable, and electoral institutions that guarantee fair competition.”",
+     "stale": false,
+     "author": "Istinomer"
+    },
     {
      "title": "Albania’s recent protests sparked misleading claims cross borders and screens",
      "source": "Global Voices",
@@ -54,16 +64,6 @@
      "summary": "VotEDU started off as a civic-education project to help young people understand democracy before they vote for the first time.",
      "stale": false,
      "author": "Daria Dergacheva"
-    },
-    {
-     "title": "In Ukraine, youth are finding their voices in the digital democracy",
-     "source": "Global Voices",
-     "feed": "gv-eastern-europe",
-     "link": "https://globalvoices.org/2026/11/10/in-ukraine-youth-are-finding-their-voices-in-the-digital-democracy/",
-     "published": "2026-11-10T19:49:12Z",
-     "summary": "We saw a gap: young people were consuming information and even participating online, but without media literacy, digital security awareness, or confidence that their voice could shape anything.",
-     "stale": false,
-     "author": "Nurbek Bekmurzaev"
     },
     {
      "title": "Ex-lawmaker sentenced to 12.5 years in prison in closed-door trial in Macau",
@@ -344,6 +344,16 @@
    "stale": false,
    "items": [
     {
+     "title": "What China’s state media asks a football tournament to prove",
+     "source": "Global Voices",
+     "feed": "gv-east-asia",
+     "link": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove/",
+     "published": "2026-12-05T08:03:46Z",
+     "summary": "The Atush Cup draws on the Uyghur region’s deep love of football. Its official coverage tells us whose stories Chinese authorities want the public to see.",
+     "stale": false,
+     "author": "Asiye Uyghur"
+    },
+    {
      "title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
      "source": "Global Voices",
      "feed": "gv-south-asia",
@@ -391,16 +401,6 @@
      "summary": "Two decades after Mollo women resisted marble mining in Indonesia, the climate crisis brings new urgency to their struggle for nature, Indigenous rights and collective action.",
      "stale": false,
      "author": "Dialogue Earth"
-    },
-    {
-     "title": "International Court of Justice rules Myanmar committed genocide against the Rohingya people",
-     "source": "Global Voices",
-     "feed": "gv-east-asia",
-     "link": "https://globalvoices.org/2026/11/27/international-court-of-justice-rules-myanmar-committed-genocide-against-the-rohingya-people/",
-     "published": "2026-11-27T20:07:43Z",
-     "summary": "\"This verdict brings a sense of healing for me, too. It feels as though one of the chronic diseases Myanmar suffer has finally been named.\"",
-     "stale": false,
-     "author": "Mong Palatino"
     },
     {
      "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
@@ -673,6 +673,12 @@
   {
    "region": "Europe",
    "source": "Global Voices",
+   "title": "Serbia has changed; now democracy must take root",
+   "published": "2026-12-05 08:16 UTC"
+  },
+  {
+   "region": "Europe",
+   "source": "Global Voices",
    "title": "Albania’s recent protests sparked misleading claims cross borders and screens",
    "published": "2026-12-03 17:00 UTC"
   },
@@ -699,12 +705,6 @@
    "source": "Global Voices",
    "title": "In Moldova, teens are learning about democracy and elections through an app",
    "published": "2026-11-19 00:00 UTC"
-  },
-  {
-   "region": "Europe",
-   "source": "Global Voices",
-   "title": "In Ukraine, youth are finding their voices in the digital democracy",
-   "published": "2026-11-10 19:49 UTC"
   },
   {
    "region": "Europe",
@@ -865,6 +865,12 @@
   {
    "region": "Asia",
    "source": "Global Voices",
+   "title": "What China’s state media asks a football tournament to prove",
+   "published": "2026-12-05 08:03 UTC"
+  },
+  {
+   "region": "Asia",
+   "source": "Global Voices",
    "title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
    "published": "2026-12-04 08:06 UTC"
   },
@@ -891,12 +897,6 @@
    "source": "Global Voices",
    "title": "Indonesia’s Mama Aleta: Don’t wait for permission to protect Mother Nature",
    "published": "2026-11-28 08:32 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "Global Voices",
-   "title": "International Court of Justice rules Myanmar committed genocide against the Rohingya people",
-   "published": "2026-11-27 20:07 UTC"
   },
   {
    "region": "Asia",
