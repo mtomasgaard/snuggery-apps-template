@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-05T21:22:21Z",
+ "generatedAt": "2026-12-05T22:45:22Z",
  "zone": "NO2",
  "zoneName": "Norway south-west",
  "timezone": "Europe/Oslo",
@@ -1097,20 +1097,6 @@
    "dayMean": 224.64,
    "unit": "EUR/MWh",
    "savingPct": 7
-  },
-  {
-   "row": "appliance",
-   "day": "Today",
-   "date": "2026-12-05",
-   "appliance": "Washing machine",
-   "runHours": 1.5,
-   "windowScope": "from 22:15",
-   "cheapestStart": "22:30",
-   "cheapestEnd": "00:00",
-   "avgPrice": 211.71,
-   "dayMean": 224.64,
-   "unit": "EUR/MWh",
-   "savingPct": 6
   },
   {
    "row": "appliance",
