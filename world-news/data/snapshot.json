@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-05T09:01:35Z",
+ "generatedAt": "2026-12-05T10:01:21Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Ethiopia’s new constitution puts Abiy Ahmed in the presidency, but its quieter changes may matter more",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/ethiopias-new-constitution-puts-abiy-ahmed-in-the-presidency-but-its-quieter-changes-may-matter-more-298400",
+     "published": "2026-12-05T08:26:02Z",
+     "summary": "",
+     "stale": false,
+     "author": "Bizuneh Yimenu, Lecturer in Comparative Politics, Queen's University Belfast"
+    },
+    {
      "title": "How does farmyard manure affect soil in the long term? 20 years of Kenyan data reveals insights",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -194,16 +204,6 @@
      "published": "2026-12-04T12:00:00Z",
      "summary": "Cases of acute watery diarrhoea and suspected cholera have surged by more than 60 per cent in three weeks in Somalia, the World Health Organization (WHO) warned on Friday.",
      "stale": false
-    },
-    {
-     "title": "Giraffe skulls reveal a surprising number of clues about their health and social life",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719",
-     "published": "2026-12-03T14:02:55Z",
-     "summary": "",
-     "stale": false,
-     "author": "Nikolaos Kargopoulos, Post-doctoral fellow, Department of Biological Sciences, University of Cape Town"
     },
     {
      "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
@@ -769,6 +769,12 @@
   {
    "region": "Africa",
    "source": "The Conversation",
+   "title": "Ethiopia’s new constitution puts Abiy Ahmed in the presidency, but its quieter changes may matter more",
+   "published": "2026-12-05 08:26 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "The Conversation",
    "title": "How does farmyard manure affect soil in the long term? 20 years of Kenyan data reveals insights",
    "published": "2026-12-04 16:23 UTC"
   },
@@ -777,12 +783,6 @@
    "source": "UN News",
    "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
    "published": "2026-12-04 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "Giraffe skulls reveal a surprising number of clues about their health and social life",
-   "published": "2026-12-03 14:02 UTC"
   },
   {
    "region": "Africa",
