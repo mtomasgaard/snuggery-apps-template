@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-06T18:01:24Z",
+ "generatedAt": "2026-12-06T19:01:34Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Q&A: Meet Jemima Antwi , Twi Language Activist",
+     "source": "Global Voices",
+     "feed": "gv-africa",
+     "link": "https://globalvoices.org/2026/12/06/qa-meet-jemima-antwi-twi-language-activist/",
+     "published": "2026-12-06T18:16:36Z",
+     "summary": "Jemima Antwi, a Ghanaian Asante woman and advocate for African languages and cultural heritage, shares her journey promoting Twi through digital platforms.",
+     "stale": false,
+     "author": "Franca Umasoye Igwe"
+    },
+    {
      "title": "Africa’s push for climate funding: what can Ethiopia’s COP presidency do?",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -242,16 +252,6 @@
      "summary": "Two and a half years after Bassirou Diomaye Faye took power in Senegal, judicial reforms have come to a standstill at the highest levels of government.",
      "stale": false,
      "author": "Laura"
-    },
-    {
-     "title": "Who speaks for the voiceless in Tanzania?",
-     "source": "Global Voices",
-     "feed": "gv-africa",
-     "link": "https://globalvoices.org/2026/11/27/who-speaks-for-the-voiceless-in-tanzania/",
-     "published": "2026-11-27T07:54:18Z",
-     "summary": "\"The law guarantees freedom of expression, but people who criticize the government face arrest, intimidation, and, in some cases, alleged abduction.\"",
-     "stale": false,
-     "author": "Zita Zage"
     }
    ]
   },
@@ -431,7 +431,7 @@
     {
      "title": "Disinformation is delaying climate action. How can universities help fight back?",
      "source": "The Conversation",
-     "feed": "tc-nz",
+     "feed": "tc-au",
      "link": "https://theconversation.com/disinformation-is-delaying-climate-action-how-can-universities-help-fight-back-297515",
      "published": "2026-12-06T17:25:36Z",
      "summary": "",
@@ -459,6 +459,16 @@
      "author": "Seema Khan, Lecturer/ Research Fellow, Deakin University"
     },
     {
+     "title": "Four shark myths Hollywood keeps swimming back to",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/four-shark-myths-hollywood-keeps-swimming-back-to-297219",
+     "published": "2026-12-04T14:45:32Z",
+     "summary": "",
+     "stale": false,
+     "author": "Diogo Veríssimo, Research Fellow in Conservation Marketing, University of Oxford"
+    },
+    {
      "title": "Victoria wants more selective schools. The NSW experience suggests this is not a smart plan",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Christina Ho, Associate professor in Social and Political Sciences, University of Technology Sydney"
-    },
-    {
-     "title": "Woolworths’ discounts misled shoppers. Hundreds of millions in fines could be next: ex-ACCC chair",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/woolworths-discounts-misled-shoppers-hundreds-of-millions-in-fines-could-be-next-ex-accc-chair-298339",
-     "published": "2026-12-04T04:26:46Z",
-     "summary": "",
-     "stale": false,
-     "author": "Allan Fels, Professor of Law, Economics and Business, The University of Melbourne; Monash University"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "Global Voices",
+   "title": "Q&A: Meet Jemima Antwi , Twi Language Activist",
+   "published": "2026-12-06 18:16 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "The Conversation",
    "title": "Africa’s push for climate funding: what can Ethiopia’s COP presidency do?",
    "published": "2026-12-06 10:09 UTC"
@@ -807,12 +813,6 @@
    "source": "Global Voices",
    "title": "Justice reforms advance in courts, but stall at the top in Senegal",
    "published": "2026-11-29 08:44 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "Global Voices",
-   "title": "Who speaks for the voiceless in Tanzania?",
-   "published": "2026-11-27 07:54 UTC"
   },
   {
    "region": "Middle East",
@@ -931,14 +931,14 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Victoria wants more selective schools. The NSW experience suggests this is not a smart plan",
-   "published": "2026-12-04 04:38 UTC"
+   "title": "Four shark myths Hollywood keeps swimming back to",
+   "published": "2026-12-04 14:45 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Woolworths’ discounts misled shoppers. Hundreds of millions in fines could be next: ex-ACCC chair",
-   "published": "2026-12-04 04:26 UTC"
+   "title": "Victoria wants more selective schools. The NSW experience suggests this is not a smart plan",
+   "published": "2026-12-04 04:38 UTC"
   },
   {
    "region": "Oceania",
