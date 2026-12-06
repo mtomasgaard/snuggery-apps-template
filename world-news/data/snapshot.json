@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-06T08:01:23Z",
+ "generatedAt": "2026-12-06T09:01:40Z",
  "regions": [
   {
    "key": "europe",
@@ -344,6 +344,16 @@
    "stale": false,
    "items": [
     {
+     "title": "How Bangladesh’s women fishers are left unprotected by the state",
+     "source": "Global Voices",
+     "feed": "gv-south-asia",
+     "link": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state/",
+     "published": "2026-12-06T08:42:41Z",
+     "summary": "Despite women's vital roles in fishing, only 2.5 percent of Bangladesh's 1.7 million registered fishers are women. Without these crucial ID cards they miss out on government benefits and support.",
+     "stale": false,
+     "author": "Maksuda Akter"
+    },
+    {
      "title": "What China’s state media asks a football tournament to prove",
      "source": "Global Voices",
      "feed": "gv-east-asia",
@@ -410,16 +420,6 @@
      "published": "2026-11-26T12:00:00Z",
      "summary": "Irina* paced the apartment. Her husband had come home drunk again, and she knew the beatings would follow.",
      "stale": false
-    },
-    {
-     "title": "Breaking the silence: Pratishta’s journey from childhood abuse to advocacy",
-     "source": "Global Voices",
-     "feed": "gv-south-asia",
-     "link": "https://globalvoices.org/2026/11/22/breaking-the-silence-pratishtas-journey-from-childhood-abuse-to-advocacy/",
-     "published": "2026-11-22T06:10:07Z",
-     "summary": "Across South Asia, including Nepal, survivors of rape and child sexual abuse face not only violence but also victim-blaming social norms that perpetuate stigma, silence and impunity.",
-     "stale": false,
-     "author": "Susmita Aryal"
     }
    ]
   },
@@ -865,6 +865,12 @@
   {
    "region": "Asia",
    "source": "Global Voices",
+   "title": "How Bangladesh’s women fishers are left unprotected by the state",
+   "published": "2026-12-06 08:42 UTC"
+  },
+  {
+   "region": "Asia",
+   "source": "Global Voices",
    "title": "What China’s state media asks a football tournament to prove",
    "published": "2026-12-05 08:03 UTC"
   },
@@ -903,12 +909,6 @@
    "source": "UN News",
    "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
    "published": "2026-11-26 12:00 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "Global Voices",
-   "title": "Breaking the silence: Pratishta’s journey from childhood abuse to advocacy",
-   "published": "2026-11-22 06:10 UTC"
   },
   {
    "region": "Oceania",
