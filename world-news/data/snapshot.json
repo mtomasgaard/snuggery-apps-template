@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-06T10:01:19Z",
+ "generatedAt": "2026-12-06T11:01:28Z",
  "regions": [
   {
    "key": "europe",
@@ -177,24 +177,24 @@
    "stale": false,
    "items": [
     {
-     "title": "Ethiopia’s new constitution puts Abiy Ahmed in the presidency, but its quieter changes may matter more",
+     "title": "Africa’s push for climate funding: what can Ethiopia’s COP presidency do?",
      "source": "The Conversation",
      "feed": "tc-africa",
-     "link": "https://theconversation.com/ethiopias-new-constitution-puts-abiy-ahmed-in-the-presidency-but-its-quieter-changes-may-matter-more-298400",
-     "published": "2026-12-05T08:26:02Z",
+     "link": "https://theconversation.com/africas-push-for-climate-funding-what-can-ethiopias-cop-presidency-do-298067",
+     "published": "2026-12-06T10:09:19Z",
      "summary": "",
      "stale": false,
-     "author": "Bizuneh Yimenu, Lecturer in Comparative Politics, Queen's University Belfast"
+     "author": "Abay Yimere, Postdoctoral Scholar in International Environment and Resource Policy, The Fletcher School, Tufts University"
     },
     {
-     "title": "How does farmyard manure affect soil in the long term? 20 years of Kenyan data reveals insights",
+     "title": "Ebola’s return shows the cost of Africa’s broken promise to fund health",
      "source": "The Conversation",
      "feed": "tc-africa",
-     "link": "https://theconversation.com/how-does-farmyard-manure-affect-soil-in-the-long-term-20-years-of-kenyan-data-reveals-insights-298376",
-     "published": "2026-12-04T16:23:24Z",
+     "link": "https://theconversation.com/ebolas-return-shows-the-cost-of-africas-broken-promise-to-fund-health-297852",
+     "published": "2026-12-06T10:09:00Z",
      "summary": "",
      "stale": false,
-     "author": "Anna Maria Visscher, Postdoctoral researcher, Radboud University"
+     "author": "Olugbenga Onafowora, Professor of Economics, Susquehanna University"
     },
     {
      "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
@@ -769,14 +769,14 @@
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Ethiopia’s new constitution puts Abiy Ahmed in the presidency, but its quieter changes may matter more",
-   "published": "2026-12-05 08:26 UTC"
+   "title": "Africa’s push for climate funding: what can Ethiopia’s COP presidency do?",
+   "published": "2026-12-06 10:09 UTC"
   },
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "How does farmyard manure affect soil in the long term? 20 years of Kenyan data reveals insights",
-   "published": "2026-12-04 16:23 UTC"
+   "title": "Ebola’s return shows the cost of Africa’s broken promise to fund health",
+   "published": "2026-12-06 10:09 UTC"
   },
   {
    "region": "Africa",
