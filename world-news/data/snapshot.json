@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-06T06:01:25Z",
+ "generatedAt": "2026-12-06T07:01:36Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Who is the group behind the terror attack in Pakistan that left an Australian dead, and what do they want?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/who-is-the-group-behind-the-terror-attack-in-pakistan-that-left-an-australian-dead-and-what-do-they-want-298453",
+     "published": "2026-12-06T06:16:08Z",
+     "summary": "",
+     "stale": false,
+     "author": "Seema Khan, Lecturer/ Research Fellow, Deakin University"
+    },
+    {
      "title": "Victoria wants more selective schools. The NSW experience suggests this is not a smart plan",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Allan Fels, Professor of Law, Economics and Business, The University of Melbourne; Monash University"
-    },
-    {
-     "title": "Your dinner affects the planet, new guidelines stress. Here’s why this is such a big deal",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/your-dinner-affects-the-planet-new-guidelines-stress-heres-why-this-is-such-a-big-deal-297632",
-     "published": "2026-12-04T02:07:16Z",
-     "summary": "",
-     "stale": false,
-     "author": "Katherine Sievert, Research Fellow in Food Systems, Deakin University"
     },
     {
      "title": "‘Nobody sees the whole child’: disjointed services lead to record asthma hospitalisations",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Who is the group behind the terror attack in Pakistan that left an Australian dead, and what do they want?",
+   "published": "2026-12-06 06:16 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Victoria wants more selective schools. The NSW experience suggests this is not a smart plan",
    "published": "2026-12-04 04:38 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Woolworths’ discounts misled shoppers. Hundreds of millions in fines could be next: ex-ACCC chair",
    "published": "2026-12-04 04:26 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Your dinner affects the planet, new guidelines stress. Here’s why this is such a big deal",
-   "published": "2026-12-04 02:07 UTC"
   },
   {
    "region": "Oceania",
