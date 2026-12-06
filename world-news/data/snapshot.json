@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-06T14:01:26Z",
+ "generatedAt": "2026-12-06T14:31:59Z",
  "regions": [
   {
    "key": "europe",
@@ -354,6 +354,15 @@
      "author": "Maksuda Akter"
     },
     {
+     "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+     "source": "UN News",
+     "feed": "un-asia-pacific",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168940",
+     "published": "2026-12-05T12:00:00Z",
+     "summary": "Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026, according to Ministry of Health data, meaning tens of thousands more people are now accessing lifesaving…",
+     "stale": false
+    },
+    {
      "title": "What China’s state media asks a football tournament to prove",
      "source": "Global Voices",
      "feed": "gv-east-asia",
@@ -411,15 +420,6 @@
      "summary": "Two decades after Mollo women resisted marble mining in Indonesia, the climate crisis brings new urgency to their struggle for nature, Indigenous rights and collective action.",
      "stale": false,
      "author": "Dialogue Earth"
-    },
-    {
-     "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
-     "source": "UN News",
-     "feed": "un-asia-pacific",
-     "link": "https://news.un.org/feed/view/en/story/2026/11/1168878",
-     "published": "2026-11-26T12:00:00Z",
-     "summary": "Irina* paced the apartment. Her husband had come home drunk again, and she knew the beatings would follow.",
-     "stale": false
     }
    ]
   },
@@ -870,6 +870,12 @@
   },
   {
    "region": "Asia",
+   "source": "UN News",
+   "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+   "published": "2026-12-05 12:00 UTC"
+  },
+  {
+   "region": "Asia",
    "source": "Global Voices",
    "title": "What China’s state media asks a football tournament to prove",
    "published": "2026-12-05 08:03 UTC"
@@ -903,12 +909,6 @@
    "source": "Global Voices",
    "title": "Indonesia’s Mama Aleta: Don’t wait for permission to protect Mother Nature",
    "published": "2026-11-28 08:32 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "UN News",
-   "title": "‘Come right now’: How a crisis centre in Samarkand helps women escape violence",
-   "published": "2026-11-26 12:00 UTC"
   },
   {
    "region": "Oceania",
