@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-06T01:01:56Z",
+ "generatedAt": "2026-12-06T02:01:24Z",
  "regions": [
   {
    "key": "europe",
@@ -14,7 +14,7 @@
      "link": "https://globalvoices.org/2026/12/05/serbia-has-changed-now-democracy-must-take-root/",
      "published": "2026-12-05T08:16:47Z",
      "summary": "“We need an independent judiciary, effective oversight bodies, genuinely free media, a parliament that holds the government accountable, and electoral institutions that guarantee fair competition.”",
-     "stale": true,
+     "stale": false,
      "author": "Istinomer"
     },
     {
@@ -24,7 +24,7 @@
      "link": "https://globalvoices.org/2026/12/03/albanias-recent-protests-sparked-misleading-claims-cross-borders-and-screens/",
      "published": "2026-12-03T17:00:23Z",
      "summary": "As youth-led protests sparked street clashes in Albania, a parallel battle unfolded online. Recycled foreign footage, AI-generated images, and unverified claims attempted to distort the perceptions of the demonstrations.",
-     "stale": true,
+     "stale": false,
      "author": "Faktoje Center"
     },
     {
@@ -62,7 +62,7 @@
      "link": "https://globalvoices.org/2026/11/19/in-moldova-teens-are-learning-about-democracy-and-elections-through-an-app/",
      "published": "2026-11-19T00:00:14Z",
      "summary": "VotEDU started off as a civic-education project to help young people understand democracy before they vote for the first time.",
-     "stale": true,
+     "stale": false,
      "author": "Daria Dergacheva"
     },
     {
@@ -544,9 +544,9 @@
    "id": "gv-eastern-europe",
    "source": "Global Voices",
    "region": "Europe",
-   "ok": false,
-   "items": 3,
-   "note": "TimeoutError: The read operation timed out; kept 3 cached"
+   "ok": true,
+   "items": 15,
+   "note": null
   },
   {
    "id": "un-europe",
