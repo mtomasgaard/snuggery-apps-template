@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-06T21:01:23Z",
+ "generatedAt": "2026-12-06T22:01:51Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Your say: week beginning December 7",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/your-say-week-beginning-december-7-298465",
+     "published": "2026-12-06T20:54:12Z",
+     "summary": "",
+     "stale": false,
+     "author": "Judy Ingham, Newsletter Producer, The Conversation"
+    },
+    {
      "title": "Is AI in gaming OK? Only if your studio is large enough to get away with it",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Joshua K Hartshorne, Associate Professor of Psychology, University of Sydney"
-    },
-    {
-     "title": "Cheap drones, costly warships: how maritime drones are rewriting the rules of naval warfare",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/cheap-drones-costly-warships-how-maritime-drones-are-rewriting-the-rules-of-naval-warfare-297851",
-     "published": "2026-12-06T19:11:07Z",
-     "summary": "",
-     "stale": false,
-     "author": "Clive Williams, Visiting Professor, Australian Defence Force Academy, UNSW"
     },
     {
      "title": "Disinformation is delaying climate action. How can universities help fight back?",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Your say: week beginning December 7",
+   "published": "2026-12-06 20:54 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Is AI in gaming OK? Only if your studio is large enough to get away with it",
    "published": "2026-12-06 19:11 UTC"
   },
@@ -920,12 +926,6 @@
    "region": "Oceania",
    "source": "The Conversation",
    "title": "Human babies are better than AI at learning language",
-   "published": "2026-12-06 19:11 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Cheap drones, costly warships: how maritime drones are rewriting the rules of naval warfare",
    "published": "2026-12-06 19:11 UTC"
   },
   {
