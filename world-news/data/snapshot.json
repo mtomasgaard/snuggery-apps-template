@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-06T19:01:34Z",
+ "generatedAt": "2026-12-06T20:01:21Z",
  "regions": [
   {
    "key": "europe",
@@ -187,6 +187,15 @@
      "author": "Franca Umasoye Igwe"
     },
     {
+     "title": "Deadly fighting derails Ebola response in DR Congo",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168941",
+     "published": "2026-12-06T12:00:00Z",
+     "summary": "Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the eastern Democratic Republic of the Congo (DRC) that is derailing the Ebola Bundibugyo virus outbreak response…",
+     "stale": false
+    },
+    {
      "title": "Africa’s push for climate funding: what can Ethiopia’s COP presidency do?",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -233,15 +242,6 @@
      "summary": "The LEAF II project had failed to protect the very people it was supposed to benefit. Three years on, affected communities are still waiting for justice.",
      "stale": false,
      "author": "Guest Contributor"
-    },
-    {
-     "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168919",
-     "published": "2026-12-02T12:00:00Z",
-     "summary": "The warning signs of famine are “flashing red” in Somalia, South Sudan and Sudan, UN Secretary-General António Guterres said on Wednesday, urging the world to act now rather than “wait until children are dying in their…",
-     "stale": false
     },
     {
      "title": "Justice reforms advance in courts, but stall at the top in Senegal",
@@ -429,9 +429,39 @@
    "stale": false,
    "items": [
     {
-     "title": "Disinformation is delaying climate action. How can universities help fight back?",
+     "title": "Is AI in gaming OK? Only if your studio is large enough to get away with it",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/is-ai-in-gaming-ok-only-if-your-studio-is-large-enough-to-get-away-with-it-296832",
+     "published": "2026-12-06T19:11:32Z",
+     "summary": "",
+     "stale": false,
+     "author": "Cameron Edmond, Senior Lecturer in Game Development, Macquarie University"
+    },
+    {
+     "title": "Human babies are better than AI at learning language",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507",
+     "published": "2026-12-06T19:11:20Z",
+     "summary": "",
+     "stale": false,
+     "author": "Joshua K Hartshorne, Associate Professor of Psychology, University of Sydney"
+    },
+    {
+     "title": "Cheap drones, costly warships: how maritime drones are rewriting the rules of naval warfare",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/cheap-drones-costly-warships-how-maritime-drones-are-rewriting-the-rules-of-naval-warfare-297851",
+     "published": "2026-12-06T19:11:07Z",
+     "summary": "",
+     "stale": false,
+     "author": "Clive Williams, Visiting Professor, Australian Defence Force Academy, UNSW"
+    },
+    {
+     "title": "Disinformation is delaying climate action. How can universities help fight back?",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/disinformation-is-delaying-climate-action-how-can-universities-help-fight-back-297515",
      "published": "2026-12-06T17:25:36Z",
      "summary": "",
@@ -447,36 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Elizabeth Dunn, Professor, Department of Psychology, University of British Columbia"
-    },
-    {
-     "title": "Who is the group behind the terror attack in Pakistan that left an Australian dead, and what do they want?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/who-is-the-group-behind-the-terror-attack-in-pakistan-that-left-an-australian-dead-and-what-do-they-want-298453",
-     "published": "2026-12-06T06:16:08Z",
-     "summary": "",
-     "stale": false,
-     "author": "Seema Khan, Lecturer/ Research Fellow, Deakin University"
-    },
-    {
-     "title": "Four shark myths Hollywood keeps swimming back to",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/four-shark-myths-hollywood-keeps-swimming-back-to-297219",
-     "published": "2026-12-04T14:45:32Z",
-     "summary": "",
-     "stale": false,
-     "author": "Diogo Veríssimo, Research Fellow in Conservation Marketing, University of Oxford"
-    },
-    {
-     "title": "Victoria wants more selective schools. The NSW experience suggests this is not a smart plan",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/victoria-wants-more-selective-schools-the-nsw-experience-suggests-this-is-not-a-smart-plan-298236",
-     "published": "2026-12-04T04:38:35Z",
-     "summary": "",
-     "stale": false,
-     "author": "Christina Ho, Associate professor in Social and Political Sciences, University of Technology Sydney"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -774,6 +774,12 @@
   },
   {
    "region": "Africa",
+   "source": "UN News",
+   "title": "Deadly fighting derails Ebola response in DR Congo",
+   "published": "2026-12-06 12:00 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "The Conversation",
    "title": "Africa’s push for climate funding: what can Ethiopia’s COP presidency do?",
    "published": "2026-12-06 10:09 UTC"
@@ -801,12 +807,6 @@
    "source": "Global Voices",
    "title": "Ugandan fishing communities wait for accountability over a conservation project that led to violence and killings",
    "published": "2026-12-02 23:18 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "Horn of Africa: 'Famine is never inevitable,' Guterres warns, calling for swift action",
-   "published": "2026-12-02 12:00 UTC"
   },
   {
    "region": "Africa",
@@ -913,6 +913,24 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Is AI in gaming OK? Only if your studio is large enough to get away with it",
+   "published": "2026-12-06 19:11 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Human babies are better than AI at learning language",
+   "published": "2026-12-06 19:11 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Cheap drones, costly warships: how maritime drones are rewriting the rules of naval warfare",
+   "published": "2026-12-06 19:11 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Disinformation is delaying climate action. How can universities help fight back?",
    "published": "2026-12-06 17:25 UTC"
   },
@@ -921,24 +939,6 @@
    "source": "The Conversation",
    "title": "How to make holiday giving more sustainable and more joyful, too",
    "published": "2026-12-06 12:42 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Who is the group behind the terror attack in Pakistan that left an Australian dead, and what do they want?",
-   "published": "2026-12-06 06:16 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Four shark myths Hollywood keeps swimming back to",
-   "published": "2026-12-04 14:45 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Victoria wants more selective schools. The NSW experience suggests this is not a smart plan",
-   "published": "2026-12-04 04:38 UTC"
   },
   {
    "region": "Oceania",
