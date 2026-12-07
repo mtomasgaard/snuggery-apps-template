@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T13:01:28Z",
+ "generatedAt": "2026-12-07T14:01:26Z",
  "regions": [
   {
    "key": "europe",
@@ -93,24 +93,24 @@
    "stale": false,
    "items": [
     {
-     "title": "Israel looks set for a new prime minister — but the big election story is still the sidelining of Arabs",
+     "title": "NASA is unveiling its Roman Space Telescope’s first images soon – before that, they must be taken, processed and chosen",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/israel-looks-set-for-a-new-prime-minister-but-the-big-election-story-is-still-the-sidelining-of-arabs-298099",
-     "published": "2026-12-06T23:03:16Z",
+     "link": "https://theconversation.com/nasa-is-unveiling-its-roman-space-telescopes-first-images-soon-before-that-they-must-be-taken-processed-and-chosen-298311",
+     "published": "2026-12-07T13:20:52Z",
      "summary": "",
      "stale": false,
-     "author": "Arie Perliger, Director of Security Studies and Professor of Criminology and Justice Studies, UMass Lowell"
+     "author": "Alex Kiely, Ph.D. Researcher, Astrophysical Sciences and Technology, Rochester Institute of Technology"
     },
     {
-     "title": "UN finding of likely Israeli war crimes in Lebanon may be non-binding – but that doesn’t mean it isn’t important",
+     "title": "How do muscle cells regenerate? A biologist explains how making stem cells from scratch can help patients heal from muscle injury and disease",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121",
-     "published": "2026-12-05T12:32:36Z",
+     "link": "https://theconversation.com/how-do-muscle-cells-regenerate-a-biologist-explains-how-making-stem-cells-from-scratch-can-help-patients-heal-from-muscle-injury-and-disease-292936",
+     "published": "2026-12-07T13:20:21Z",
      "summary": "",
      "stale": false,
-     "author": "Mireille Rebeiz, Director of Dickinson Program in New Zealand, Dickinson College; University of Otago"
+     "author": "April Pyle, Professor in Microbiology, Immunology and Molecular Genetics, University of California, Los Angeles"
     },
     {
      "title": "Is Latin America ready to grow old?",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Israel looks set for a new prime minister — but the big election story is still the sidelining of Arabs",
-   "published": "2026-12-06 23:03 UTC"
+   "title": "NASA is unveiling its Roman Space Telescope’s first images soon – before that, they must be taken, processed and chosen",
+   "published": "2026-12-07 13:20 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "UN finding of likely Israeli war crimes in Lebanon may be non-binding – but that doesn’t mean it isn’t important",
-   "published": "2026-12-05 12:32 UTC"
+   "title": "How do muscle cells regenerate? A biologist explains how making stem cells from scratch can help patients heal from muscle injury and disease",
+   "published": "2026-12-07 13:20 UTC"
   },
   {
    "region": "Americas",
