@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T14:01:26Z",
+ "generatedAt": "2026-12-07T15:01:26Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,26 @@
    "stale": false,
    "items": [
     {
+     "title": "DRC and Sudan wars: what’s blocking peace and what might make progress possible",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/drc-and-sudan-wars-whats-blocking-peace-and-what-might-make-progress-possible-298263",
+     "published": "2026-12-07T13:59:51Z",
+     "summary": "",
+     "stale": false,
+     "author": "Bedasa Anbessa Bokora, Lecturer of political science and International relations, Ambo University"
+    },
+    {
+     "title": "Why families in Eswatini still cook with firewood even when they have electricity – research",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/why-families-in-eswatini-still-cook-with-firewood-even-when-they-have-electricity-research-294581",
+     "published": "2026-12-07T13:59:35Z",
+     "summary": "",
+     "stale": false,
+     "author": "Helena Hastie, Lecturer in Geography, University of Exeter"
+    },
+    {
      "title": "Capital flows while people are sidelined in China–Africa cooperation",
      "source": "Global Voices",
      "feed": "gv-africa",
@@ -185,16 +205,6 @@
      "summary": "On December 1, 2026, China announced the extension of its unilateral visa exemption policy through December 31, 2028, for 49 countries, including 35 European countries and not a single African nation included.",
      "stale": false,
      "author": "Jean Sovon"
-    },
-    {
-     "title": "Élevage ovin en Afrique : pourquoi le choix des animaux reproducteurs est essentiel",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/elevage-ovin-en-afrique-pourquoi-le-choix-des-animaux-reproducteurs-est-essentiel-298292",
-     "published": "2026-12-07T08:25:38Z",
-     "summary": "",
-     "stale": false,
-     "author": "Thobela Louis Tyasi, Professor of Animal Breeding and Genetics, University of Limpopo"
     },
     {
      "title": "Q&A: Meet Jemima Antwi , Twi Language Activist",
@@ -223,16 +233,6 @@
      "published": "2026-12-06T12:00:00Z",
      "summary": "Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the eastern Democratic Republic of the Congo (DRC) that is derailing the Ebola Bundibugyo virus outbreak response…",
      "stale": false
-    },
-    {
-     "title": "Africa’s push for climate funding: what can Ethiopia’s COP presidency do?",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/africas-push-for-climate-funding-what-can-ethiopias-cop-presidency-do-298067",
-     "published": "2026-12-06T10:09:19Z",
-     "summary": "",
-     "stale": false,
-     "author": "Abay Yimere, Postdoctoral Scholar in International Environment and Resource Policy, The Fletcher School, Tufts University"
     },
     {
      "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
@@ -768,15 +768,21 @@
   },
   {
    "region": "Africa",
-   "source": "Global Voices",
-   "title": "Capital flows while people are sidelined in China–Africa cooperation",
-   "published": "2026-12-07 08:46 UTC"
+   "source": "The Conversation",
+   "title": "DRC and Sudan wars: what’s blocking peace and what might make progress possible",
+   "published": "2026-12-07 13:59 UTC"
   },
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Élevage ovin en Afrique : pourquoi le choix des animaux reproducteurs est essentiel",
-   "published": "2026-12-07 08:25 UTC"
+   "title": "Why families in Eswatini still cook with firewood even when they have electricity – research",
+   "published": "2026-12-07 13:59 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "Global Voices",
+   "title": "Capital flows while people are sidelined in China–Africa cooperation",
+   "published": "2026-12-07 08:46 UTC"
   },
   {
    "region": "Africa",
@@ -795,12 +801,6 @@
    "source": "UN News",
    "title": "Deadly fighting derails Ebola response in DR Congo",
    "published": "2026-12-06 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "Africa’s push for climate funding: what can Ethiopia’s COP presidency do?",
-   "published": "2026-12-06 10:09 UTC"
   },
   {
    "region": "Africa",
