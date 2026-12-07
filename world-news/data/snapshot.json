@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T20:01:30Z",
+ "generatedAt": "2026-12-07T21:01:37Z",
  "regions": [
   {
    "key": "europe",
@@ -261,6 +261,24 @@
    "stale": false,
    "items": [
     {
+     "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168950",
+     "published": "2026-12-07T12:00:00Z",
+     "summary": "The UN General Assembly on Monday adopted a resolution reaffirming its support for the UN agency for Palestine refugees (UNRWA), demanding that Israel lift restrictions on its operations and urging Member States to…",
+     "stale": false
+    },
+    {
+     "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168946",
+     "published": "2026-12-07T12:00:00Z",
+     "summary": "Despite the massive destruction of war all around them, schoolchildren in the southern Lebanon village of Zawtar al-Gharbiyeh are eager to catch up on all the lessons they have missed, because of the Hezbollah-Israel…",
+     "stale": false
+    },
+    {
      "title": "Capital flows while people are sidelined in China–Africa cooperation",
      "source": "Global Voices",
      "feed": "gv-west-asia",
@@ -296,24 +314,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168930",
      "published": "2026-12-04T12:00:00Z",
      "summary": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
-     "stale": false
-    },
-    {
-     "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168928",
-     "published": "2026-12-03T12:00:00Z",
-     "summary": "A five-year-old boy reportedly drowned in floodwater in Gaza as winter storms worsen living conditions in Gaza, while Palestinian civilians continue to be targeted in the West Bank, with reports of a grandfather being…",
-     "stale": false
-    },
-    {
-     "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168917",
-     "published": "2026-12-02T12:00:00Z",
-     "summary": "The relative calm that followed Yemen’s 2022 truce has collapsed. Renewed fighting, economic freefall and shrinking aid budgets are pushing needs ever higher. The Security Council is in session to discuss the faltering…",
      "stale": false
     },
     {
@@ -459,24 +459,24 @@
      "author": "Erin Harper, Lecturer, School of Education and Social Work, University of Sydney"
     },
     {
-     "title": "A mystery gene, a new diagnosis: how we uncovered a rare developmental disorder",
+     "title": "Why do we think red wine is good for our health? It started with the ‘French paradox’",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/a-mystery-gene-a-new-diagnosis-how-we-uncovered-a-rare-developmental-disorder-297610",
-     "published": "2026-12-07T16:40:44Z",
+     "link": "https://theconversation.com/why-do-we-think-red-wine-is-good-for-our-health-it-started-with-the-french-paradox-294953",
+     "published": "2026-12-07T19:11:05Z",
      "summary": "",
      "stale": false,
-     "author": "Louise Bicknell, Professor in Genetics, University of Otago"
+     "author": "Nicole Lee, Adjunct Professor at the National Drug Research Institute (Melbourne based), Curtin University"
     },
     {
-     "title": "Heart attack and stroke risk can be detected up to 30 years in advance, study finds",
+     "title": "One year into Australia’s social media ban, a new study suggests most teens are still scrolling",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/heart-attack-and-stroke-risk-can-be-detected-up-to-30-years-in-advance-study-finds-297946",
-     "published": "2026-12-07T14:45:53Z",
+     "link": "https://theconversation.com/one-year-into-australias-social-media-ban-a-new-study-suggests-most-teens-are-still-scrolling-296931",
+     "published": "2026-12-07T19:10:35Z",
      "summary": "",
      "stale": false,
-     "author": "David C. Gaze, Senior Lecturer in Chemical Pathology, University of Westminster"
+     "author": "Hannah Jarman, Senior Research Fellow, School of Psychology, Deakin University"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -816,6 +816,18 @@
   },
   {
    "region": "Middle East",
+   "source": "UN News",
+   "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
+   "published": "2026-12-07 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
+   "source": "UN News",
+   "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
+   "published": "2026-12-07 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
    "source": "Global Voices",
    "title": "Capital flows while people are sidelined in China–Africa cooperation",
    "published": "2026-12-07 08:46 UTC"
@@ -837,18 +849,6 @@
    "source": "UN News",
    "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
    "published": "2026-12-04 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
-   "published": "2026-12-03 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
-   "published": "2026-12-02 12:00 UTC"
   },
   {
    "region": "Middle East",
@@ -931,14 +931,14 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "A mystery gene, a new diagnosis: how we uncovered a rare developmental disorder",
-   "published": "2026-12-07 16:40 UTC"
+   "title": "Why do we think red wine is good for our health? It started with the ‘French paradox’",
+   "published": "2026-12-07 19:11 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Heart attack and stroke risk can be detected up to 30 years in advance, study finds",
-   "published": "2026-12-07 14:45 UTC"
+   "title": "One year into Australia’s social media ban, a new study suggests most teens are still scrolling",
+   "published": "2026-12-07 19:10 UTC"
   },
   {
    "region": "Oceania",
