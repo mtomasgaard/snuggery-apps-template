@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T19:01:30Z",
+ "generatedAt": "2026-12-07T20:01:30Z",
  "regions": [
   {
    "key": "europe",
@@ -429,9 +429,39 @@
    "stale": false,
    "items": [
     {
-     "title": "A mystery gene, a new diagnosis: how we uncovered a rare developmental disorder",
+     "title": "Want to cook at home, but never learned how? 5 tips to get you started",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/want-to-cook-at-home-but-never-learned-how-5-tips-to-get-you-started-294232",
+     "published": "2026-12-07T19:12:03Z",
+     "summary": "",
+     "stale": false,
+     "author": "Jay Deagon, Senior Lecturer of Home Economics, CQUniversity Australia"
+    },
+    {
+     "title": "Evan Gershkovich’s memoir condemns, laughs and humanises life in Putin’s prisons",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/evan-gershkovichs-memoir-condemns-laughs-and-humanises-life-in-putins-prisons-295746",
+     "published": "2026-12-07T19:11:51Z",
+     "summary": "",
+     "stale": false,
+     "author": "Noah D. Cohen, Lecturer in Policing Studies, Western Sydney University"
+    },
+    {
+     "title": "Is your child about to start school? An early childhood teacher’s advice on how to prepare",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/is-your-child-about-to-start-school-an-early-childhood-teachers-advice-on-how-to-prepare-298109",
+     "published": "2026-12-07T19:11:38Z",
+     "summary": "",
+     "stale": false,
+     "author": "Erin Harper, Lecturer, School of Education and Social Work, University of Sydney"
+    },
+    {
+     "title": "A mystery gene, a new diagnosis: how we uncovered a rare developmental disorder",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/a-mystery-gene-a-new-diagnosis-how-we-uncovered-a-rare-developmental-disorder-297610",
      "published": "2026-12-07T16:40:44Z",
      "summary": "",
@@ -447,36 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "David C. Gaze, Senior Lecturer in Chemical Pathology, University of Westminster"
-    },
-    {
-     "title": "Treasury forecasts unemployment to peak at 5.25% in mid 2028, in gloomy updated numbers",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/treasury-forecasts-unemployment-to-peak-at-5-25-in-mid-2028-in-gloomy-updated-numbers-297522",
-     "published": "2026-12-07T06:01:16Z",
-     "summary": "",
-     "stale": false,
-     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
-    },
-    {
-     "title": "Netanyahu brought Israel condemnation and isolation. Here’s what a new leader will (and won’t) mean for the region",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/netanyahu-brought-israel-condemnation-and-isolation-heres-what-a-new-leader-will-and-wont-mean-for-the-region-298477",
-     "published": "2026-12-07T04:18:10Z",
-     "summary": "",
-     "stale": false,
-     "author": "Amin Saikal, Emeritus Professor of Middle Eastern Studies, Australian National University; The University of Western Australia; Victoria University"
-    },
-    {
-     "title": "Gadi Eisenkot has formed a government to oust Netanyahu. But it may be the most fragile in Israel’s history",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/gadi-eisenkot-has-formed-a-government-to-oust-netanyahu-but-it-may-be-the-most-fragile-in-israels-history-298467",
-     "published": "2026-12-07T03:54:17Z",
-     "summary": "",
-     "stale": false,
-     "author": "Ran Porat, Affiliate Researcher, The Australian Centre for Jewish Civilisation, Monash University"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -913,6 +913,24 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Want to cook at home, but never learned how? 5 tips to get you started",
+   "published": "2026-12-07 19:12 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Evan Gershkovich’s memoir condemns, laughs and humanises life in Putin’s prisons",
+   "published": "2026-12-07 19:11 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Is your child about to start school? An early childhood teacher’s advice on how to prepare",
+   "published": "2026-12-07 19:11 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "A mystery gene, a new diagnosis: how we uncovered a rare developmental disorder",
    "published": "2026-12-07 16:40 UTC"
   },
@@ -921,24 +939,6 @@
    "source": "The Conversation",
    "title": "Heart attack and stroke risk can be detected up to 30 years in advance, study finds",
    "published": "2026-12-07 14:45 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Treasury forecasts unemployment to peak at 5.25% in mid 2028, in gloomy updated numbers",
-   "published": "2026-12-07 06:01 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Netanyahu brought Israel condemnation and isolation. Here’s what a new leader will (and won’t) mean for the region",
-   "published": "2026-12-07 04:18 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Gadi Eisenkot has formed a government to oust Netanyahu. But it may be the most fragile in Israel’s history",
-   "published": "2026-12-07 03:54 UTC"
   },
   {
    "region": "Oceania",
