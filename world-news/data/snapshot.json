@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-06T23:01:31Z",
+ "generatedAt": "2026-12-07T00:01:23Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Israel looks set for a new prime minister — but the big election story is still the sidelining of Arabs",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/israel-looks-set-for-a-new-prime-minister-but-the-big-election-story-is-still-the-sidelining-of-arabs-298099",
+     "published": "2026-12-06T23:03:16Z",
+     "summary": "",
+     "stale": false,
+     "author": "Arie Perliger, Director of Security Studies and Professor of Criminology and Justice Studies, UMass Lowell"
+    },
+    {
      "title": "UN finding of likely Israeli war crimes in Lebanon may be non-binding – but that doesn’t mean it isn’t important",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Mireille Rebeiz, Director of Dickinson Program in New Zealand, Dickinson College; University of Otago"
-    },
-    {
-     "title": "Portal fantasies that whisk fans away to fantasy universes, like ‘The Magician’s Nephew,’ offer more than escapism – they make readers see the ‘real world’ in a different light",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/portal-fantasies-that-whisk-fans-away-to-fantasy-universes-like-the-magicians-nephew-offer-more-than-escapism-they-make-readers-see-the-real-world-in-a-different-light-294237",
-     "published": "2026-12-04T13:37:11Z",
-     "summary": "",
-     "stale": false,
-     "author": "Elisabeth Gruner, Professor of English, University of Richmond"
     },
     {
      "title": "Is Latin America ready to grow old?",
@@ -431,12 +431,22 @@
     {
      "title": "Spilt milk: should environmental impacts affect Fonterra directors’ corporate duty of care?",
      "source": "The Conversation",
-     "feed": "tc-nz",
+     "feed": "tc-au",
      "link": "https://theconversation.com/spilt-milk-should-environmental-impacts-affect-fonterra-directors-corporate-duty-of-care-298104",
      "published": "2026-12-06T22:58:53Z",
      "summary": "",
      "stale": false,
      "author": "Lynn Buckley, Senior Lecturer, Business School, University of Auckland, Waipapa Taumata Rau"
+    },
+    {
+     "title": "Take me home, country roads: how self-driving electric cars could slash demand for domestic air travel – and cut emissions",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/take-me-home-country-roads-how-self-driving-electric-cars-could-slash-demand-for-domestic-air-travel-and-cut-emissions-294477",
+     "published": "2026-12-06T22:37:26Z",
+     "summary": "",
+     "stale": false,
+     "author": "Anthony Wiskich, Visiting Fellow in Economics, Australian National University"
     },
     {
      "title": "Your say: week beginning December 7",
@@ -449,26 +459,6 @@
      "author": "Judy Ingham, Newsletter Producer, The Conversation"
     },
     {
-     "title": "Is AI in gaming OK? Only if your studio is large enough to get away with it",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/is-ai-in-gaming-ok-only-if-your-studio-is-large-enough-to-get-away-with-it-296832",
-     "published": "2026-12-06T19:11:32Z",
-     "summary": "",
-     "stale": false,
-     "author": "Cameron Edmond, Senior Lecturer in Game Development, Macquarie University"
-    },
-    {
-     "title": "Human babies are better than AI at learning language",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507",
-     "published": "2026-12-06T19:11:20Z",
-     "summary": "",
-     "stale": false,
-     "author": "Joshua K Hartshorne, Associate Professor of Psychology, University of Sydney"
-    },
-    {
      "title": "Disinformation is delaying climate action. How can universities help fight back?",
      "source": "The Conversation",
      "feed": "tc-nz",
@@ -477,6 +467,16 @@
      "summary": "",
      "stale": false,
      "author": "Maria Armoudian, Associate Professor, Politics & International Relations; Director, Sustainability Hub, University of Auckland, Waipapa Taumata Rau"
+    },
+    {
+     "title": "How to make holiday giving more sustainable and more joyful, too",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/how-to-make-holiday-giving-more-sustainable-and-more-joyful-too-292950",
+     "published": "2026-12-06T12:42:12Z",
+     "summary": "",
+     "stale": false,
+     "author": "Elizabeth Dunn, Professor, Department of Psychology, University of British Columbia"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "UN finding of likely Israeli war crimes in Lebanon may be non-binding – but that doesn’t mean it isn’t important",
-   "published": "2026-12-05 12:32 UTC"
+   "title": "Israel looks set for a new prime minister — but the big election story is still the sidelining of Arabs",
+   "published": "2026-12-06 23:03 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Portal fantasies that whisk fans away to fantasy universes, like ‘The Magician’s Nephew,’ offer more than escapism – they make readers see the ‘real world’ in a different light",
-   "published": "2026-12-04 13:37 UTC"
+   "title": "UN finding of likely Israeli war crimes in Lebanon may be non-binding – but that doesn’t mean it isn’t important",
+   "published": "2026-12-05 12:32 UTC"
   },
   {
    "region": "Americas",
@@ -919,26 +919,26 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Take me home, country roads: how self-driving electric cars could slash demand for domestic air travel – and cut emissions",
+   "published": "2026-12-06 22:37 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Your say: week beginning December 7",
    "published": "2026-12-06 20:54 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Is AI in gaming OK? Only if your studio is large enough to get away with it",
-   "published": "2026-12-06 19:11 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Human babies are better than AI at learning language",
-   "published": "2026-12-06 19:11 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
    "title": "Disinformation is delaying climate action. How can universities help fight back?",
    "published": "2026-12-06 17:25 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "How to make holiday giving more sustainable and more joyful, too",
+   "published": "2026-12-06 12:42 UTC"
   },
   {
    "region": "Oceania",
