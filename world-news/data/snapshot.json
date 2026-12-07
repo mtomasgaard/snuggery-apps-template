@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T00:01:23Z",
+ "generatedAt": "2026-12-07T01:01:27Z",
  "regions": [
   {
    "key": "europe",
@@ -429,9 +429,29 @@
    "stale": false,
    "items": [
     {
-     "title": "Spilt milk: should environmental impacts affect Fonterra directors’ corporate duty of care?",
+     "title": "Very few bowlers can get frighteningly fast – a biomechanist explains how they do it",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/very-few-bowlers-can-get-frighteningly-fast-a-biomechanist-explains-how-they-do-it-296808",
+     "published": "2026-12-06T23:53:51Z",
+     "summary": "",
+     "stale": false,
+     "author": "Cody Lindsay, Lecturer, Exercise and Sport Science, Flinders University"
+    },
+    {
+     "title": "Labor and Albanese continue to slide to record lows in the polls",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/labor-and-albanese-continue-to-slide-to-record-lows-in-the-polls-297977",
+     "published": "2026-12-06T23:36:52Z",
+     "summary": "",
+     "stale": false,
+     "author": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne"
+    },
+    {
+     "title": "Spilt milk: should environmental impacts affect Fonterra directors’ corporate duty of care?",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/spilt-milk-should-environmental-impacts-affect-fonterra-directors-corporate-duty-of-care-298104",
      "published": "2026-12-06T22:58:53Z",
      "summary": "",
@@ -449,34 +469,14 @@
      "author": "Anthony Wiskich, Visiting Fellow in Economics, Australian National University"
     },
     {
-     "title": "Your say: week beginning December 7",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/your-say-week-beginning-december-7-298465",
-     "published": "2026-12-06T20:54:12Z",
-     "summary": "",
-     "stale": false,
-     "author": "Judy Ingham, Newsletter Producer, The Conversation"
-    },
-    {
-     "title": "Disinformation is delaying climate action. How can universities help fight back?",
+     "title": "Human babies are better than AI at learning language",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/disinformation-is-delaying-climate-action-how-can-universities-help-fight-back-297515",
-     "published": "2026-12-06T17:25:36Z",
+     "link": "https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507",
+     "published": "2026-12-06T19:11:20Z",
      "summary": "",
      "stale": false,
-     "author": "Maria Armoudian, Associate Professor, Politics & International Relations; Director, Sustainability Hub, University of Auckland, Waipapa Taumata Rau"
-    },
-    {
-     "title": "How to make holiday giving more sustainable and more joyful, too",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/how-to-make-holiday-giving-more-sustainable-and-more-joyful-too-292950",
-     "published": "2026-12-06T12:42:12Z",
-     "summary": "",
-     "stale": false,
-     "author": "Elizabeth Dunn, Professor, Department of Psychology, University of British Columbia"
+     "author": "Joshua K Hartshorne, Associate Professor of Psychology, University of Sydney"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -913,6 +913,18 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Very few bowlers can get frighteningly fast – a biomechanist explains how they do it",
+   "published": "2026-12-06 23:53 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Labor and Albanese continue to slide to record lows in the polls",
+   "published": "2026-12-06 23:36 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Spilt milk: should environmental impacts affect Fonterra directors’ corporate duty of care?",
    "published": "2026-12-06 22:58 UTC"
   },
@@ -925,20 +937,8 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Your say: week beginning December 7",
-   "published": "2026-12-06 20:54 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Disinformation is delaying climate action. How can universities help fight back?",
-   "published": "2026-12-06 17:25 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "How to make holiday giving more sustainable and more joyful, too",
-   "published": "2026-12-06 12:42 UTC"
+   "title": "Human babies are better than AI at learning language",
+   "published": "2026-12-06 19:11 UTC"
   },
   {
    "region": "Oceania",
