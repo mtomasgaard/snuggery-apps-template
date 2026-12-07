@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T16:01:20Z",
+ "generatedAt": "2026-12-07T17:01:37Z",
  "regions": [
   {
    "key": "europe",
@@ -197,6 +197,15 @@
      "author": "Helena Hastie, Lecturer in Geography, University of Exeter"
     },
     {
+     "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168945",
+     "published": "2026-12-07T12:00:00Z",
+     "summary": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators appointed by the UN Human Rights…",
+     "stale": false
+    },
+    {
      "title": "Capital flows while people are sidelined in China–Africa cooperation",
      "source": "Global Voices",
      "feed": "gv-africa",
@@ -232,15 +241,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168941",
      "published": "2026-12-06T12:00:00Z",
      "summary": "Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the eastern Democratic Republic of the Congo (DRC) that is derailing the Ebola Bundibugyo virus outbreak response…",
-     "stale": false
-    },
-    {
-     "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168932",
-     "published": "2026-12-04T12:00:00Z",
-     "summary": "Cases of acute watery diarrhoea and suspected cholera have surged by more than 60 per cent in three weeks in Somalia, the World Health Organization (WHO) warned on Friday.",
      "stale": false
     },
     {
@@ -344,6 +344,15 @@
    "stale": false,
    "items": [
     {
+     "title": "Security Council Live: Myanmar crisis in the spotlight",
+     "source": "UN News",
+     "feed": "un-asia-pacific",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168947",
+     "published": "2026-12-07T12:00:00Z",
+     "summary": "Following a spate of recent deadly airstrikes and rising violence in Myanmar, the Security Council will hear briefings on the current situation on the ground on Monday.",
+     "stale": false
+    },
+    {
      "title": "Capital flows while people are sidelined in China–Africa cooperation",
      "source": "Global Voices",
      "feed": "gv-east-asia",
@@ -371,15 +380,6 @@
      "summary": "Despite women's vital roles in fishing, only 2.5 percent of Bangladesh's 1.7 million registered fishers are women. Without these crucial ID cards they miss out on government benefits and support.",
      "stale": false,
      "author": "Maksuda Akter"
-    },
-    {
-     "title": "Indonesia: HIV treatment coverage jumps by nearly 50 per cent",
-     "source": "UN News",
-     "feed": "un-asia-pacific",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168940",
-     "published": "2026-12-05T12:00:00Z",
-     "summary": "Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026, according to Ministry of Health data, meaning tens of thousands more people are now accessing lifesaving…",
-     "stale": false
     },
     {
      "title": "What China’s state media asks a football tournament to prove",
@@ -429,6 +429,26 @@
    "stale": false,
    "items": [
     {
+     "title": "A mystery gene, a new diagnosis: how we uncovered a rare developmental disorder",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/a-mystery-gene-a-new-diagnosis-how-we-uncovered-a-rare-developmental-disorder-297610",
+     "published": "2026-12-07T16:40:44Z",
+     "summary": "",
+     "stale": false,
+     "author": "Louise Bicknell, Professor in Genetics, University of Otago"
+    },
+    {
+     "title": "Heart attack and stroke risk can be detected up to 30 years in advance, study finds",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/heart-attack-and-stroke-risk-can-be-detected-up-to-30-years-in-advance-study-finds-297946",
+     "published": "2026-12-07T14:45:53Z",
+     "summary": "",
+     "stale": false,
+     "author": "David C. Gaze, Senior Lecturer in Chemical Pathology, University of Westminster"
+    },
+    {
      "title": "Treasury forecasts unemployment to peak at 5.25% in mid 2028, in gloomy updated numbers",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -451,32 +471,12 @@
     {
      "title": "Gadi Eisenkot has formed a government to oust Netanyahu. But it may be the most fragile in Israel’s history",
      "source": "The Conversation",
-     "feed": "tc-nz",
+     "feed": "tc-au",
      "link": "https://theconversation.com/gadi-eisenkot-has-formed-a-government-to-oust-netanyahu-but-it-may-be-the-most-fragile-in-israels-history-298467",
      "published": "2026-12-07T03:54:17Z",
      "summary": "",
      "stale": false,
      "author": "Ran Porat, Affiliate Researcher, The Australian Centre for Jewish Civilisation, Monash University"
-    },
-    {
-     "title": "Australia is running out of time to replace our supercomputers. Here’s what we stand to lose",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/australia-is-running-out-of-time-to-replace-our-supercomputers-heres-what-we-stand-to-lose-297988",
-     "published": "2026-12-07T03:32:00Z",
-     "summary": "",
-     "stale": false,
-     "author": "John Taylor, Professor, School of Computing, Australian National University"
-    },
-    {
-     "title": "Very few bowlers can get frighteningly fast – a biomechanist explains how they do it",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/very-few-bowlers-can-get-frighteningly-fast-a-biomechanist-explains-how-they-do-it-296808",
-     "published": "2026-12-06T23:53:51Z",
-     "summary": "",
-     "stale": false,
-     "author": "Cody Lindsay, Lecturer, Exercise and Sport Science, Flinders University"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -780,6 +780,12 @@
   },
   {
    "region": "Africa",
+   "source": "UN News",
+   "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+   "published": "2026-12-07 12:00 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "Global Voices",
    "title": "Capital flows while people are sidelined in China–Africa cooperation",
    "published": "2026-12-07 08:46 UTC"
@@ -801,12 +807,6 @@
    "source": "UN News",
    "title": "Deadly fighting derails Ebola response in DR Congo",
    "published": "2026-12-06 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
-   "published": "2026-12-04 12:00 UTC"
   },
   {
    "region": "Africa",
@@ -864,6 +864,12 @@
   },
   {
    "region": "Asia",
+   "source": "UN News",
+   "title": "Security Council Live: Myanmar crisis in the spotlight",
+   "published": "2026-12-07 12:00 UTC"
+  },
+  {
+   "region": "Asia",
    "source": "Global Voices",
    "title": "Capital flows while people are sidelined in China–Africa cooperation",
    "published": "2026-12-07 08:46 UTC"
@@ -879,12 +885,6 @@
    "source": "Global Voices",
    "title": "How Bangladesh’s women fishers are left unprotected by the state",
    "published": "2026-12-06 08:42 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "UN News",
-   "title": "Indonesia: HIV treatment coverage jumps by nearly 50 per cent",
-   "published": "2026-12-05 12:00 UTC"
   },
   {
    "region": "Asia",
@@ -913,6 +913,18 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "A mystery gene, a new diagnosis: how we uncovered a rare developmental disorder",
+   "published": "2026-12-07 16:40 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Heart attack and stroke risk can be detected up to 30 years in advance, study finds",
+   "published": "2026-12-07 14:45 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Treasury forecasts unemployment to peak at 5.25% in mid 2028, in gloomy updated numbers",
    "published": "2026-12-07 06:01 UTC"
   },
@@ -927,18 +939,6 @@
    "source": "The Conversation",
    "title": "Gadi Eisenkot has formed a government to oust Netanyahu. But it may be the most fragile in Israel’s history",
    "published": "2026-12-07 03:54 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Australia is running out of time to replace our supercomputers. Here’s what we stand to lose",
-   "published": "2026-12-07 03:32 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Very few bowlers can get frighteningly fast – a biomechanist explains how they do it",
-   "published": "2026-12-06 23:53 UTC"
   },
   {
    "region": "Oceania",
