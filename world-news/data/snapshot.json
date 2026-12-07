@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T22:01:26Z",
+ "generatedAt": "2026-12-07T23:01:31Z",
  "regions": [
   {
    "key": "europe",
@@ -344,12 +344,12 @@
    "stale": false,
    "items": [
     {
-     "title": "Security Council Live: Myanmar crisis in the spotlight",
+     "title": "Live: Myanmar crisis in the spotlight",
      "source": "UN News",
      "feed": "un-asia-pacific",
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168947",
      "published": "2026-12-07T12:00:00Z",
-     "summary": "Following a spate of recent deadly airstrikes and rising violence in Myanmar, the Security Council will hear briefings on the current situation on the ground on Monday.",
+     "summary": "The historic ruling by the International Court of Justice (ICJ) in the Rohingya genocide case is now a test of the Security Council’s ability to act collectively, the UN Special Envoy on Myanmar told members of the…",
      "stale": false
     },
     {
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Fire in a warming world: what other countries can learn from northern Australia",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/fire-in-a-warming-world-what-other-countries-can-learn-from-northern-australia-293442",
+     "published": "2026-12-07T22:34:08Z",
+     "summary": "",
+     "stale": false,
+     "author": "Rohan Fisher, Senior research fellow, Charles Darwin University"
+    },
+    {
      "title": "Want to cook at home, but never learned how? 5 tips to get you started",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Noah D. Cohen, Lecturer in Policing Studies, Western Sydney University"
-    },
-    {
-     "title": "Is your child about to start school? An early childhood teacher’s advice on how to prepare",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/is-your-child-about-to-start-school-an-early-childhood-teachers-advice-on-how-to-prepare-298109",
-     "published": "2026-12-07T19:11:38Z",
-     "summary": "",
-     "stale": false,
-     "author": "Erin Harper, Lecturer, School of Education and Social Work, University of Sydney"
     },
     {
      "title": "Why do we think red wine is good for our health? It started with the ‘French paradox’",
@@ -865,7 +865,7 @@
   {
    "region": "Asia",
    "source": "UN News",
-   "title": "Security Council Live: Myanmar crisis in the spotlight",
+   "title": "Live: Myanmar crisis in the spotlight",
    "published": "2026-12-07 12:00 UTC"
   },
   {
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Fire in a warming world: what other countries can learn from northern Australia",
+   "published": "2026-12-07 22:34 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Want to cook at home, but never learned how? 5 tips to get you started",
    "published": "2026-12-07 19:12 UTC"
   },
@@ -920,12 +926,6 @@
    "region": "Oceania",
    "source": "The Conversation",
    "title": "Evan Gershkovich’s memoir condemns, laughs and humanises life in Putin’s prisons",
-   "published": "2026-12-07 19:11 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Is your child about to start school? An early childhood teacher’s advice on how to prepare",
    "published": "2026-12-07 19:11 UTC"
   },
   {
