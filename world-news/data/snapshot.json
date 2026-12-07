@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T09:01:37Z",
+ "generatedAt": "2026-12-07T10:01:26Z",
  "regions": [
   {
    "key": "europe",
@@ -207,6 +207,15 @@
      "author": "Franca Umasoye Igwe"
     },
     {
+     "title": "Malawi: From surviving child marriage to running a business",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168939",
+     "published": "2026-12-06T12:00:00Z",
+     "summary": "In a small village in the Ntchisi district, about 90 minutes from Malawi’s capital of Lilongwe, 22-year-old Anesi gives a tour of her flourishing livestock business, something she thought was impossible five years ago.",
+     "stale": false
+    },
+    {
      "title": "Deadly fighting derails Ebola response in DR Congo",
      "source": "UN News",
      "feed": "un-africa",
@@ -232,15 +241,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168932",
      "published": "2026-12-04T12:00:00Z",
      "summary": "Cases of acute watery diarrhoea and suspected cholera have surged by more than 60 per cent in three weeks in Somalia, the World Health Organization (WHO) warned on Friday.",
-     "stale": false
-    },
-    {
-     "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168923",
-     "published": "2026-12-03T12:00:00Z",
-     "summary": "The top United Nations official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala on Wednesday night.",
      "stale": false
     },
     {
@@ -354,6 +354,15 @@
      "author": "Jean Sovon"
     },
     {
+     "title": "When harmony crosses borders",
+     "source": "UN News",
+     "feed": "un-asia-pacific",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168942",
+     "published": "2026-12-06T12:00:00Z",
+     "summary": "In a dimly lit recording studio in Delhi, India, Grammy winner Ricky Kej, Saudi star Aseel Omran and refugee youth from Afghanistan and Myanmar came together to celebrate hope, solidarity, shared humanity and a song.",
+     "stale": false
+    },
+    {
      "title": "How Bangladesh’s women fishers are left unprotected by the state",
      "source": "Global Voices",
      "feed": "gv-south-asia",
@@ -391,15 +400,6 @@
      "summary": "AI-generated deepfakes are being used to impersonate doctors and public figures in fake medicine advertisements. Despite arrests, weak platform enforcement and limited digital literacy leave consumers vulnerable.",
      "stale": false,
      "author": "Masudul Zarif"
-    },
-    {
-     "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
-     "source": "UN News",
-     "feed": "un-asia-pacific",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168915",
-     "published": "2026-12-02T12:00:00Z",
-     "summary": "More than a dozen children have been killed in recent airstrikes in Myanmar, the UN Children’s Fund (UNICEF) reported on Wednesday, calling for greater protection of boys and girls as escalating violence continues…",
-     "stale": false
     },
     {
      "title": "A veteran labour rights activist discusses Hong Kong’s high construction industry fatality rate",
@@ -787,6 +787,12 @@
   {
    "region": "Africa",
    "source": "UN News",
+   "title": "Malawi: From surviving child marriage to running a business",
+   "published": "2026-12-06 12:00 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "UN News",
    "title": "Deadly fighting derails Ebola response in DR Congo",
    "published": "2026-12-06 12:00 UTC"
   },
@@ -801,12 +807,6 @@
    "source": "UN News",
    "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
    "published": "2026-12-04 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
-   "published": "2026-12-03 12:00 UTC"
   },
   {
    "region": "Africa",
@@ -870,6 +870,12 @@
   },
   {
    "region": "Asia",
+   "source": "UN News",
+   "title": "When harmony crosses borders",
+   "published": "2026-12-06 12:00 UTC"
+  },
+  {
+   "region": "Asia",
    "source": "Global Voices",
    "title": "How Bangladesh’s women fishers are left unprotected by the state",
    "published": "2026-12-06 08:42 UTC"
@@ -891,12 +897,6 @@
    "source": "Global Voices",
    "title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
    "published": "2026-12-04 08:06 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "UN News",
-   "title": "Myanmar: UNICEF urges greater protection for children as violence ramps up",
-   "published": "2026-12-02 12:00 UTC"
   },
   {
    "region": "Asia",
