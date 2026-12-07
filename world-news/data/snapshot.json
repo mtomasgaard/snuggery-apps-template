@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T08:01:31Z",
+ "generatedAt": "2026-12-07T09:01:37Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,26 @@
    "stale": false,
    "items": [
     {
+     "title": "Capital flows while people are sidelined in China–Africa cooperation",
+     "source": "Global Voices",
+     "feed": "gv-africa",
+     "link": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation/",
+     "published": "2026-12-07T08:46:17Z",
+     "summary": "On December 1, 2026, China announced the extension of its unilateral visa exemption policy through December 31, 2028, for 49 countries, including 35 European countries and not a single African nation included.",
+     "stale": false,
+     "author": "Jean Sovon"
+    },
+    {
+     "title": "Élevage ovin en Afrique : pourquoi le choix des animaux reproducteurs est essentiel",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/elevage-ovin-en-afrique-pourquoi-le-choix-des-animaux-reproducteurs-est-essentiel-298292",
+     "published": "2026-12-07T08:25:38Z",
+     "summary": "",
+     "stale": false,
+     "author": "Thobela Louis Tyasi, Professor of Animal Breeding and Genetics, University of Limpopo"
+    },
+    {
      "title": "Q&A: Meet Jemima Antwi , Twi Language Activist",
      "source": "Global Voices",
      "feed": "gv-africa",
@@ -206,16 +226,6 @@
      "author": "Abay Yimere, Postdoctoral Scholar in International Environment and Resource Policy, The Fletcher School, Tufts University"
     },
     {
-     "title": "Ebola’s return shows the cost of Africa’s broken promise to fund health",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/ebolas-return-shows-the-cost-of-africas-broken-promise-to-fund-health-297852",
-     "published": "2026-12-06T10:09:00Z",
-     "summary": "",
-     "stale": false,
-     "author": "Olugbenga Onafowora, Professor of Economics, Susquehanna University"
-    },
-    {
      "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
      "source": "UN News",
      "feed": "un-africa",
@@ -242,16 +252,6 @@
      "summary": "The LEAF II project had failed to protect the very people it was supposed to benefit. Three years on, affected communities are still waiting for justice.",
      "stale": false,
      "author": "Guest Contributor"
-    },
-    {
-     "title": "Justice reforms advance in courts, but stall at the top in Senegal",
-     "source": "Global Voices",
-     "feed": "gv-africa",
-     "link": "https://globalvoices.org/2026/11/29/justice-reforms-advance-in-courts-but-stall-at-the-top-in-senegal/",
-     "published": "2026-11-29T08:44:02Z",
-     "summary": "Two and a half years after Bassirou Diomaye Faye took power in Senegal, judicial reforms have come to a standstill at the highest levels of government.",
-     "stale": false,
-     "author": "Laura"
     }
    ]
   },
@@ -260,6 +260,16 @@
    "name": "Middle East",
    "stale": false,
    "items": [
+    {
+     "title": "Capital flows while people are sidelined in China–Africa cooperation",
+     "source": "Global Voices",
+     "feed": "gv-west-asia",
+     "link": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation/",
+     "published": "2026-12-07T08:46:17Z",
+     "summary": "On December 1, 2026, China announced the extension of its unilateral visa exemption policy through December 31, 2028, for 49 countries, including 35 European countries and not a single African nation included.",
+     "stale": false,
+     "author": "Jean Sovon"
+    },
     {
      "title": "Online and offline violence are two sides of the same coin for LGBTQ+ people in Egypt",
      "source": "Global Voices",
@@ -325,16 +335,6 @@
      "summary": "From military courts to closed investigations, Israeli law enforces two systems to maintain an apartheid, and international accountability is being dismantled by sanctions against the courts that uphold international…",
      "stale": false,
      "author": "Walid El Houri"
-    },
-    {
-     "title": "What comes after networked authoritarianism?",
-     "source": "Global Voices",
-     "feed": "gv-west-asia",
-     "link": "https://globalvoices.org/2026/11/05/what-comes-after-networked-authoritarianism/",
-     "published": "2026-11-05T16:17:00Z",
-     "summary": "October’s spotlight on Big Tech and Authoritarianism explored a range of relationships between tech companies and political actors across the global majority.",
-     "stale": false,
-     "author": "Rebecca MacKinnon"
     }
    ]
   },
@@ -343,6 +343,16 @@
    "name": "Asia",
    "stale": false,
    "items": [
+    {
+     "title": "Capital flows while people are sidelined in China–Africa cooperation",
+     "source": "Global Voices",
+     "feed": "gv-east-asia",
+     "link": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation/",
+     "published": "2026-12-07T08:46:17Z",
+     "summary": "On December 1, 2026, China announced the extension of its unilateral visa exemption policy through December 31, 2028, for 49 countries, including 35 European countries and not a single African nation included.",
+     "stale": false,
+     "author": "Jean Sovon"
+    },
     {
      "title": "How Bangladesh’s women fishers are left unprotected by the state",
      "source": "Global Voices",
@@ -410,16 +420,6 @@
      "summary": "Netflix’s first Urdu-language series faces an uncertain India release amid political pressure, boycott calls and a wider debate over the place of Pakistani artists and culture.",
      "stale": false,
      "author": "Rai M Azlan"
-    },
-    {
-     "title": "Indonesia’s Mama Aleta: Don’t wait for permission to protect Mother Nature",
-     "source": "Global Voices",
-     "feed": "gv-east-asia",
-     "link": "https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature/",
-     "published": "2026-11-28T08:32:56Z",
-     "summary": "Two decades after Mollo women resisted marble mining in Indonesia, the climate crisis brings new urgency to their struggle for nature, Indigenous rights and collective action.",
-     "stale": false,
-     "author": "Dialogue Earth"
     }
    ]
   },
@@ -769,6 +769,18 @@
   {
    "region": "Africa",
    "source": "Global Voices",
+   "title": "Capital flows while people are sidelined in China–Africa cooperation",
+   "published": "2026-12-07 08:46 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "The Conversation",
+   "title": "Élevage ovin en Afrique : pourquoi le choix des animaux reproducteurs est essentiel",
+   "published": "2026-12-07 08:25 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "Global Voices",
    "title": "Q&A: Meet Jemima Antwi , Twi Language Activist",
    "published": "2026-12-06 18:16 UTC"
   },
@@ -782,12 +794,6 @@
    "region": "Africa",
    "source": "The Conversation",
    "title": "Africa’s push for climate funding: what can Ethiopia’s COP presidency do?",
-   "published": "2026-12-06 10:09 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "Ebola’s return shows the cost of Africa’s broken promise to fund health",
    "published": "2026-12-06 10:09 UTC"
   },
   {
@@ -809,10 +815,10 @@
    "published": "2026-12-02 23:18 UTC"
   },
   {
-   "region": "Africa",
+   "region": "Middle East",
    "source": "Global Voices",
-   "title": "Justice reforms advance in courts, but stall at the top in Senegal",
-   "published": "2026-11-29 08:44 UTC"
+   "title": "Capital flows while people are sidelined in China–Africa cooperation",
+   "published": "2026-12-07 08:46 UTC"
   },
   {
    "region": "Middle East",
@@ -857,10 +863,10 @@
    "published": "2026-11-16 00:00 UTC"
   },
   {
-   "region": "Middle East",
+   "region": "Asia",
    "source": "Global Voices",
-   "title": "What comes after networked authoritarianism?",
-   "published": "2026-11-05 16:17 UTC"
+   "title": "Capital flows while people are sidelined in China–Africa cooperation",
+   "published": "2026-12-07 08:46 UTC"
   },
   {
    "region": "Asia",
@@ -903,12 +909,6 @@
    "source": "Global Voices",
    "title": "Netflix to debut first Pakistani original series amid a silent ban in India",
    "published": "2026-11-30 07:46 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "Global Voices",
-   "title": "Indonesia’s Mama Aleta: Don’t wait for permission to protect Mother Nature",
-   "published": "2026-11-28 08:32 UTC"
   },
   {
    "region": "Oceania",
