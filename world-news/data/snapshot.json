@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T21:01:37Z",
+ "generatedAt": "2026-12-07T22:01:26Z",
  "regions": [
   {
    "key": "europe",
@@ -261,6 +261,15 @@
    "stale": false,
    "items": [
     {
+     "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168949",
+     "published": "2026-12-07T12:00:00Z",
+     "summary": "The Security Council will hear a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran’s nuclear programme.",
+     "stale": false
+    },
+    {
      "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
      "source": "UN News",
      "feed": "un-middle-east",
@@ -305,15 +314,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168934",
      "published": "2026-12-04T12:00:00Z",
      "summary": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation as temperatures…",
-     "stale": false
-    },
-    {
-     "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168930",
-     "published": "2026-12-04T12:00:00Z",
-     "summary": "In a camp for displaced Palestinians just west of war-ravaged Gaza City, Nour Khalifa holds her baby, born just a day earlier, surrounded by rainwater that has flooded her tent where she and her children are staying.",
      "stale": false
     },
     {
@@ -817,6 +817,12 @@
   {
    "region": "Middle East",
    "source": "UN News",
+   "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+   "published": "2026-12-07 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
+   "source": "UN News",
    "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
    "published": "2026-12-07 12:00 UTC"
   },
@@ -842,12 +848,6 @@
    "region": "Middle East",
    "source": "UN News",
    "title": "Gaza: Suspected meningitis cases quadruple",
-   "published": "2026-12-04 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
    "published": "2026-12-04 12:00 UTC"
   },
   {
