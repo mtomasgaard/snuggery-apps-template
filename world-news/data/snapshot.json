@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-08T00:01:22Z",
+ "generatedAt": "2026-12-08T01:01:33Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "First images from NASA’s Roman telescope show the distant cosmos as we’ve never seen it before",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/first-images-from-nasas-roman-telescope-show-the-distant-cosmos-as-weve-never-seen-it-before-298247",
+     "published": "2026-12-07T23:33:19Z",
+     "summary": "",
+     "stale": false,
+     "author": "Benjamin Pope, Associate Professor, School of Mathematical and Physical Sciences, Macquarie University"
+    },
+    {
      "title": "Japanese art star Takashi Murakami’s largest ever exhibition opens in Sydney",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Rohan Fisher, Senior research fellow, Charles Darwin University"
-    },
-    {
-     "title": "Want to cook at home, but never learned how? 5 tips to get you started",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/want-to-cook-at-home-but-never-learned-how-5-tips-to-get-you-started-294232",
-     "published": "2026-12-07T19:12:03Z",
-     "summary": "",
-     "stale": false,
-     "author": "Jay Deagon, Senior Lecturer of Home Economics, CQUniversity Australia"
     },
     {
      "title": "Why do we think red wine is good for our health? It started with the ‘French paradox’",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "First images from NASA’s Roman telescope show the distant cosmos as we’ve never seen it before",
+   "published": "2026-12-07 23:33 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Japanese art star Takashi Murakami’s largest ever exhibition opens in Sydney",
    "published": "2026-12-07 22:58 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Fire in a warming world: what other countries can learn from northern Australia",
    "published": "2026-12-07 22:34 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Want to cook at home, but never learned how? 5 tips to get you started",
-   "published": "2026-12-07 19:12 UTC"
   },
   {
    "region": "Oceania",
