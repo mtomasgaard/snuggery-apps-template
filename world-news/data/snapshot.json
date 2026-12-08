@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-08T20:01:38Z",
+ "generatedAt": "2026-12-08T21:01:32Z",
  "regions": [
   {
    "key": "europe",
@@ -459,24 +459,24 @@
      "author": "Tanya Dalziell, Professor, English and Literary Studies, The University of Western Australia"
     },
     {
-     "title": "US stock markets are moving towards around-the-clock trading. Is that a good thing?",
+     "title": "AfD takes power in Saxony: here’s what first far-right victory since 1945 means for Germany and Europe",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/us-stock-markets-are-moving-towards-around-the-clock-trading-is-that-a-good-thing-298446",
-     "published": "2026-12-08T03:21:12Z",
+     "link": "https://theconversation.com/afd-takes-power-in-saxony-heres-what-first-far-right-victory-since-1945-means-for-germany-and-europe-298644",
+     "published": "2026-12-08T16:52:42Z",
      "summary": "",
      "stale": false,
-     "author": "Adam G. Arian, Senior Lecturer Accounting & Finance, Australian Catholic University"
+     "author": "Ed Turner, Reader in Politics, Co-Director, Aston Centre for Europe, Aston University"
     },
     {
-     "title": "If NZ needs another election, who calls it and what are the rules?",
+     "title": "Scientists once dismissed these body parts as useless – now they’re finding out what they do",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/if-nz-needs-another-election-who-calls-it-and-what-are-the-rules-298486",
-     "published": "2026-12-08T01:49:22Z",
+     "link": "https://theconversation.com/scientists-once-dismissed-these-body-parts-as-useless-now-theyre-finding-out-what-they-do-298150",
+     "published": "2026-12-08T11:31:05Z",
      "summary": "",
      "stale": false,
-     "author": "Richard Shaw, Professor of Politics, Te Kunenga ki Pūrehuroa – Massey University"
+     "author": "Adam Taylor, Professor of Anatomy, Lancaster University"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -931,14 +931,14 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "US stock markets are moving towards around-the-clock trading. Is that a good thing?",
-   "published": "2026-12-08 03:21 UTC"
+   "title": "AfD takes power in Saxony: here’s what first far-right victory since 1945 means for Germany and Europe",
+   "published": "2026-12-08 16:52 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "If NZ needs another election, who calls it and what are the rules?",
-   "published": "2026-12-08 01:49 UTC"
+   "title": "Scientists once dismissed these body parts as useless – now they’re finding out what they do",
+   "published": "2026-12-08 11:31 UTC"
   },
   {
    "region": "Oceania",
