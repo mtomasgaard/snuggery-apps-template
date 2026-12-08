@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-08T08:01:27Z",
+ "generatedAt": "2026-12-08T09:01:25Z",
  "regions": [
   {
    "key": "europe",
@@ -479,6 +479,16 @@
      "author": "Corey J. A. Bradshaw, Matthew Flinders Professor of Global Ecology and Node Leader in the ARC Centre of Excellence for Indigenous and Environmental Histories…"
     },
     {
+     "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
+     "source": "Global Voices",
+     "feed": "gv-oceania",
+     "link": "https://globalvoices.org/2026/12/08/australias-digital-duty-of-care-laws-censorship-or-safety/",
+     "published": "2026-12-08T00:00:00Z",
+     "summary": "\"Let them squeal. The algorithm has been deciding what you are angry about for a decade. Now it has to pay for the damage. .\"",
+     "stale": false,
+     "author": "Kevin Rennie"
+    },
+    {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
      "source": "Global Voices",
      "feed": "gv-oceania",
@@ -497,16 +507,6 @@
      "summary": "“The lack of strong and consistent climate policy means that every year, families lose loved ones, homes, and entire livelihoods because of climate-related disasters.”",
      "stale": false,
      "author": "Guest Contributor"
-    },
-    {
-     "title": "The sound of resistance",
-     "source": "Global Voices",
-     "feed": "gv-oceania",
-     "link": "https://globalvoices.org/2026/10/01/the-sound-of-resistance/",
-     "published": "2026-10-01T20:45:32Z",
-     "summary": "As part of Global Voices’ September Spotlight, “Protest in Democracy,” members of our community will be sharing examples of protest music past and present from their communities in this collaborative article.",
-     "stale": false,
-     "author": "Sydney Allen"
     }
    ]
   }
@@ -943,6 +943,12 @@
   {
    "region": "Oceania",
    "source": "Global Voices",
+   "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
+   "published": "2026-12-08 00:00 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "Global Voices",
    "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
    "published": "2026-11-20 18:05 UTC"
   },
@@ -951,12 +957,6 @@
    "source": "Global Voices",
    "title": "Young people are bridging the climate divide for Oceania and the Caribbean",
    "published": "2026-10-06 08:05 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "Global Voices",
-   "title": "The sound of resistance",
-   "published": "2026-10-01 20:45 UTC"
   }
  ]
 }
