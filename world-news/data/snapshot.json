@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-08T17:01:34Z",
+ "generatedAt": "2026-12-08T18:01:25Z",
  "regions": [
   {
    "key": "europe",
@@ -197,6 +197,24 @@
      "author": "Hailemariam Meaza, Associate professor, Mekelle University"
     },
     {
+     "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168959",
+     "published": "2026-12-08T12:00:00Z",
+     "summary": "Health workers in the Democratic Republic of the Congo (DRC) are treating Ebola patients and burying the dead under gunfire as violence threatens efforts to contain the country’s worst ever Ebola outbreak.",
+     "stale": false
+    },
+    {
+     "title": "Security Council LIVE: Tackling drug trafficking in Africa",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168958",
+     "published": "2026-12-08T12:00:00Z",
+     "summary": "Across Africa, drug markets and routes are diversifying as trafficking wreaks havoc on communities and peace. The Security Council on Tuesday will hear briefings on the latest updates, debating the current challenges…",
+     "stale": false
+    },
+    {
      "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
      "source": "UN News",
      "feed": "un-africa",
@@ -224,24 +242,6 @@
      "summary": "Jemima Antwi, a Ghanaian Asante woman and advocate for African languages and cultural heritage, shares her journey promoting Twi through digital platforms.",
      "stale": false,
      "author": "Franca Umasoye Igwe"
-    },
-    {
-     "title": "Malawi: From surviving child marriage to running a business",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168939",
-     "published": "2026-12-06T12:00:00Z",
-     "summary": "In a small village in the Ntchisi district, about 90 minutes from Malawi’s capital of Lilongwe, 22-year-old Anesi gives a tour of her flourishing livestock business, something she thought was impossible five years ago.",
-     "stale": false
-    },
-    {
-     "title": "Deadly fighting derails Ebola response in DR Congo",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168941",
-     "published": "2026-12-06T12:00:00Z",
-     "summary": "Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the eastern Democratic Republic of the Congo (DRC) that is derailing the Ebola Bundibugyo virus outbreak response…",
-     "stale": false
     },
     {
      "title": "Ugandan fishing communities wait for accountability over a conservation project that led to violence and killings",
@@ -781,6 +781,18 @@
   {
    "region": "Africa",
    "source": "UN News",
+   "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
+   "published": "2026-12-08 12:00 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "UN News",
+   "title": "Security Council LIVE: Tackling drug trafficking in Africa",
+   "published": "2026-12-08 12:00 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "UN News",
    "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
    "published": "2026-12-07 12:00 UTC"
   },
@@ -795,18 +807,6 @@
    "source": "Global Voices",
    "title": "Q&A: Meet Jemima Antwi , Twi Language Activist",
    "published": "2026-12-06 18:16 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "Malawi: From surviving child marriage to running a business",
-   "published": "2026-12-06 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "Deadly fighting derails Ebola response in DR Congo",
-   "published": "2026-12-06 12:00 UTC"
   },
   {
    "region": "Africa",
