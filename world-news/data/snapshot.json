@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-08T10:01:23Z",
+ "generatedAt": "2026-12-08T11:01:30Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Where does sand come from? Every grain has a detailed travel history",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/where-does-sand-come-from-every-grain-has-a-detailed-travel-history-295464",
+     "published": "2026-12-08T10:02:08Z",
+     "summary": "",
+     "stale": false,
+     "author": "Yousef Zoleikahei, Research Fellow, Earth Sciences, Adelaide University"
+    },
+    {
      "title": "RBA holds steady as it faces a tricky balancing act between jobs and inflation",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Richard Shaw, Professor of Politics, Te Kunenga ki Pūrehuroa – Massey University"
-    },
-    {
-     "title": "Millions of feral deer now roam Australia. One state shows we can still stop them",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/millions-of-feral-deer-now-roam-australia-one-state-shows-we-can-still-stop-them-296277",
-     "published": "2026-12-08T01:00:01Z",
-     "summary": "",
-     "stale": false,
-     "author": "Corey J. A. Bradshaw, Matthew Flinders Professor of Global Ecology and Node Leader in the ARC Centre of Excellence for Indigenous and Environmental Histories…"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Where does sand come from? Every grain has a detailed travel history",
+   "published": "2026-12-08 10:02 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "RBA holds steady as it faces a tricky balancing act between jobs and inflation",
    "published": "2026-12-08 04:53 UTC"
   },
@@ -933,12 +939,6 @@
    "source": "The Conversation",
    "title": "If NZ needs another election, who calls it and what are the rules?",
    "published": "2026-12-08 01:49 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Millions of feral deer now roam Australia. One state shows we can still stop them",
-   "published": "2026-12-08 01:00 UTC"
   },
   {
    "region": "Oceania",
