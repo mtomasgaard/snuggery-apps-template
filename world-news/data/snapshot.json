@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-08T02:01:20Z",
+ "generatedAt": "2026-12-08T03:01:28Z",
  "regions": [
   {
    "key": "europe",
@@ -431,7 +431,7 @@
     {
      "title": "If NZ needs another election, who calls it and what are the rules?",
      "source": "The Conversation",
-     "feed": "tc-nz",
+     "feed": "tc-au",
      "link": "https://theconversation.com/if-nz-needs-another-election-who-calls-it-and-what-are-the-rules-298486",
      "published": "2026-12-08T01:49:22Z",
      "summary": "",
@@ -459,16 +459,6 @@
      "author": "Benjamin Pope, Associate Professor, School of Mathematical and Physical Sciences, Macquarie University"
     },
     {
-     "title": "Japanese art star Takashi Murakami’s largest ever exhibition opens in Sydney",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/japanese-art-star-takashi-murakamis-largest-ever-exhibition-opens-in-sydney-298006",
-     "published": "2026-12-07T22:58:13Z",
-     "summary": "",
-     "stale": false,
-     "author": "Louise Martin-Chew, Honorary Research Fellow, School of Communication and Arts, The University of Queensland"
-    },
-    {
      "title": "One year into Australia’s social media ban, a new study suggests most teens are still scrolling",
      "source": "The Conversation",
      "feed": "tc-nz",
@@ -477,6 +467,16 @@
      "summary": "",
      "stale": false,
      "author": "Hannah Jarman, Senior Research Fellow, School of Psychology, Deakin University"
+    },
+    {
+     "title": "A mystery gene, a new diagnosis: how we uncovered a rare developmental disorder",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/a-mystery-gene-a-new-diagnosis-how-we-uncovered-a-rare-developmental-disorder-297610",
+     "published": "2026-12-07T16:40:44Z",
+     "summary": "",
+     "stale": false,
+     "author": "Louise Bicknell, Professor in Genetics, University of Otago"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -931,14 +931,14 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Japanese art star Takashi Murakami’s largest ever exhibition opens in Sydney",
-   "published": "2026-12-07 22:58 UTC"
+   "title": "One year into Australia’s social media ban, a new study suggests most teens are still scrolling",
+   "published": "2026-12-07 19:10 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "One year into Australia’s social media ban, a new study suggests most teens are still scrolling",
-   "published": "2026-12-07 19:10 UTC"
+   "title": "A mystery gene, a new diagnosis: how we uncovered a rare developmental disorder",
+   "published": "2026-12-07 16:40 UTC"
   },
   {
    "region": "Oceania",
