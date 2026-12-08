@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-08T13:01:28Z",
+ "generatedAt": "2026-12-08T14:01:47Z",
  "regions": [
   {
    "key": "europe",
@@ -93,24 +93,24 @@
    "stale": false,
    "items": [
     {
-     "title": "NASA is unveiling its Roman Space Telescope’s first images soon – before that, they must be taken, processed and chosen",
+     "title": "What is a minyan? Supreme Court case highlights the deep importance of community in Jewish prayer",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/nasa-is-unveiling-its-roman-space-telescopes-first-images-soon-before-that-they-must-be-taken-processed-and-chosen-298311",
-     "published": "2026-12-07T13:20:52Z",
+     "link": "https://theconversation.com/what-is-a-minyan-supreme-court-case-highlights-the-deep-importance-of-community-in-jewish-prayer-298423",
+     "published": "2026-12-08T13:34:06Z",
      "summary": "",
      "stale": false,
-     "author": "Alex Kiely, Ph.D. Researcher, Astrophysical Sciences and Technology, Rochester Institute of Technology"
+     "author": "Alan Avery-Peck, Kraft-Hiatt Professor in Judaic Studies, College of the Holy Cross"
     },
     {
-     "title": "How do muscle cells regenerate? A biologist explains how making stem cells from scratch can help patients heal from muscle injury and disease",
+     "title": "Where do your political donations go? Increasingly, to asking for more donations",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/how-do-muscle-cells-regenerate-a-biologist-explains-how-making-stem-cells-from-scratch-can-help-patients-heal-from-muscle-injury-and-disease-292936",
-     "published": "2026-12-07T13:20:21Z",
+     "link": "https://theconversation.com/where-do-your-political-donations-go-increasingly-to-asking-for-more-donations-291320",
+     "published": "2026-12-08T13:14:21Z",
      "summary": "",
      "stale": false,
-     "author": "April Pyle, Professor in Microbiology, Immunology and Molecular Genetics, University of California, Los Angeles"
+     "author": "Charlie Hunt, Associate Professor of Political Science, Boise State University"
     },
     {
      "title": "Is Latin America ready to grow old?",
@@ -177,24 +177,24 @@
    "stale": false,
    "items": [
     {
-     "title": "DRC and Sudan wars: what’s blocking peace and what might make progress possible",
+     "title": "Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus",
      "source": "The Conversation",
      "feed": "tc-africa",
-     "link": "https://theconversation.com/drc-and-sudan-wars-whats-blocking-peace-and-what-might-make-progress-possible-298263",
-     "published": "2026-12-07T13:59:51Z",
+     "link": "https://theconversation.com/bundibugyo-ebola-and-the-search-for-a-vaccine-inside-the-largest-outbreak-of-a-rare-virus-297582",
+     "published": "2026-12-08T13:59:18Z",
      "summary": "",
      "stale": false,
-     "author": "Bedasa Anbessa Bokora, Lecturer of political science and International relations, Ambo University"
+     "author": "Shirin Ashraf, Postdoctoral Researcher, MRC-Centre for Virus Research, University of Glasgow"
     },
     {
-     "title": "Why families in Eswatini still cook with firewood even when they have electricity – research",
+     "title": "Tigray’s war drove families into caves and forests – how they lived off nature",
      "source": "The Conversation",
      "feed": "tc-africa",
-     "link": "https://theconversation.com/why-families-in-eswatini-still-cook-with-firewood-even-when-they-have-electricity-research-294581",
-     "published": "2026-12-07T13:59:35Z",
+     "link": "https://theconversation.com/tigrays-war-drove-families-into-caves-and-forests-how-they-lived-off-nature-298140",
+     "published": "2026-12-08T13:58:58Z",
      "summary": "",
      "stale": false,
-     "author": "Helena Hastie, Lecturer in Geography, University of Exeter"
+     "author": "Hailemariam Meaza, Associate professor, Mekelle University"
     },
     {
      "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "NASA is unveiling its Roman Space Telescope’s first images soon – before that, they must be taken, processed and chosen",
-   "published": "2026-12-07 13:20 UTC"
+   "title": "What is a minyan? Supreme Court case highlights the deep importance of community in Jewish prayer",
+   "published": "2026-12-08 13:34 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "How do muscle cells regenerate? A biologist explains how making stem cells from scratch can help patients heal from muscle injury and disease",
-   "published": "2026-12-07 13:20 UTC"
+   "title": "Where do your political donations go? Increasingly, to asking for more donations",
+   "published": "2026-12-08 13:14 UTC"
   },
   {
    "region": "Americas",
@@ -769,14 +769,14 @@
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "DRC and Sudan wars: what’s blocking peace and what might make progress possible",
-   "published": "2026-12-07 13:59 UTC"
+   "title": "Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus",
+   "published": "2026-12-08 13:59 UTC"
   },
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Why families in Eswatini still cook with firewood even when they have electricity – research",
-   "published": "2026-12-07 13:59 UTC"
+   "title": "Tigray’s war drove families into caves and forests – how they lived off nature",
+   "published": "2026-12-08 13:58 UTC"
   },
   {
    "region": "Africa",
