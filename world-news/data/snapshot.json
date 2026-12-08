@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-08T01:01:33Z",
+ "generatedAt": "2026-12-08T02:01:20Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,26 @@
    "stale": false,
    "items": [
     {
+     "title": "If NZ needs another election, who calls it and what are the rules?",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/if-nz-needs-another-election-who-calls-it-and-what-are-the-rules-298486",
+     "published": "2026-12-08T01:49:22Z",
+     "summary": "",
+     "stale": false,
+     "author": "Richard Shaw, Professor of Politics, Te Kunenga ki Pūrehuroa – Massey University"
+    },
+    {
+     "title": "Millions of feral deer now roam Australia. One state shows we can still stop them",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/millions-of-feral-deer-now-roam-australia-one-state-shows-we-can-still-stop-them-296277",
+     "published": "2026-12-08T01:00:01Z",
+     "summary": "",
+     "stale": false,
+     "author": "Corey J. A. Bradshaw, Matthew Flinders Professor of Global Ecology and Node Leader in the ARC Centre of Excellence for Indigenous and Environmental Histories…"
+    },
+    {
      "title": "First images from NASA’s Roman telescope show the distant cosmos as we’ve never seen it before",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,26 +467,6 @@
      "summary": "",
      "stale": false,
      "author": "Louise Martin-Chew, Honorary Research Fellow, School of Communication and Arts, The University of Queensland"
-    },
-    {
-     "title": "Fire in a warming world: what other countries can learn from northern Australia",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/fire-in-a-warming-world-what-other-countries-can-learn-from-northern-australia-293442",
-     "published": "2026-12-07T22:34:08Z",
-     "summary": "",
-     "stale": false,
-     "author": "Rohan Fisher, Senior research fellow, Charles Darwin University"
-    },
-    {
-     "title": "Why do we think red wine is good for our health? It started with the ‘French paradox’",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/why-do-we-think-red-wine-is-good-for-our-health-it-started-with-the-french-paradox-294953",
-     "published": "2026-12-07T19:11:05Z",
-     "summary": "",
-     "stale": false,
-     "author": "Nicole Lee, Adjunct Professor at the National Drug Research Institute (Melbourne based), Curtin University"
     },
     {
      "title": "One year into Australia’s social media ban, a new study suggests most teens are still scrolling",
@@ -913,6 +913,18 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "If NZ needs another election, who calls it and what are the rules?",
+   "published": "2026-12-08 01:49 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Millions of feral deer now roam Australia. One state shows we can still stop them",
+   "published": "2026-12-08 01:00 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "First images from NASA’s Roman telescope show the distant cosmos as we’ve never seen it before",
    "published": "2026-12-07 23:33 UTC"
   },
@@ -921,18 +933,6 @@
    "source": "The Conversation",
    "title": "Japanese art star Takashi Murakami’s largest ever exhibition opens in Sydney",
    "published": "2026-12-07 22:58 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Fire in a warming world: what other countries can learn from northern Australia",
-   "published": "2026-12-07 22:34 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Why do we think red wine is good for our health? It started with the ‘French paradox’",
-   "published": "2026-12-07 19:11 UTC"
   },
   {
    "region": "Oceania",
