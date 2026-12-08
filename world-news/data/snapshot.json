@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-08T21:01:32Z",
+ "generatedAt": "2026-12-08T22:01:39Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Magee-Womens Hospital nurses plan to picket in Pittsburgh over a hard question: How many patients is too many?",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/magee-womens-hospital-nurses-plan-to-picket-in-pittsburgh-over-a-hard-question-how-many-patients-is-too-many-298550",
+     "published": "2026-12-08T20:47:52Z",
+     "summary": "",
+     "stale": false,
+     "author": "Anna Mayo, Assistant Professor of Organizational Behavior, Carnegie Mellon University"
+    },
+    {
      "title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Rick Thoman, Alaska Climate Specialist, University of Alaska Fairbanks"
-    },
-    {
-     "title": "Science Nobel Prize laureates tend to come from a handful of countries – how the nomination process works may be partly why",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/science-nobel-prize-laureates-tend-to-come-from-a-handful-of-countries-how-the-nomination-process-works-may-be-partly-why-298433",
-     "published": "2026-12-08T14:34:23Z",
-     "summary": "",
-     "stale": false,
-     "author": "Chad M. Topaz, Professor of Complex Systems, Williams College; University of Colorado Boulder"
     },
     {
      "title": "Is Latin America ready to grow old?",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin",
-   "published": "2026-12-08 19:00 UTC"
+   "title": "Magee-Womens Hospital nurses plan to picket in Pittsburgh over a hard question: How many patients is too many?",
+   "published": "2026-12-08 20:47 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Science Nobel Prize laureates tend to come from a handful of countries – how the nomination process works may be partly why",
-   "published": "2026-12-08 14:34 UTC"
+   "title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin",
+   "published": "2026-12-08 19:00 UTC"
   },
   {
    "region": "Americas",
