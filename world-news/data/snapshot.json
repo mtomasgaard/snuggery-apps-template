@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-08T19:01:21Z",
+ "generatedAt": "2026-12-08T20:01:38Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/arctic-saw-record-greening-worsening-ocean-acidification-in-2026-including-first-extensively-corrosive-ocean-basin-295593",
+     "published": "2026-12-08T19:00:02Z",
+     "summary": "",
+     "stale": false,
+     "author": "Rick Thoman, Alaska Climate Specialist, University of Alaska Fairbanks"
+    },
+    {
      "title": "Science Nobel Prize laureates tend to come from a handful of countries – how the nomination process works may be partly why",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Chad M. Topaz, Professor of Complex Systems, Williams College; University of Colorado Boulder"
-    },
-    {
-     "title": "What is a minyan? Supreme Court case highlights the deep importance of community in Jewish prayer",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/what-is-a-minyan-supreme-court-case-highlights-the-deep-importance-of-community-in-jewish-prayer-298423",
-     "published": "2026-12-08T13:34:06Z",
-     "summary": "",
-     "stale": false,
-     "author": "Alan Avery-Peck, Kraft-Hiatt Professor in Judaic Studies, College of the Holy Cross"
     },
     {
      "title": "Is Latin America ready to grow old?",
@@ -211,7 +211,7 @@
      "feed": "un-africa",
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168958",
      "published": "2026-12-08T12:00:00Z",
-     "summary": "Across Africa, drug markets and routes are diversifying as trafficking wreaks havoc on communities and peace. The Security Council on Tuesday will hear briefings on the latest updates, debating the current challenges…",
+     "summary": "Across Africa, drug markets and routes are diversifying as trafficking wreaks havoc on communities and peace. The Security Council on Tuesday heard briefings on the latest updates, debating the current challenges and…",
      "stale": false
     },
     {
@@ -429,24 +429,34 @@
    "stale": false,
    "items": [
     {
-     "title": "Where does sand come from? Every grain has a detailed travel history",
+     "title": "Workplace bargaining: who will call the shots on employment policy in coalition negotiations?",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/where-does-sand-come-from-every-grain-has-a-detailed-travel-history-295464",
-     "published": "2026-12-08T10:02:08Z",
+     "link": "https://theconversation.com/workplace-bargaining-who-will-call-the-shots-on-employment-policy-in-coalition-negotiations-298103",
+     "published": "2026-12-08T19:09:40Z",
      "summary": "",
      "stale": false,
-     "author": "Yousef Zoleikahei, Research Fellow, Earth Sciences, Adelaide University"
+     "author": "Julienne Molineaux, Senior Lecturer, School of Social Sciences and Humanities, Auckland University of Technology"
     },
     {
-     "title": "RBA holds steady as it faces a tricky balancing act between jobs and inflation",
+     "title": "Kyle MacLachlan was always drawn to disturbing worlds – like his ‘kindred spirit’ David Lynch",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/rba-holds-steady-as-it-faces-a-tricky-balancing-act-between-jobs-and-inflation-298250",
-     "published": "2026-12-08T04:53:33Z",
+     "link": "https://theconversation.com/kyle-maclachlan-was-always-drawn-to-disturbing-worlds-like-his-kindred-spirit-david-lynch-295755",
+     "published": "2026-12-08T19:09:07Z",
      "summary": "",
      "stale": false,
-     "author": "Isaac Gross, Lecturer in Economics, Monash University"
+     "author": "Alexander Howard, Senior Lecturer, Discipline of English and Writing, University of Sydney"
+    },
+    {
+     "title": "Before the big galleries, Sidney Nolan’s work found an unexpected home at David Jones",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/before-the-big-galleries-sidney-nolans-work-found-an-unexpected-home-at-david-jones-297997",
+     "published": "2026-12-08T19:08:55Z",
+     "summary": "",
+     "stale": false,
+     "author": "Tanya Dalziell, Professor, English and Literary Studies, The University of Western Australia"
     },
     {
      "title": "US stock markets are moving towards around-the-clock trading. Is that a good thing?",
@@ -457,16 +467,6 @@
      "summary": "",
      "stale": false,
      "author": "Adam G. Arian, Senior Lecturer Accounting & Finance, Australian Catholic University"
-    },
-    {
-     "title": "Does being a ‘girl dad’ make men more supportive of gender equality?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/does-being-a-girl-dad-make-men-more-supportive-of-gender-equality-298367",
-     "published": "2026-12-08T02:38:13Z",
-     "summary": "",
-     "stale": false,
-     "author": "Gosia Mikolajczak, Research Fellow, Global Institute for Women's Leadership, Australian National University"
     },
     {
      "title": "If NZ needs another election, who calls it and what are the rules?",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Science Nobel Prize laureates tend to come from a handful of countries – how the nomination process works may be partly why",
-   "published": "2026-12-08 14:34 UTC"
+   "title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin",
+   "published": "2026-12-08 19:00 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "What is a minyan? Supreme Court case highlights the deep importance of community in Jewish prayer",
-   "published": "2026-12-08 13:34 UTC"
+   "title": "Science Nobel Prize laureates tend to come from a handful of countries – how the nomination process works may be partly why",
+   "published": "2026-12-08 14:34 UTC"
   },
   {
    "region": "Americas",
@@ -913,26 +913,26 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Where does sand come from? Every grain has a detailed travel history",
-   "published": "2026-12-08 10:02 UTC"
+   "title": "Workplace bargaining: who will call the shots on employment policy in coalition negotiations?",
+   "published": "2026-12-08 19:09 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "RBA holds steady as it faces a tricky balancing act between jobs and inflation",
-   "published": "2026-12-08 04:53 UTC"
+   "title": "Kyle MacLachlan was always drawn to disturbing worlds – like his ‘kindred spirit’ David Lynch",
+   "published": "2026-12-08 19:09 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Before the big galleries, Sidney Nolan’s work found an unexpected home at David Jones",
+   "published": "2026-12-08 19:08 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
    "title": "US stock markets are moving towards around-the-clock trading. Is that a good thing?",
    "published": "2026-12-08 03:21 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Does being a ‘girl dad’ make men more supportive of gender equality?",
-   "published": "2026-12-08 02:38 UTC"
   },
   {
    "region": "Oceania",
