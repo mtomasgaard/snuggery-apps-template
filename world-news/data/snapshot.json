@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-08T03:01:28Z",
+ "generatedAt": "2026-12-08T04:01:24Z",
  "regions": [
   {
    "key": "europe",
@@ -429,9 +429,29 @@
    "stale": false,
    "items": [
     {
-     "title": "If NZ needs another election, who calls it and what are the rules?",
+     "title": "US stock markets are moving towards around-the-clock trading. Is that a good thing?",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/us-stock-markets-are-moving-towards-around-the-clock-trading-is-that-a-good-thing-298446",
+     "published": "2026-12-08T03:21:12Z",
+     "summary": "",
+     "stale": false,
+     "author": "Adam G. Arian, Senior Lecturer Accounting & Finance, Australian Catholic University"
+    },
+    {
+     "title": "Does being a ‘girl dad’ make men more supportive of gender equality?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/does-being-a-girl-dad-make-men-more-supportive-of-gender-equality-298367",
+     "published": "2026-12-08T02:38:13Z",
+     "summary": "",
+     "stale": false,
+     "author": "Gosia Mikolajczak, Research Fellow, Global Institute for Women's Leadership, Australian National University"
+    },
+    {
+     "title": "If NZ needs another election, who calls it and what are the rules?",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/if-nz-needs-another-election-who-calls-it-and-what-are-the-rules-298486",
      "published": "2026-12-08T01:49:22Z",
      "summary": "",
@@ -451,32 +471,12 @@
     {
      "title": "First images from NASA’s Roman telescope show the distant cosmos as we’ve never seen it before",
      "source": "The Conversation",
-     "feed": "tc-au",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/first-images-from-nasas-roman-telescope-show-the-distant-cosmos-as-weve-never-seen-it-before-298247",
      "published": "2026-12-07T23:33:19Z",
      "summary": "",
      "stale": false,
      "author": "Benjamin Pope, Associate Professor, School of Mathematical and Physical Sciences, Macquarie University"
-    },
-    {
-     "title": "One year into Australia’s social media ban, a new study suggests most teens are still scrolling",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/one-year-into-australias-social-media-ban-a-new-study-suggests-most-teens-are-still-scrolling-296931",
-     "published": "2026-12-07T19:10:35Z",
-     "summary": "",
-     "stale": false,
-     "author": "Hannah Jarman, Senior Research Fellow, School of Psychology, Deakin University"
-    },
-    {
-     "title": "A mystery gene, a new diagnosis: how we uncovered a rare developmental disorder",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/a-mystery-gene-a-new-diagnosis-how-we-uncovered-a-rare-developmental-disorder-297610",
-     "published": "2026-12-07T16:40:44Z",
-     "summary": "",
-     "stale": false,
-     "author": "Louise Bicknell, Professor in Genetics, University of Otago"
     },
     {
      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
@@ -913,6 +913,18 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "US stock markets are moving towards around-the-clock trading. Is that a good thing?",
+   "published": "2026-12-08 03:21 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Does being a ‘girl dad’ make men more supportive of gender equality?",
+   "published": "2026-12-08 02:38 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "If NZ needs another election, who calls it and what are the rules?",
    "published": "2026-12-08 01:49 UTC"
   },
@@ -927,18 +939,6 @@
    "source": "The Conversation",
    "title": "First images from NASA’s Roman telescope show the distant cosmos as we’ve never seen it before",
    "published": "2026-12-07 23:33 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "One year into Australia’s social media ban, a new study suggests most teens are still scrolling",
-   "published": "2026-12-07 19:10 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "A mystery gene, a new diagnosis: how we uncovered a rare developmental disorder",
-   "published": "2026-12-07 16:40 UTC"
   },
   {
    "region": "Oceania",
