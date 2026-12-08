@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T23:01:31Z",
+ "generatedAt": "2026-12-08T00:01:22Z",
  "regions": [
   {
    "key": "europe",
@@ -202,7 +202,7 @@
      "feed": "un-africa",
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168945",
      "published": "2026-12-07T12:00:00Z",
-     "summary": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators appointed by the UN Human Rights…",
+     "summary": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators mandated by the UN Human Rights Council…",
      "stale": false
     },
     {
@@ -266,7 +266,7 @@
      "feed": "un-middle-east",
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168949",
      "published": "2026-12-07T12:00:00Z",
-     "summary": "The Security Council will hear a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran’s nuclear programme.",
+     "summary": "The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran’s nuclear programme.",
      "stale": false
     },
     {
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Japanese art star Takashi Murakami’s largest ever exhibition opens in Sydney",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/japanese-art-star-takashi-murakamis-largest-ever-exhibition-opens-in-sydney-298006",
+     "published": "2026-12-07T22:58:13Z",
+     "summary": "",
+     "stale": false,
+     "author": "Louise Martin-Chew, Honorary Research Fellow, School of Communication and Arts, The University of Queensland"
+    },
+    {
      "title": "Fire in a warming world: what other countries can learn from northern Australia",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Jay Deagon, Senior Lecturer of Home Economics, CQUniversity Australia"
-    },
-    {
-     "title": "Evan Gershkovich’s memoir condemns, laughs and humanises life in Putin’s prisons",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/evan-gershkovichs-memoir-condemns-laughs-and-humanises-life-in-putins-prisons-295746",
-     "published": "2026-12-07T19:11:51Z",
-     "summary": "",
-     "stale": false,
-     "author": "Noah D. Cohen, Lecturer in Policing Studies, Western Sydney University"
     },
     {
      "title": "Why do we think red wine is good for our health? It started with the ‘French paradox’",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Japanese art star Takashi Murakami’s largest ever exhibition opens in Sydney",
+   "published": "2026-12-07 22:58 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Fire in a warming world: what other countries can learn from northern Australia",
    "published": "2026-12-07 22:34 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Want to cook at home, but never learned how? 5 tips to get you started",
    "published": "2026-12-07 19:12 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Evan Gershkovich’s memoir condemns, laughs and humanises life in Putin’s prisons",
-   "published": "2026-12-07 19:11 UTC"
   },
   {
    "region": "Oceania",
