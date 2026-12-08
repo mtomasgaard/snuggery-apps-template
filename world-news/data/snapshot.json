@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-08T15:01:33Z",
+ "generatedAt": "2026-12-08T16:01:24Z",
  "regions": [
   {
    "key": "europe",
@@ -261,6 +261,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Bahrain’s Nabeel Rajab: Milestones in a remarkable human rights career and a transnational legacy",
+     "source": "Global Voices",
+     "feed": "gv-west-asia",
+     "link": "https://globalvoices.org/2026/12/08/bahrains-nabeel-rajab-milestones-in-a-remarkable-human-rights-career-and-a-transnational-legacy/",
+     "published": "2026-12-08T15:16:13Z",
+     "summary": "A colleague traces Nabeel Rajab's three decades of rights work, from founding organisations to prison, house arrest and exile, where he died",
+     "stale": false,
+     "author": "Khalid Ibrahim"
+    },
+    {
      "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
      "source": "UN News",
      "feed": "un-middle-east",
@@ -325,16 +335,6 @@
      "summary": "UNHCR ended hospital coverage for Syrian refugees in Lebanon a year ago. Families now rely on debt and delay, and no durable solution is in sight",
      "stale": false,
      "author": "Guest Contributor"
-    },
-    {
-     "title": "Making injustice legal: How Israeli law legitimizes apartheid, genocide and impunity",
-     "source": "Global Voices",
-     "feed": "gv-west-asia",
-     "link": "https://globalvoices.org/2026/11/16/making-injustice-legal-how-israeli-law-legitimizes-apartheid-genocide-and-impunity/",
-     "published": "2026-11-16T00:00:00Z",
-     "summary": "From military courts to closed investigations, Israeli law enforces two systems to maintain an apartheid, and international accountability is being dismantled by sanctions against the courts that uphold international…",
-     "stale": false,
-     "author": "Walid El Houri"
     }
    ]
   },
@@ -816,6 +816,12 @@
   },
   {
    "region": "Middle East",
+   "source": "Global Voices",
+   "title": "Bahrain’s Nabeel Rajab: Milestones in a remarkable human rights career and a transnational legacy",
+   "published": "2026-12-08 15:16 UTC"
+  },
+  {
+   "region": "Middle East",
    "source": "UN News",
    "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
    "published": "2026-12-07 12:00 UTC"
@@ -855,12 +861,6 @@
    "source": "Global Voices",
    "title": "A year after losing hospital coverage, Syrian refugees in Lebanon still struggle for care",
    "published": "2026-12-01 05:30 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "Global Voices",
-   "title": "Making injustice legal: How Israeli law legitimizes apartheid, genocide and impunity",
-   "published": "2026-11-16 00:00 UTC"
   },
   {
    "region": "Asia",
