@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T09:01:38Z",
+ "generatedAt": "2026-12-09T10:01:39Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Une étude montre comment un approvisionnement électrique fiable peut sauver des vies dans les hôpitaux en RDC",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/une-etude-montre-comment-un-approvisionnement-electrique-fiable-peut-sauver-des-vies-dans-les-hopitaux-en-rdc-298650",
+     "published": "2026-12-09T09:13:36Z",
+     "summary": "",
+     "stale": false,
+     "author": "Ryan McCord, Postdoctoral associate, Duke University"
+    },
+    {
      "title": "Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -185,16 +195,6 @@
      "summary": "",
      "stale": false,
      "author": "Shirin Ashraf, Postdoctoral Researcher, MRC-Centre for Virus Research, University of Glasgow"
-    },
-    {
-     "title": "Tigray’s war drove families into caves and forests – how they lived off nature",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/tigrays-war-drove-families-into-caves-and-forests-how-they-lived-off-nature-298140",
-     "published": "2026-12-08T13:58:58Z",
-     "summary": "",
-     "stale": false,
-     "author": "Hailemariam Meaza, Associate professor, Mekelle University"
     },
     {
      "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Big omissions and wilful ignorance: the inquiry into First Nations racism will do little to fix the problem",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/big-omissions-and-wilful-ignorance-the-inquiry-into-first-nations-racism-will-do-little-to-fix-the-problem-298240",
+     "published": "2026-12-09T09:10:24Z",
+     "summary": "",
+     "stale": false,
+     "author": "Hannah McGlade, Associate Professor in Law, Curtin University"
+    },
+    {
      "title": "Murray-Darling review finds reforms are making a difference but climate change is a threat",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Maria Guagnin, Director, Ha’il Archaeology Identification Project, University of Sydney; Max Planck Institute of Geoanthropology"
-    },
-    {
-     "title": "Why businesses may soon have to do more to protect Australians’ data – or face millions in fines",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/why-businesses-may-soon-have-to-do-more-to-protect-australians-data-or-face-millions-in-fines-298712",
-     "published": "2026-12-09T03:51:34Z",
-     "summary": "",
-     "stale": false,
-     "author": "Rob Nicholls, Senior Research Associate in Media and Communications, University of Sydney"
     },
     {
      "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
@@ -769,14 +769,14 @@
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus",
-   "published": "2026-12-08 13:59 UTC"
+   "title": "Une étude montre comment un approvisionnement électrique fiable peut sauver des vies dans les hôpitaux en RDC",
+   "published": "2026-12-09 09:13 UTC"
   },
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Tigray’s war drove families into caves and forests – how they lived off nature",
-   "published": "2026-12-08 13:58 UTC"
+   "title": "Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus",
+   "published": "2026-12-08 13:59 UTC"
   },
   {
    "region": "Africa",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Big omissions and wilful ignorance: the inquiry into First Nations racism will do little to fix the problem",
+   "published": "2026-12-09 09:10 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Murray-Darling review finds reforms are making a difference but climate change is a threat",
    "published": "2026-12-09 05:21 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "What did the ancient world smell like? We decoded 7,000-year-old ashes to find incense in the Arabian desert",
    "published": "2026-12-09 04:03 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Why businesses may soon have to do more to protect Australians’ data – or face millions in fines",
-   "published": "2026-12-09 03:51 UTC"
   },
   {
    "region": "Oceania",
