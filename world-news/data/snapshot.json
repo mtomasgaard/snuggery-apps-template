@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T13:01:28Z",
+ "generatedAt": "2026-12-09T14:01:37Z",
  "regions": [
   {
    "key": "europe",
@@ -93,24 +93,24 @@
    "stale": false,
    "items": [
     {
-     "title": "Magee-Womens Hospital nurses plan to picket in Pittsburgh over a hard question: How many patients is too many?",
+     "title": "What does it mean for AI to be conscious? A philosopher who studies AI ethics explains",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/magee-womens-hospital-nurses-plan-to-picket-in-pittsburgh-over-a-hard-question-how-many-patients-is-too-many-298550",
-     "published": "2026-12-08T20:47:52Z",
+     "link": "https://theconversation.com/what-does-it-mean-for-ai-to-be-conscious-a-philosopher-who-studies-ai-ethics-explains-294642",
+     "published": "2026-12-09T13:16:11Z",
      "summary": "",
      "stale": false,
-     "author": "Anna Mayo, Assistant Professor of Organizational Behavior, Carnegie Mellon University"
+     "author": "Meghan Sullivan, Professor of Philosophy, University of Notre Dame"
     },
     {
-     "title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin",
+     "title": "What listening to Taylor Swift’s music can teach us about how to avoid cancer misinformation",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/arctic-saw-record-greening-worsening-ocean-acidification-in-2026-including-first-extensively-corrosive-ocean-basin-295593",
-     "published": "2026-12-08T19:00:02Z",
+     "link": "https://theconversation.com/what-listening-to-taylor-swifts-music-can-teach-us-about-how-to-avoid-cancer-misinformation-298110",
+     "published": "2026-12-09T13:15:52Z",
      "summary": "",
      "stale": false,
-     "author": "Rick Thoman, Alaska Climate Specialist, University of Alaska Fairbanks"
+     "author": "Dannell D. Boatman, Assistant Professor of Cancer Prevention and Control, Health Communication Researcher, West Virginia University"
     },
     {
      "title": "Is Latin America ready to grow old?",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Magee-Womens Hospital nurses plan to picket in Pittsburgh over a hard question: How many patients is too many?",
-   "published": "2026-12-08 20:47 UTC"
+   "title": "What does it mean for AI to be conscious? A philosopher who studies AI ethics explains",
+   "published": "2026-12-09 13:16 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin",
-   "published": "2026-12-08 19:00 UTC"
+   "title": "What listening to Taylor Swift’s music can teach us about how to avoid cancer misinformation",
+   "published": "2026-12-09 13:15 UTC"
   },
   {
    "region": "Americas",
