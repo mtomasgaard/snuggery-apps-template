@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T18:01:28Z",
+ "generatedAt": "2026-12-09T19:02:07Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "About The Conversation U.S.’s new AI usage policy",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/about-the-conversation-u-s-s-new-ai-usage-policy-298708",
+     "published": "2026-12-09T17:52:46Z",
+     "summary": "",
+     "stale": false,
+     "author": "Beth Daley, Executive Editor and General Manager, The Conversation"
+    },
+    {
      "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago – archaeological site provides unprecedented snapshot of hominin behavior",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Amy L. Rector, Professor of Anthropology, Virginia Commonwealth University"
-    },
-    {
-     "title": "What does it mean for AI to be conscious? A philosopher who studies AI ethics explains",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/what-does-it-mean-for-ai-to-be-conscious-a-philosopher-who-studies-ai-ethics-explains-294642",
-     "published": "2026-12-09T13:16:11Z",
-     "summary": "",
-     "stale": false,
-     "author": "Meghan Sullivan, Professor of Philosophy, University of Notre Dame"
     },
     {
      "title": "Is Latin America ready to grow old?",
@@ -197,6 +197,15 @@
      "author": "Margherita Colucci, Postdoctoral Scientist within Human Palaeosystems Research Group, Max Planck Institute of Geoanthropology; University of Cambridge"
     },
     {
+     "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168966",
+     "published": "2026-12-09T12:00:00Z",
+     "summary": "The UN Security Council is meeting on Wednesday to discuss the situation in the Democratic Republic of the Congo (DRC) against the backdrop of the country’s worst Ebola outbreak, with nearly 13,000 cases and more than…",
+     "stale": false
+    },
+    {
      "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
      "source": "UN News",
      "feed": "un-africa",
@@ -212,15 +221,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168959",
      "published": "2026-12-08T12:00:00Z",
      "summary": "Health workers in the Democratic Republic of the Congo (DRC) are treating Ebola patients and burying the dead under gunfire as violence threatens efforts to contain the country’s worst ever Ebola outbreak.",
-     "stale": false
-    },
-    {
-     "title": "Security Council LIVE: Tackling drug trafficking in Africa",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168958",
-     "published": "2026-12-08T12:00:00Z",
-     "summary": "Across Africa, drug markets and routes are diversifying as trafficking wreaks havoc on communities and peace. The Security Council on Tuesday heard briefings on the latest updates, debating the current challenges and…",
      "stale": false
     },
     {
@@ -429,34 +429,34 @@
    "stale": false,
    "items": [
     {
-     "title": "Big omissions and wilful ignorance: the inquiry into First Nations racism will do little to fix the problem",
+     "title": "Switching your bank account is still a pain in Australia. In the UK, it can be done in 7 days",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/big-omissions-and-wilful-ignorance-the-inquiry-into-first-nations-racism-will-do-little-to-fix-the-problem-298240",
-     "published": "2026-12-09T09:10:24Z",
+     "link": "https://theconversation.com/switching-your-bank-account-is-still-a-pain-in-australia-in-the-uk-it-can-be-done-in-7-days-295454",
+     "published": "2026-12-09T18:26:55Z",
      "summary": "",
      "stale": false,
-     "author": "Hannah McGlade, Associate Professor in Law, Curtin University"
+     "author": "Vibhu Arya, PhD Candidate, UTS Business School, University of Technology Sydney"
     },
     {
-     "title": "Murray-Darling review finds reforms are making a difference but climate change is a threat",
+     "title": "Why kids with ADHD are more likely to get injured, and what to do about it",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/murray-darling-review-finds-reforms-are-making-a-difference-but-climate-change-is-a-threat-298364",
-     "published": "2026-12-09T05:21:34Z",
+     "link": "https://theconversation.com/why-kids-with-adhd-are-more-likely-to-get-injured-and-what-to-do-about-it-290242",
+     "published": "2026-12-09T18:26:42Z",
      "summary": "",
      "stale": false,
-     "author": "Nick Whiterod, Coorong, Lower Lakes and Murray Mouth Research Centre (Goyder Institute for Water Research), and researcher, Adelaide University"
+     "author": "Karen Elizabeth Waldie, Professor in Neurodevelopmental Psychology, University of Auckland, Waipapa Taumata Rau"
     },
     {
-     "title": "What did the ancient world smell like? We decoded 7,000-year-old ashes to find incense in the Arabian desert",
+     "title": "Extremely hot, extremely dry: why emerging ‘hot droughts’ are bad news for Australia’s environment",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/what-did-the-ancient-world-smell-like-we-decoded-7-000-year-old-ashes-to-find-incense-in-the-arabian-desert-298475",
-     "published": "2026-12-09T04:03:42Z",
+     "link": "https://theconversation.com/extremely-hot-extremely-dry-why-emerging-hot-droughts-are-bad-news-for-australias-environment-297647",
+     "published": "2026-12-09T18:26:16Z",
      "summary": "",
      "stale": false,
-     "author": "Maria Guagnin, Director, Ha’il Archaeology Identification Project, University of Sydney; Max Planck Institute of Geoanthropology"
+     "author": "Stanley Mastrantonis, Postdoctoral Researcher in Remote Sensing and Geoscience, The University of Western Australia"
     },
     {
      "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago – archaeological site provides unprecedented snapshot of hominin behavior",
-   "published": "2026-12-09 16:01 UTC"
+   "title": "About The Conversation U.S.’s new AI usage policy",
+   "published": "2026-12-09 17:52 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "What does it mean for AI to be conscious? A philosopher who studies AI ethics explains",
-   "published": "2026-12-09 13:16 UTC"
+   "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago – archaeological site provides unprecedented snapshot of hominin behavior",
+   "published": "2026-12-09 16:01 UTC"
   },
   {
    "region": "Americas",
@@ -781,6 +781,12 @@
   {
    "region": "Africa",
    "source": "UN News",
+   "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
+   "published": "2026-12-09 12:00 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "UN News",
    "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
    "published": "2026-12-08 12:00 UTC"
   },
@@ -788,12 +794,6 @@
    "region": "Africa",
    "source": "UN News",
    "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
-   "published": "2026-12-08 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "Security Council LIVE: Tackling drug trafficking in Africa",
    "published": "2026-12-08 12:00 UTC"
   },
   {
@@ -913,20 +913,20 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Big omissions and wilful ignorance: the inquiry into First Nations racism will do little to fix the problem",
-   "published": "2026-12-09 09:10 UTC"
+   "title": "Switching your bank account is still a pain in Australia. In the UK, it can be done in 7 days",
+   "published": "2026-12-09 18:26 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Murray-Darling review finds reforms are making a difference but climate change is a threat",
-   "published": "2026-12-09 05:21 UTC"
+   "title": "Why kids with ADHD are more likely to get injured, and what to do about it",
+   "published": "2026-12-09 18:26 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "What did the ancient world smell like? We decoded 7,000-year-old ashes to find incense in the Arabian desert",
-   "published": "2026-12-09 04:03 UTC"
+   "title": "Extremely hot, extremely dry: why emerging ‘hot droughts’ are bad news for Australia’s environment",
+   "published": "2026-12-09 18:26 UTC"
   },
   {
    "region": "Oceania",
