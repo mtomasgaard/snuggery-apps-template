@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T16:01:48Z",
+ "generatedAt": "2026-12-09T17:01:31Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago – archaeological site provides unprecedented snapshot of hominin behavior",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/ancient-human-relatives-butchered-a-giant-elephant-2-6-million-years-ago-archaeological-site-provides-unprecedented-snapshot-of-hominin-behavior-297489",
+     "published": "2026-12-09T16:01:19Z",
+     "summary": "",
+     "stale": false,
+     "author": "Amy L. Rector, Professor of Anthropology, Virginia Commonwealth University"
+    },
+    {
      "title": "What does it mean for AI to be conscious? A philosopher who studies AI ethics explains",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Meghan Sullivan, Professor of Philosophy, University of Notre Dame"
-    },
-    {
-     "title": "What listening to Taylor Swift’s music can teach us about how to avoid cancer misinformation",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/what-listening-to-taylor-swifts-music-can-teach-us-about-how-to-avoid-cancer-misinformation-298110",
-     "published": "2026-12-09T13:15:52Z",
-     "summary": "",
-     "stale": false,
-     "author": "Dannell D. Boatman, Assistant Professor of Cancer Prevention and Control, Health Communication Researcher, West Virginia University"
     },
     {
      "title": "Is Latin America ready to grow old?",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "What does it mean for AI to be conscious? A philosopher who studies AI ethics explains",
-   "published": "2026-12-09 13:16 UTC"
+   "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago – archaeological site provides unprecedented snapshot of hominin behavior",
+   "published": "2026-12-09 16:01 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "What listening to Taylor Swift’s music can teach us about how to avoid cancer misinformation",
-   "published": "2026-12-09 13:15 UTC"
+   "title": "What does it mean for AI to be conscious? A philosopher who studies AI ethics explains",
+   "published": "2026-12-09 13:16 UTC"
   },
   {
    "region": "Americas",
