@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T03:01:45Z",
+ "generatedAt": "2026-12-09T04:01:21Z",
  "regions": [
   {
    "key": "europe",
@@ -429,34 +429,34 @@
    "stale": false,
    "items": [
     {
-     "title": "Amid Woolies and AusPost data breaches, how do I stay safe and regain control over my data?",
+     "title": "Why businesses may soon have to do more to protect Australians’ data – or face millions in fines",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/amid-woolies-and-auspost-data-breaches-how-do-i-stay-safe-and-regain-control-over-my-data-298709",
-     "published": "2026-12-09T02:00:51Z",
+     "link": "https://theconversation.com/why-businesses-may-soon-have-to-do-more-to-protect-australians-data-or-face-millions-in-fines-298712",
+     "published": "2026-12-09T03:51:34Z",
      "summary": "",
      "stale": false,
-     "author": "Toby Murray, Professor of Cybersecurity, School of Computing and Information Systems, The University of Melbourne"
+     "author": "Rob Nicholls, Senior Research Associate in Media and Communications, University of Sydney"
     },
     {
-     "title": "Why are Pauline Hanson’s advisers called ‘svengalis’? The answer lies in an antisemitic novel from 1894",
+     "title": "Chronic illnesses can make older people feel more isolated at Christmas. Here’s how to help",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/why-are-pauline-hansons-advisers-called-svengalis-the-answer-lies-in-an-antisemitic-novel-from-1894-298494",
-     "published": "2026-12-09T01:07:26Z",
+     "link": "https://theconversation.com/chronic-illnesses-can-make-older-people-feel-more-isolated-at-christmas-heres-how-to-help-298350",
+     "published": "2026-12-09T03:19:48Z",
      "summary": "",
      "stale": false,
-     "author": "Alexander Howard, Senior Lecturer, Discipline of English and Writing, University of Sydney"
+     "author": "Viviana Wuthrich, Professor of Clinical Psychology, Macquarie University"
     },
     {
-     "title": "Politics with Michelle Grattan: Bill Kelty on the need for Labor to change policy to help young people",
+     "title": "Labor in strong position in NSW Newspoll owing to optional preferential voting",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/politics-with-michelle-grattan-bill-kelty-on-the-need-for-labor-to-change-policy-to-help-young-people-298590",
-     "published": "2026-12-09T00:52:37Z",
+     "link": "https://theconversation.com/labor-in-strong-position-in-nsw-newspoll-owing-to-optional-preferential-voting-298583",
+     "published": "2026-12-09T03:01:38Z",
      "summary": "",
      "stale": false,
-     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+     "author": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne"
     },
     {
      "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
@@ -913,20 +913,20 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Amid Woolies and AusPost data breaches, how do I stay safe and regain control over my data?",
-   "published": "2026-12-09 02:00 UTC"
+   "title": "Why businesses may soon have to do more to protect Australians’ data – or face millions in fines",
+   "published": "2026-12-09 03:51 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Why are Pauline Hanson’s advisers called ‘svengalis’? The answer lies in an antisemitic novel from 1894",
-   "published": "2026-12-09 01:07 UTC"
+   "title": "Chronic illnesses can make older people feel more isolated at Christmas. Here’s how to help",
+   "published": "2026-12-09 03:19 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Politics with Michelle Grattan: Bill Kelty on the need for Labor to change policy to help young people",
-   "published": "2026-12-09 00:52 UTC"
+   "title": "Labor in strong position in NSW Newspoll owing to optional preferential voting",
+   "published": "2026-12-09 03:01 UTC"
   },
   {
    "region": "Oceania",
