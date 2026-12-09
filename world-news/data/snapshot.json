@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T14:01:37Z",
+ "generatedAt": "2026-12-09T15:01:55Z",
  "regions": [
   {
    "key": "europe",
@@ -177,24 +177,24 @@
    "stale": false,
    "items": [
     {
-     "title": "Une étude montre comment un approvisionnement électrique fiable peut sauver des vies dans les hôpitaux en RDC",
+     "title": "Spotted hyenas aren’t scary. They’re intelligent and have complex social bonds – new book",
      "source": "The Conversation",
      "feed": "tc-africa",
-     "link": "https://theconversation.com/une-etude-montre-comment-un-approvisionnement-electrique-fiable-peut-sauver-des-vies-dans-les-hopitaux-en-rdc-298650",
-     "published": "2026-12-09T09:13:36Z",
+     "link": "https://theconversation.com/spotted-hyenas-arent-scary-theyre-intelligent-and-have-complex-social-bonds-new-book-297798",
+     "published": "2026-12-09T13:48:13Z",
      "summary": "",
      "stale": false,
-     "author": "Ryan McCord, Postdoctoral associate, Duke University"
+     "author": "Joh R. Henschel, Desert Ecology Research Associate, South African Environmental Observation Network, Centre for Environmental Management, University of the…"
     },
     {
-     "title": "Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus",
+     "title": "Malaria changed us more profoundly than we thought: the impact of malaria on early human populations",
      "source": "The Conversation",
      "feed": "tc-africa",
-     "link": "https://theconversation.com/bundibugyo-ebola-and-the-search-for-a-vaccine-inside-the-largest-outbreak-of-a-rare-virus-297582",
-     "published": "2026-12-08T13:59:18Z",
+     "link": "https://theconversation.com/malaria-changed-us-more-profoundly-than-we-thought-the-impact-of-malaria-on-early-human-populations-288656",
+     "published": "2026-12-09T13:48:01Z",
      "summary": "",
      "stale": false,
-     "author": "Shirin Ashraf, Postdoctoral Researcher, MRC-Centre for Virus Research, University of Glasgow"
+     "author": "Margherita Colucci, Postdoctoral Scientist within Human Palaeosystems Research Group, Max Planck Institute of Geoanthropology; University of Cambridge"
     },
     {
      "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
@@ -769,14 +769,14 @@
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Une étude montre comment un approvisionnement électrique fiable peut sauver des vies dans les hôpitaux en RDC",
-   "published": "2026-12-09 09:13 UTC"
+   "title": "Spotted hyenas aren’t scary. They’re intelligent and have complex social bonds – new book",
+   "published": "2026-12-09 13:48 UTC"
   },
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus",
-   "published": "2026-12-08 13:59 UTC"
+   "title": "Malaria changed us more profoundly than we thought: the impact of malaria on early human populations",
+   "published": "2026-12-09 13:48 UTC"
   },
   {
    "region": "Africa",
