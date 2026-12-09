@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-08T23:01:26Z",
+ "generatedAt": "2026-12-09T00:01:37Z",
  "regions": [
   {
    "key": "europe",
@@ -197,6 +197,15 @@
      "author": "Hailemariam Meaza, Associate professor, Mekelle University"
     },
     {
+     "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168963",
+     "published": "2026-12-08T12:00:00Z",
+     "summary": "Somalia is back in the top10 humanitarian appeals for 2027 as civilians face the “absolutely catastrophic consequences of funding cuts to the response,” Gemma Connel of the UN's Office for the Coordination of…",
+     "stale": false
+    },
+    {
      "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
      "source": "UN News",
      "feed": "un-africa",
@@ -212,15 +221,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168958",
      "published": "2026-12-08T12:00:00Z",
      "summary": "Across Africa, drug markets and routes are diversifying as trafficking wreaks havoc on communities and peace. The Security Council on Tuesday heard briefings on the latest updates, debating the current challenges and…",
-     "stale": false
-    },
-    {
-     "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168945",
-     "published": "2026-12-07T12:00:00Z",
-     "summary": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators mandated by the UN Human Rights Council…",
      "stale": false
     },
     {
@@ -429,9 +429,39 @@
    "stale": false,
    "items": [
     {
-     "title": "Workplace bargaining: who will call the shots on employment policy in coalition negotiations?",
+     "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/what-is-q-day-and-is-the-worlds-digital-security-ready-for-it-298474",
+     "published": "2026-12-08T22:47:54Z",
+     "summary": "",
+     "stale": false,
+     "author": "Steven Galbraith, Professor of Mathematics, University of Auckland, Waipapa Taumata Rau"
+    },
+    {
+     "title": "Islands are home to 20% of the world’s native bees, but are often overlooked",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/islands-are-home-to-20-of-the-worlds-native-bees-but-are-often-overlooked-295444",
+     "published": "2026-12-08T22:43:43Z",
+     "summary": "",
+     "stale": false,
+     "author": "Julian Schrader, Senior Lecturer in Plant Ecology, Macquarie University"
+    },
+    {
+     "title": "How can Australia’s ageing Test team cope during cricket’s most gruelling schedule ever?",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/how-can-australias-ageing-test-team-cope-during-crickets-most-gruelling-schedule-ever-296684",
+     "published": "2026-12-08T22:41:27Z",
+     "summary": "",
+     "stale": false,
+     "author": "Vaughan Cruickshank, Associate Professor in Health and Physical Education, University of Tasmania"
+    },
+    {
+     "title": "Workplace bargaining: who will call the shots on employment policy in coalition negotiations?",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/workplace-bargaining-who-will-call-the-shots-on-employment-policy-in-coalition-negotiations-298103",
      "published": "2026-12-08T19:09:40Z",
      "summary": "",
@@ -447,36 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Alexander Howard, Senior Lecturer, Discipline of English and Writing, University of Sydney"
-    },
-    {
-     "title": "Before the big galleries, Sidney Nolan’s work found an unexpected home at David Jones",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/before-the-big-galleries-sidney-nolans-work-found-an-unexpected-home-at-david-jones-297997",
-     "published": "2026-12-08T19:08:55Z",
-     "summary": "",
-     "stale": false,
-     "author": "Tanya Dalziell, Professor, English and Literary Studies, The University of Western Australia"
-    },
-    {
-     "title": "AfD takes power in Saxony: here’s what first far-right victory since 1945 means for Germany and Europe",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/afd-takes-power-in-saxony-heres-what-first-far-right-victory-since-1945-means-for-germany-and-europe-298644",
-     "published": "2026-12-08T16:52:42Z",
-     "summary": "",
-     "stale": false,
-     "author": "Ed Turner, Reader in Politics, Co-Director, Aston Centre for Europe, Aston University"
-    },
-    {
-     "title": "Scientists once dismissed these body parts as useless – now they’re finding out what they do",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/scientists-once-dismissed-these-body-parts-as-useless-now-theyre-finding-out-what-they-do-298150",
-     "published": "2026-12-08T11:31:05Z",
-     "summary": "",
-     "stale": false,
-     "author": "Adam Taylor, Professor of Anatomy, Lancaster University"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -781,6 +781,12 @@
   {
    "region": "Africa",
    "source": "UN News",
+   "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+   "published": "2026-12-08 12:00 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "UN News",
    "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
    "published": "2026-12-08 12:00 UTC"
   },
@@ -789,12 +795,6 @@
    "source": "UN News",
    "title": "Security Council LIVE: Tackling drug trafficking in Africa",
    "published": "2026-12-08 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
-   "published": "2026-12-07 12:00 UTC"
   },
   {
    "region": "Africa",
@@ -913,6 +913,24 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
+   "published": "2026-12-08 22:47 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Islands are home to 20% of the world’s native bees, but are often overlooked",
+   "published": "2026-12-08 22:43 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "How can Australia’s ageing Test team cope during cricket’s most gruelling schedule ever?",
+   "published": "2026-12-08 22:41 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Workplace bargaining: who will call the shots on employment policy in coalition negotiations?",
    "published": "2026-12-08 19:09 UTC"
   },
@@ -921,24 +939,6 @@
    "source": "The Conversation",
    "title": "Kyle MacLachlan was always drawn to disturbing worlds – like his ‘kindred spirit’ David Lynch",
    "published": "2026-12-08 19:09 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Before the big galleries, Sidney Nolan’s work found an unexpected home at David Jones",
-   "published": "2026-12-08 19:08 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "AfD takes power in Saxony: here’s what first far-right victory since 1945 means for Germany and Europe",
-   "published": "2026-12-08 16:52 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Scientists once dismissed these body parts as useless – now they’re finding out what they do",
-   "published": "2026-12-08 11:31 UTC"
   },
   {
    "region": "Oceania",
