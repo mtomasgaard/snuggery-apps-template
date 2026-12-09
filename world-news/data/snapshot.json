@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T05:01:25Z",
+ "generatedAt": "2026-12-09T06:01:23Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Murray-Darling review finds reforms are making a difference but climate change is a threat",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/murray-darling-review-finds-reforms-are-making-a-difference-but-climate-change-is-a-threat-298364",
+     "published": "2026-12-09T05:21:34Z",
+     "summary": "",
+     "stale": false,
+     "author": "Nick Whiterod, Coorong, Lower Lakes and Murray Mouth Research Centre (Goyder Institute for Water Research), and researcher, Adelaide University"
+    },
+    {
      "title": "What did the ancient world smell like? We decoded 7,000-year-old ashes to find incense in the Arabian desert",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Rob Nicholls, Senior Research Associate in Media and Communications, University of Sydney"
-    },
-    {
-     "title": "Chronic illnesses can make older people feel more isolated at Christmas. Here’s how to help",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/chronic-illnesses-can-make-older-people-feel-more-isolated-at-christmas-heres-how-to-help-298350",
-     "published": "2026-12-09T03:19:48Z",
-     "summary": "",
-     "stale": false,
-     "author": "Viviana Wuthrich, Professor of Clinical Psychology, Macquarie University"
     },
     {
      "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Murray-Darling review finds reforms are making a difference but climate change is a threat",
+   "published": "2026-12-09 05:21 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "What did the ancient world smell like? We decoded 7,000-year-old ashes to find incense in the Arabian desert",
    "published": "2026-12-09 04:03 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Why businesses may soon have to do more to protect Australians’ data – or face millions in fines",
    "published": "2026-12-09 03:51 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Chronic illnesses can make older people feel more isolated at Christmas. Here’s how to help",
-   "published": "2026-12-09 03:19 UTC"
   },
   {
    "region": "Oceania",
