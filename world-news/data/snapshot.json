@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T19:02:07Z",
+ "generatedAt": "2026-12-09T19:07:47Z",
  "regions": [
   {
    "key": "europe",
@@ -202,7 +202,7 @@
      "feed": "un-africa",
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168966",
      "published": "2026-12-09T12:00:00Z",
-     "summary": "The UN Security Council is meeting on Wednesday to discuss the situation in the Democratic Republic of the Congo (DRC) against the backdrop of the country’s worst Ebola outbreak, with nearly 13,000 cases and more than…",
+     "summary": "The UN Security Council met on Wednesday to discuss the situation in the Democratic Republic of the Congo (DRC) against the backdrop of the country’s worst Ebola outbreak, with nearly 13,000 cases and more than 6,000…",
      "stale": false
     },
     {
