@@ -1,12 +1,22 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T06:01:23Z",
+ "generatedAt": "2026-12-09T07:01:26Z",
  "regions": [
   {
    "key": "europe",
    "name": "Europe",
    "stale": false,
    "items": [
+    {
+     "title": "Despite progress, recognition for survivors of wartime sexual violence in Bosnia remains uneven",
+     "source": "Global Voices",
+     "feed": "gv-eastern-europe",
+     "link": "https://globalvoices.org/2026/12/09/despite-progress-recognition-for-survivors-of-wartime-sexual-violence-in-bosnia-remains-uneven/",
+     "published": "2026-12-09T06:11:18Z",
+     "summary": "In Bosnia and Herzegovina, the enduring need for full recognition of wartime sexual violence survivors remains, including legal rights for children born of wartime sexual violence and inclusive, permanent memorials.",
+     "stale": false,
+     "author": "Balkan Diskurs"
+    },
     {
      "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
      "source": "UN News",
@@ -54,16 +64,6 @@
      "published": "2026-12-02T12:00:00Z",
      "summary": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from West Africa trying to reach the Canary Islands, along one of the world’s deadliest migration routes.",
      "stale": false
-    },
-    {
-     "title": "In Moldova, teens are learning about democracy and elections through an app",
-     "source": "Global Voices",
-     "feed": "gv-eastern-europe",
-     "link": "https://globalvoices.org/2026/11/19/in-moldova-teens-are-learning-about-democracy-and-elections-through-an-app/",
-     "published": "2026-11-19T00:00:14Z",
-     "summary": "VotEDU started off as a civic-education project to help young people understand democracy before they vote for the first time.",
-     "stale": false,
-     "author": "Daria Dergacheva"
     },
     {
      "title": "Ex-lawmaker sentenced to 12.5 years in prison in closed-door trial in Macau",
@@ -672,6 +672,12 @@
  "ask": [
   {
    "region": "Europe",
+   "source": "Global Voices",
+   "title": "Despite progress, recognition for survivors of wartime sexual violence in Bosnia remains uneven",
+   "published": "2026-12-09 06:11 UTC"
+  },
+  {
+   "region": "Europe",
    "source": "UN News",
    "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
    "published": "2026-12-08 12:00 UTC"
@@ -699,12 +705,6 @@
    "source": "UN News",
    "title": "New West Africa sea tragedy believed to leave more than 100 dead",
    "published": "2026-12-02 12:00 UTC"
-  },
-  {
-   "region": "Europe",
-   "source": "Global Voices",
-   "title": "In Moldova, teens are learning about democracy and elections through an app",
-   "published": "2026-11-19 00:00 UTC"
   },
   {
    "region": "Europe",
