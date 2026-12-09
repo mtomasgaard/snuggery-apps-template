@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T01:01:36Z",
+ "generatedAt": "2026-12-09T02:01:23Z",
  "regions": [
   {
    "key": "europe",
@@ -429,9 +429,29 @@
    "stale": false,
    "items": [
     {
-     "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
+     "title": "Why are Pauline Hanson’s advisers called ‘svengalis’? The answer lies in an antisemitic novel from 1894",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/why-are-pauline-hansons-advisers-called-svengalis-the-answer-lies-in-an-antisemitic-novel-from-1894-298494",
+     "published": "2026-12-09T01:07:26Z",
+     "summary": "",
+     "stale": false,
+     "author": "Alexander Howard, Senior Lecturer, Discipline of English and Writing, University of Sydney"
+    },
+    {
+     "title": "Politics with Michelle Grattan: Bill Kelty on the need for Labor to change policy to help young people",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/politics-with-michelle-grattan-bill-kelty-on-the-need-for-labor-to-change-policy-to-help-young-people-298590",
+     "published": "2026-12-09T00:52:37Z",
+     "summary": "",
+     "stale": false,
+     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+    },
+    {
+     "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/what-is-q-day-and-is-the-worlds-digital-security-ready-for-it-298474",
      "published": "2026-12-08T22:47:54Z",
      "summary": "",
@@ -457,26 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Vaughan Cruickshank, Associate Professor in Health and Physical Education, University of Tasmania"
-    },
-    {
-     "title": "Workplace bargaining: who will call the shots on employment policy in coalition negotiations?",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/workplace-bargaining-who-will-call-the-shots-on-employment-policy-in-coalition-negotiations-298103",
-     "published": "2026-12-08T19:09:40Z",
-     "summary": "",
-     "stale": false,
-     "author": "Julienne Molineaux, Senior Lecturer, School of Social Sciences and Humanities, Auckland University of Technology"
-    },
-    {
-     "title": "Kyle MacLachlan was always drawn to disturbing worlds – like his ‘kindred spirit’ David Lynch",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/kyle-maclachlan-was-always-drawn-to-disturbing-worlds-like-his-kindred-spirit-david-lynch-295755",
-     "published": "2026-12-08T19:09:07Z",
-     "summary": "",
-     "stale": false,
-     "author": "Alexander Howard, Senior Lecturer, Discipline of English and Writing, University of Sydney"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -913,6 +913,18 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Why are Pauline Hanson’s advisers called ‘svengalis’? The answer lies in an antisemitic novel from 1894",
+   "published": "2026-12-09 01:07 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Politics with Michelle Grattan: Bill Kelty on the need for Labor to change policy to help young people",
+   "published": "2026-12-09 00:52 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
    "published": "2026-12-08 22:47 UTC"
   },
@@ -927,18 +939,6 @@
    "source": "The Conversation",
    "title": "How can Australia’s ageing Test team cope during cricket’s most gruelling schedule ever?",
    "published": "2026-12-08 22:41 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Workplace bargaining: who will call the shots on employment policy in coalition negotiations?",
-   "published": "2026-12-08 19:09 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Kyle MacLachlan was always drawn to disturbing worlds – like his ‘kindred spirit’ David Lynch",
-   "published": "2026-12-08 19:09 UTC"
   },
   {
    "region": "Oceania",
