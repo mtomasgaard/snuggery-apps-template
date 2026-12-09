@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T00:01:37Z",
+ "generatedAt": "2026-12-09T01:01:36Z",
  "regions": [
   {
    "key": "europe",
@@ -197,15 +197,6 @@
      "author": "Hailemariam Meaza, Associate professor, Mekelle University"
     },
     {
-     "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168963",
-     "published": "2026-12-08T12:00:00Z",
-     "summary": "Somalia is back in the top10 humanitarian appeals for 2027 as civilians face the “absolutely catastrophic consequences of funding cuts to the response,” Gemma Connel of the UN's Office for the Coordination of…",
-     "stale": false
-    },
-    {
      "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
      "source": "UN News",
      "feed": "un-africa",
@@ -221,6 +212,15 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168958",
      "published": "2026-12-08T12:00:00Z",
      "summary": "Across Africa, drug markets and routes are diversifying as trafficking wreaks havoc on communities and peace. The Security Council on Tuesday heard briefings on the latest updates, debating the current challenges and…",
+     "stale": false
+    },
+    {
+     "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168945",
+     "published": "2026-12-07T12:00:00Z",
+     "summary": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators mandated by the UN Human Rights Council…",
      "stale": false
     },
     {
@@ -781,12 +781,6 @@
   {
    "region": "Africa",
    "source": "UN News",
-   "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
-   "published": "2026-12-08 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
    "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
    "published": "2026-12-08 12:00 UTC"
   },
@@ -795,6 +789,12 @@
    "source": "UN News",
    "title": "Security Council LIVE: Tackling drug trafficking in Africa",
    "published": "2026-12-08 12:00 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "UN News",
+   "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+   "published": "2026-12-07 12:00 UTC"
   },
   {
    "region": "Africa",
