@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T19:07:47Z",
+ "generatedAt": "2026-12-09T20:01:55Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "How the Federal Reserve’s rate hike will affect your borrowing, from credit cards to mortgages",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/how-the-federal-reserves-rate-hike-will-affect-your-borrowing-from-credit-cards-to-mortgages-298674",
+     "published": "2026-12-09T19:32:36Z",
+     "summary": "",
+     "stale": false,
+     "author": "D. Brian Blank, Associate Professor of Finance, Mississippi State University"
+    },
+    {
      "title": "About The Conversation U.S.’s new AI usage policy",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Beth Daley, Executive Editor and General Manager, The Conversation"
-    },
-    {
-     "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago – archaeological site provides unprecedented snapshot of hominin behavior",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/ancient-human-relatives-butchered-a-giant-elephant-2-6-million-years-ago-archaeological-site-provides-unprecedented-snapshot-of-hominin-behavior-297489",
-     "published": "2026-12-09T16:01:19Z",
-     "summary": "",
-     "stale": false,
-     "author": "Amy L. Rector, Professor of Anthropology, Virginia Commonwealth University"
     },
     {
      "title": "Is Latin America ready to grow old?",
@@ -459,24 +459,24 @@
      "author": "Stanley Mastrantonis, Postdoctoral Researcher in Remote Sensing and Geoscience, The University of Western Australia"
     },
     {
-     "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
+     "title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/what-is-q-day-and-is-the-worlds-digital-security-ready-for-it-298474",
-     "published": "2026-12-08T22:47:54Z",
+     "link": "https://theconversation.com/coerced-forgetting-how-china-is-erasing-the-memory-of-the-tiananmen-massacre-in-hong-kong-298471",
+     "published": "2026-12-09T18:26:01Z",
      "summary": "",
      "stale": false,
-     "author": "Steven Galbraith, Professor of Mathematics, University of Auckland, Waipapa Taumata Rau"
+     "author": "Louisa Lim, Associate Professor in Journalism, The University of Melbourne"
     },
     {
-     "title": "How can Australia’s ageing Test team cope during cricket’s most gruelling schedule ever?",
+     "title": "Discovery of toxic buildup outside the brain opens new path for treatment of Parkinson’s",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/how-can-australias-ageing-test-team-cope-during-crickets-most-gruelling-schedule-ever-296684",
-     "published": "2026-12-08T22:41:27Z",
+     "link": "https://theconversation.com/discovery-of-toxic-buildup-outside-the-brain-opens-new-path-for-treatment-of-parkinsons-297479",
+     "published": "2026-12-09T18:23:31Z",
      "summary": "",
      "stale": false,
-     "author": "Vaughan Cruickshank, Associate Professor in Health and Physical Education, University of Tasmania"
+     "author": "Taylor Stevenson, Research Fellow in Pharmacology, University of Auckland, Waipapa Taumata Rau"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "About The Conversation U.S.’s new AI usage policy",
-   "published": "2026-12-09 17:52 UTC"
+   "title": "How the Federal Reserve’s rate hike will affect your borrowing, from credit cards to mortgages",
+   "published": "2026-12-09 19:32 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago – archaeological site provides unprecedented snapshot of hominin behavior",
-   "published": "2026-12-09 16:01 UTC"
+   "title": "About The Conversation U.S.’s new AI usage policy",
+   "published": "2026-12-09 17:52 UTC"
   },
   {
    "region": "Americas",
@@ -931,14 +931,14 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
-   "published": "2026-12-08 22:47 UTC"
+   "title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
+   "published": "2026-12-09 18:26 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "How can Australia’s ageing Test team cope during cricket’s most gruelling schedule ever?",
-   "published": "2026-12-08 22:41 UTC"
+   "title": "Discovery of toxic buildup outside the brain opens new path for treatment of Parkinson’s",
+   "published": "2026-12-09 18:23 UTC"
   },
   {
    "region": "Oceania",
