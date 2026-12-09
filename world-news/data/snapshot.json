@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T02:01:23Z",
+ "generatedAt": "2026-12-09T03:01:45Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Amid Woolies and AusPost data breaches, how do I stay safe and regain control over my data?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/amid-woolies-and-auspost-data-breaches-how-do-i-stay-safe-and-regain-control-over-my-data-298709",
+     "published": "2026-12-09T02:00:51Z",
+     "summary": "",
+     "stale": false,
+     "author": "Toby Murray, Professor of Cybersecurity, School of Computing and Information Systems, The University of Melbourne"
+    },
+    {
      "title": "Why are Pauline Hanson’s advisers called ‘svengalis’? The answer lies in an antisemitic novel from 1894",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -457,16 +467,6 @@
      "summary": "",
      "stale": false,
      "author": "Steven Galbraith, Professor of Mathematics, University of Auckland, Waipapa Taumata Rau"
-    },
-    {
-     "title": "Islands are home to 20% of the world’s native bees, but are often overlooked",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/islands-are-home-to-20-of-the-worlds-native-bees-but-are-often-overlooked-295444",
-     "published": "2026-12-08T22:43:43Z",
-     "summary": "",
-     "stale": false,
-     "author": "Julian Schrader, Senior Lecturer in Plant Ecology, Macquarie University"
     },
     {
      "title": "How can Australia’s ageing Test team cope during cricket’s most gruelling schedule ever?",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Amid Woolies and AusPost data breaches, how do I stay safe and regain control over my data?",
+   "published": "2026-12-09 02:00 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Why are Pauline Hanson’s advisers called ‘svengalis’? The answer lies in an antisemitic novel from 1894",
    "published": "2026-12-09 01:07 UTC"
   },
@@ -927,12 +933,6 @@
    "source": "The Conversation",
    "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
    "published": "2026-12-08 22:47 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Islands are home to 20% of the world’s native bees, but are often overlooked",
-   "published": "2026-12-08 22:43 UTC"
   },
   {
    "region": "Oceania",
