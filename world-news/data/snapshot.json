@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T03:01:56Z",
+ "generatedAt": "2026-12-10T04:01:26Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Is there a way out of the current global wine crisis?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/is-there-a-way-out-of-the-current-global-wine-crisis-297655",
+     "published": "2026-12-10T02:43:31Z",
+     "summary": "",
+     "stale": false,
+     "author": "Kym Anderson, George Gollin Professor Emeritus of Economics, Adelaide University"
+    },
+    {
      "title": "AI is accelerating cyber attacks. But these 6 steps can help organisations defend themselves",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Bronwyn Lea, Professor in Australian Literature and Writing, The University of Queensland"
-    },
-    {
-     "title": "Greater gliders are the ‘canaries in the coal mine’ for Australia’s forests",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/greater-gliders-are-the-canaries-in-the-coal-mine-for-australias-forests-269608",
-     "published": "2026-12-10T00:13:51Z",
-     "summary": "",
-     "stale": false,
-     "author": "Luke Emerson, Post-Doctoral Research Fellow at the Centre for Conservation Science, School of Environmental and Life Sciences., University of Newcastle"
     },
     {
      "title": "The toll of adversity in childhood is already apparent by age 8, NZ research shows",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Is there a way out of the current global wine crisis?",
+   "published": "2026-12-10 02:43 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "AI is accelerating cyber attacks. But these 6 steps can help organisations defend themselves",
    "published": "2026-12-10 02:18 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "In The Science of Fire, John Kinsella explores the difficulties of living ethically in a damaged world",
    "published": "2026-12-10 00:47 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Greater gliders are the ‘canaries in the coal mine’ for Australia’s forests",
-   "published": "2026-12-10 00:13 UTC"
   },
   {
    "region": "Oceania",
