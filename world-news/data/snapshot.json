@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T00:01:32Z",
+ "generatedAt": "2026-12-10T01:01:18Z",
  "regions": [
   {
    "key": "europe",
@@ -429,9 +429,19 @@
    "stale": false,
    "items": [
     {
-     "title": "The toll of adversity in childhood is already apparent by age 8, NZ research shows",
+     "title": "Greater gliders are the ‘canaries in the coal mine’ for Australia’s forests",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/greater-gliders-are-the-canaries-in-the-coal-mine-for-australias-forests-269608",
+     "published": "2026-12-10T00:13:51Z",
+     "summary": "",
+     "stale": false,
+     "author": "Luke Emerson, Post-Doctoral Research Fellow at the Centre for Conservation Science, School of Environmental and Life Sciences., University of Newcastle"
+    },
+    {
+     "title": "The toll of adversity in childhood is already apparent by age 8, NZ research shows",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/the-toll-of-adversity-in-childhood-is-already-apparent-by-age-8-nz-research-shows-297732",
      "published": "2026-12-09T22:39:18Z",
      "summary": "",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Louisa Lim, Associate Professor in Journalism, The University of Melbourne"
-    },
-    {
-     "title": "Discovery of toxic buildup outside the brain opens new path for treatment of Parkinson’s",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/discovery-of-toxic-buildup-outside-the-brain-opens-new-path-for-treatment-of-parkinsons-297479",
-     "published": "2026-12-09T18:23:31Z",
-     "summary": "",
-     "stale": false,
-     "author": "Taylor Stevenson, Research Fellow in Pharmacology, University of Auckland, Waipapa Taumata Rau"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Greater gliders are the ‘canaries in the coal mine’ for Australia’s forests",
+   "published": "2026-12-10 00:13 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "The toll of adversity in childhood is already apparent by age 8, NZ research shows",
    "published": "2026-12-09 22:39 UTC"
   },
@@ -933,12 +939,6 @@
    "source": "The Conversation",
    "title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
    "published": "2026-12-09 18:26 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Discovery of toxic buildup outside the brain opens new path for treatment of Parkinson’s",
-   "published": "2026-12-09 18:23 UTC"
   },
   {
    "region": "Oceania",
