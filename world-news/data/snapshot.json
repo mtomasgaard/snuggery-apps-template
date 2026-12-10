@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T19:01:33Z",
+ "generatedAt": "2026-12-10T20:01:33Z",
  "regions": [
   {
    "key": "europe",
@@ -429,54 +429,54 @@
    "stale": false,
    "items": [
     {
-     "title": "Budget update to contain $13.2 billion in net savings",
+     "title": "Older LGBTQ+ people face twice the risk of abuse – prevention should be a priority",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/budget-update-to-contain-13-2-billion-in-net-savings-298508",
-     "published": "2026-12-10T11:32:22Z",
+     "link": "https://theconversation.com/older-lgbtq-people-face-twice-the-risk-of-abuse-prevention-should-be-a-priority-298119",
+     "published": "2026-12-10T19:08:21Z",
      "summary": "",
      "stale": false,
-     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+     "author": "Kathy Peri, Senior Lecturer in Nursing, University of Auckland, University of Auckland, Waipapa Taumata Rau"
     },
     {
-     "title": "Grattan on Friday: The Albanese government needs a ‘reset’ in Indigenous policy after years of failure",
+     "title": "‘It’s not fair!’: how to respond to your child’s meltdown in public",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/grattan-on-friday-the-albanese-government-needs-a-reset-in-indigenous-policy-after-years-of-failure-298505",
-     "published": "2026-12-10T07:29:19Z",
+     "link": "https://theconversation.com/its-not-fair-how-to-respond-to-your-childs-meltdown-in-public-297492",
+     "published": "2026-12-10T19:07:42Z",
      "summary": "",
      "stale": false,
-     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+     "author": "Michelle Andrews Luke, Educational and Developmental Psychologist and Course Coordinator, Master of Psychology (Educational and Developmental), The University…"
     },
     {
-     "title": "View from The Hill: Albanese readies for Trump’s G20, in a trip on the fly",
+     "title": "Lead levels in the blood of Port Pirie children are rising. Any smelter bailout must tackle this issue",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/view-from-the-hill-albanese-readies-for-trumps-g20-in-a-trip-on-the-fly-297523",
-     "published": "2026-12-10T06:51:46Z",
+     "link": "https://theconversation.com/lead-levels-in-the-blood-of-port-pirie-children-are-rising-any-smelter-bailout-must-tackle-this-issue-298357",
+     "published": "2026-12-10T19:06:57Z",
      "summary": "",
      "stale": false,
-     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+     "author": "Edward D. Burton, Professor of Environmental Geochemistry and Mineralogy, Southern Cross University"
     },
     {
-     "title": "The toll of adversity in childhood is already apparent by age 8, NZ research shows",
+     "title": "‘Earthquake’ or even ‘revolution’ – 2026 provided upheaval and discontent in Australian politics",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/the-toll-of-adversity-in-childhood-is-already-apparent-by-age-8-nz-research-shows-297732",
-     "published": "2026-12-09T22:39:18Z",
+     "link": "https://theconversation.com/earthquake-or-even-revolution-2026-provided-upheaval-and-discontent-in-australian-politics-296507",
+     "published": "2026-12-10T19:05:44Z",
      "summary": "",
      "stale": false,
-     "author": "Maryam Ghasemi, PhD Candidate, School of Education and Social Practice, University of Auckland, Waipapa Taumata Rau"
+     "author": "Frank Bongiorno, Director, Vice-Chancellor's Centre of Public Ideas (CoPI) and Donald Horne Professor of History and Public Ideas, University of Canberra"
     },
     {
-     "title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
+     "title": "AI is accelerating cyber attacks. But these 6 steps can help organisations defend themselves",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/coerced-forgetting-how-china-is-erasing-the-memory-of-the-tiananmen-massacre-in-hong-kong-298471",
-     "published": "2026-12-09T18:26:01Z",
+     "link": "https://theconversation.com/ai-is-accelerating-cyber-attacks-but-these-6-steps-can-help-organisations-defend-themselves-298711",
+     "published": "2026-12-10T02:18:32Z",
      "summary": "",
      "stale": false,
-     "author": "Louisa Lim, Associate Professor in Journalism, The University of Melbourne"
+     "author": "Abu Barkat ullah (Barkat), Associate Professor of Cyber Security, University of Canberra"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -913,32 +913,32 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Budget update to contain $13.2 billion in net savings",
-   "published": "2026-12-10 11:32 UTC"
+   "title": "Older LGBTQ+ people face twice the risk of abuse – prevention should be a priority",
+   "published": "2026-12-10 19:08 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Grattan on Friday: The Albanese government needs a ‘reset’ in Indigenous policy after years of failure",
-   "published": "2026-12-10 07:29 UTC"
+   "title": "‘It’s not fair!’: how to respond to your child’s meltdown in public",
+   "published": "2026-12-10 19:07 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "View from The Hill: Albanese readies for Trump’s G20, in a trip on the fly",
-   "published": "2026-12-10 06:51 UTC"
+   "title": "Lead levels in the blood of Port Pirie children are rising. Any smelter bailout must tackle this issue",
+   "published": "2026-12-10 19:06 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "The toll of adversity in childhood is already apparent by age 8, NZ research shows",
-   "published": "2026-12-09 22:39 UTC"
+   "title": "‘Earthquake’ or even ‘revolution’ – 2026 provided upheaval and discontent in Australian politics",
+   "published": "2026-12-10 19:05 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
-   "published": "2026-12-09 18:26 UTC"
+   "title": "AI is accelerating cyber attacks. But these 6 steps can help organisations defend themselves",
+   "published": "2026-12-10 02:18 UTC"
   },
   {
    "region": "Oceania",
