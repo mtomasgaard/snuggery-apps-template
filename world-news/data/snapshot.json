@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T20:01:33Z",
+ "generatedAt": "2026-12-10T21:01:47Z",
  "regions": [
   {
    "key": "europe",
@@ -469,14 +469,14 @@
      "author": "Frank Bongiorno, Director, Vice-Chancellor's Centre of Public Ideas (CoPI) and Donald Horne Professor of History and Public Ideas, University of Canberra"
     },
     {
-     "title": "AI is accelerating cyber attacks. But these 6 steps can help organisations defend themselves",
+     "title": "Secret Santa: the best gifts to buy, according to economics",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/ai-is-accelerating-cyber-attacks-but-these-6-steps-can-help-organisations-defend-themselves-298711",
-     "published": "2026-12-10T02:18:32Z",
+     "link": "https://theconversation.com/secret-santa-the-best-gifts-to-buy-according-to-economics-294893",
+     "published": "2026-12-10T15:23:23Z",
      "summary": "",
      "stale": false,
-     "author": "Abu Barkat ullah (Barkat), Associate Professor of Cyber Security, University of Canberra"
+     "author": "Paul Allan, Associate Head of Academic Operations and Quality, Sheffield Hallam University"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -937,8 +937,8 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "AI is accelerating cyber attacks. But these 6 steps can help organisations defend themselves",
-   "published": "2026-12-10 02:18 UTC"
+   "title": "Secret Santa: the best gifts to buy, according to economics",
+   "published": "2026-12-10 15:23 UTC"
   },
   {
    "region": "Oceania",
