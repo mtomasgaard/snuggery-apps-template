@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T22:01:30Z",
+ "generatedAt": "2026-12-10T23:01:25Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "All Blacks score a record sponsorship – but can NZ Rugby sustain its domestic game?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/all-blacks-score-a-record-sponsorship-but-can-nz-rugby-sustain-its-domestic-game-298488",
+     "published": "2026-12-10T22:03:16Z",
+     "summary": "",
+     "stale": false,
+     "author": "Hoani Smith, Lecturer in Sport Management and Sport Science, Lincoln University, New Zealand; University of Southern Queensland"
+    },
+    {
      "title": "Chalmers says $13.2 billion in net savings in budget update targets infrastructure, home batteries and NDIS",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -457,16 +467,6 @@
      "summary": "",
      "stale": false,
      "author": "Michelle Andrews Luke, Educational and Developmental Psychologist and Course Coordinator, Master of Psychology (Educational and Developmental), The University…"
-    },
-    {
-     "title": "Lead levels in the blood of Port Pirie children are rising. Any smelter bailout must tackle this issue",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/lead-levels-in-the-blood-of-port-pirie-children-are-rising-any-smelter-bailout-must-tackle-this-issue-298357",
-     "published": "2026-12-10T19:06:57Z",
-     "summary": "",
-     "stale": false,
-     "author": "Edward D. Burton, Professor of Environmental Geochemistry and Mineralogy, Southern Cross University"
     },
     {
      "title": "‘Earthquake’ or even ‘revolution’ – 2026 provided upheaval and discontent in Australian politics",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "All Blacks score a record sponsorship – but can NZ Rugby sustain its domestic game?",
+   "published": "2026-12-10 22:03 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Chalmers says $13.2 billion in net savings in budget update targets infrastructure, home batteries and NDIS",
    "published": "2026-12-10 21:37 UTC"
   },
@@ -927,12 +933,6 @@
    "source": "The Conversation",
    "title": "‘It’s not fair!’: how to respond to your child’s meltdown in public",
    "published": "2026-12-10 19:07 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Lead levels in the blood of Port Pirie children are rising. Any smelter bailout must tackle this issue",
-   "published": "2026-12-10 19:06 UTC"
   },
   {
    "region": "Oceania",
