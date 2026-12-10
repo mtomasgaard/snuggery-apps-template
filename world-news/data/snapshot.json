@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T04:01:26Z",
+ "generatedAt": "2026-12-10T05:01:29Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "The new NGV Triennial is a spectacular showcase of art’s big names and rising stars",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/the-new-ngv-triennial-is-a-spectacular-showcase-of-arts-big-names-and-rising-stars-297984",
+     "published": "2026-12-10T04:33:04Z",
+     "summary": "",
+     "stale": false,
+     "author": "Sasha Grishin, Adjunct Professor of Art History, Australian National University"
+    },
+    {
      "title": "Is there a way out of the current global wine crisis?",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Abu Barkat ullah (Barkat), Associate Professor of Cyber Security, University of Canberra"
-    },
-    {
-     "title": "In The Science of Fire, John Kinsella explores the difficulties of living ethically in a damaged world",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/in-the-science-of-fire-john-kinsella-explores-the-difficulties-of-living-ethically-in-a-damaged-world-297824",
-     "published": "2026-12-10T00:47:53Z",
-     "summary": "",
-     "stale": false,
-     "author": "Bronwyn Lea, Professor in Australian Literature and Writing, The University of Queensland"
     },
     {
      "title": "The toll of adversity in childhood is already apparent by age 8, NZ research shows",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "The new NGV Triennial is a spectacular showcase of art’s big names and rising stars",
+   "published": "2026-12-10 04:33 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Is there a way out of the current global wine crisis?",
    "published": "2026-12-10 02:43 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "AI is accelerating cyber attacks. But these 6 steps can help organisations defend themselves",
    "published": "2026-12-10 02:18 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "In The Science of Fire, John Kinsella explores the difficulties of living ethically in a damaged world",
-   "published": "2026-12-10 00:47 UTC"
   },
   {
    "region": "Oceania",
