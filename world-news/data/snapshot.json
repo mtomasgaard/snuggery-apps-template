@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T02:01:28Z",
+ "generatedAt": "2026-12-10T03:01:56Z",
  "regions": [
   {
    "key": "europe",
@@ -197,6 +197,15 @@
      "author": "Margherita Colucci, Postdoctoral Scientist within Human Palaeosystems Research Group, Max Planck Institute of Geoanthropology; University of Cambridge"
     },
     {
+     "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168970",
+     "published": "2026-12-09T12:00:00Z",
+     "summary": "At a UN Security Council meeting on Wednesday, the head of the World Health Organization called for a six-month humanitarian truce in the Democratic Republic of Congo (DRC) to allow health teams to contain the deadly…",
+     "stale": false
+    },
+    {
      "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
      "source": "UN News",
      "feed": "un-africa",
@@ -212,15 +221,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168963",
      "published": "2026-12-08T12:00:00Z",
      "summary": "Somalia is back in the top10 humanitarian appeals for 2027 as civilians face the “absolutely catastrophic consequences of funding cuts to the response,” Gemma Connel of the UN's Office for the Coordination of…",
-     "stale": false
-    },
-    {
-     "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168959",
-     "published": "2026-12-08T12:00:00Z",
-     "summary": "Health workers in the Democratic Republic of the Congo (DRC) are treating Ebola patients and burying the dead under gunfire as violence threatens efforts to contain the country’s worst ever Ebola outbreak.",
      "stale": false
     },
     {
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "AI is accelerating cyber attacks. But these 6 steps can help organisations defend themselves",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/ai-is-accelerating-cyber-attacks-but-these-6-steps-can-help-organisations-defend-themselves-298711",
+     "published": "2026-12-10T02:18:32Z",
+     "summary": "",
+     "stale": false,
+     "author": "Abu Barkat ullah (Barkat), Associate Professor of Cyber Security, University of Canberra"
+    },
+    {
      "title": "In The Science of Fire, John Kinsella explores the difficulties of living ethically in a damaged world",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -457,16 +467,6 @@
      "summary": "",
      "stale": false,
      "author": "Maryam Ghasemi, PhD Candidate, School of Education and Social Practice, University of Auckland, Waipapa Taumata Rau"
-    },
-    {
-     "title": "Switching your bank account is still a pain in Australia. In the UK, it can be done in 7 days",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/switching-your-bank-account-is-still-a-pain-in-australia-in-the-uk-it-can-be-done-in-7-days-295454",
-     "published": "2026-12-09T18:26:55Z",
-     "summary": "",
-     "stale": false,
-     "author": "Vibhu Arya, PhD Candidate, UTS Business School, University of Technology Sydney"
     },
     {
      "title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
@@ -781,6 +781,12 @@
   {
    "region": "Africa",
    "source": "UN News",
+   "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+   "published": "2026-12-09 12:00 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "UN News",
    "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
    "published": "2026-12-09 12:00 UTC"
   },
@@ -788,12 +794,6 @@
    "region": "Africa",
    "source": "UN News",
    "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
-   "published": "2026-12-08 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
    "published": "2026-12-08 12:00 UTC"
   },
   {
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "AI is accelerating cyber attacks. But these 6 steps can help organisations defend themselves",
+   "published": "2026-12-10 02:18 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "In The Science of Fire, John Kinsella explores the difficulties of living ethically in a damaged world",
    "published": "2026-12-10 00:47 UTC"
   },
@@ -927,12 +933,6 @@
    "source": "The Conversation",
    "title": "The toll of adversity in childhood is already apparent by age 8, NZ research shows",
    "published": "2026-12-09 22:39 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Switching your bank account is still a pain in Australia. In the UK, it can be done in 7 days",
-   "published": "2026-12-09 18:26 UTC"
   },
   {
    "region": "Oceania",
