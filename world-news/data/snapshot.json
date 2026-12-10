@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T17:01:33Z",
+ "generatedAt": "2026-12-10T18:01:30Z",
  "regions": [
   {
    "key": "europe",
@@ -344,21 +344,21 @@
    "stale": false,
    "items": [
     {
+     "title": "Security Council LIVE: Afghanistan in the spotlight",
+     "source": "UN News",
+     "feed": "un-asia-pacific",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168975",
+     "published": "2026-12-10T12:00:00Z",
+     "summary": "Amid sporadic deadly violence, soaring opium production, growing hunger and rising calls for the Taliban to end discriminatory restrictions against women and girls, the UN Security Council will focus on Afghanistan on…",
+     "stale": false
+    },
+    {
      "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
      "source": "UN News",
      "feed": "un-asia-pacific",
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168973",
      "published": "2026-12-10T12:00:00Z",
      "summary": "Opium poppy cultivation in Myanmar rose by nine per cent to 58,100 hectares in 2026. Cultivation in northern Shan State increased by 48 per cent. Buying food is the main reason farmers give for growing opium.",
-     "stale": false
-    },
-    {
-     "title": "Live: Myanmar crisis in the spotlight",
-     "source": "UN News",
-     "feed": "un-asia-pacific",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168947",
-     "published": "2026-12-07T12:00:00Z",
-     "summary": "The historic ruling by the International Court of Justice (ICJ) in the Rohingya genocide case is now a test of the Security Council’s ability to act collectively, the UN Special Envoy on Myanmar told members of the…",
      "stale": false
     },
     {
@@ -865,14 +865,14 @@
   {
    "region": "Asia",
    "source": "UN News",
-   "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
+   "title": "Security Council LIVE: Afghanistan in the spotlight",
    "published": "2026-12-10 12:00 UTC"
   },
   {
    "region": "Asia",
    "source": "UN News",
-   "title": "Live: Myanmar crisis in the spotlight",
-   "published": "2026-12-07 12:00 UTC"
+   "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
+   "published": "2026-12-10 12:00 UTC"
   },
   {
    "region": "Asia",
