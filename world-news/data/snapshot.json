@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T13:01:39Z",
+ "generatedAt": "2026-12-10T14:01:41Z",
  "regions": [
   {
    "key": "europe",
@@ -93,24 +93,24 @@
    "stale": false,
    "items": [
     {
-     "title": "AI helped find a weakness in internet security – what it means for your digital privacy",
+     "title": "Pikas could disappear from Rocky Mountain National Park this century",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/ai-helped-find-a-weakness-in-internet-security-what-it-means-for-your-digital-privacy-298656",
-     "published": "2026-12-09T23:16:13Z",
+     "link": "https://theconversation.com/pikas-could-disappear-from-rocky-mountain-national-park-this-century-271190",
+     "published": "2026-12-10T13:33:18Z",
      "summary": "",
      "stale": false,
-     "author": "Chetan Jaiswal, Professor of Computer Science, Quinnipiac University"
+     "author": "Chris Ray, Research Associate, Institute of Arctic and Alpine Research, University of Colorado Boulder"
     },
     {
-     "title": "How the Federal Reserve’s rate hike will affect your borrowing, from credit cards to mortgages",
+     "title": "Supreme Court considers the AR-15 ban and the purposes of the 2nd Amendment – what do the oral arguments tell us?",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/how-the-federal-reserves-rate-hike-will-affect-your-borrowing-from-credit-cards-to-mortgages-298674",
-     "published": "2026-12-09T19:32:36Z",
+     "link": "https://theconversation.com/supreme-court-considers-the-ar-15-ban-and-the-purposes-of-the-2nd-amendment-what-do-the-oral-arguments-tell-us-298186",
+     "published": "2026-12-10T13:16:59Z",
      "summary": "",
      "stale": false,
-     "author": "D. Brian Blank, Associate Professor of Finance, Mississippi State University"
+     "author": "Morgan Marietta, Professor of American Civics, University of Tennessee"
     },
     {
      "title": "Is Latin America ready to grow old?",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "AI helped find a weakness in internet security – what it means for your digital privacy",
-   "published": "2026-12-09 23:16 UTC"
+   "title": "Pikas could disappear from Rocky Mountain National Park this century",
+   "published": "2026-12-10 13:33 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "How the Federal Reserve’s rate hike will affect your borrowing, from credit cards to mortgages",
-   "published": "2026-12-09 19:32 UTC"
+   "title": "Supreme Court considers the AR-15 ban and the purposes of the 2nd Amendment – what do the oral arguments tell us?",
+   "published": "2026-12-10 13:16 UTC"
   },
   {
    "region": "Americas",
