@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T16:01:42Z",
+ "generatedAt": "2026-12-10T17:01:33Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government",
+     "source": "Global Voices",
+     "feed": "gv-latin-america",
+     "link": "https://globalvoices.org/2026/12/10/how-ueno-banks-collapse-triggered-the-downfall-of-paraguays-pena-government/",
+     "published": "2026-12-10T16:30:46Z",
+     "summary": "Millions of Paraguayans face financial ruin as Ueno Bank’s sudden collapse traps USD 358 million in retirement reserves, triggering mass protests and criminal investigations.",
+     "stale": false,
+     "author": "El Surti"
+    },
+    {
      "title": "Pikas could disappear from Rocky Mountain National Park this century",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -142,16 +152,6 @@
      "stale": false
     },
     {
-     "title": "Venezuela’s transition journey: A narrative on the crucial role of the judiciary",
-     "source": "Global Voices",
-     "feed": "gv-latin-america",
-     "link": "https://globalvoices.org/2026/11/30/venezuelas-transition-journey-a-narrative-on-the-crucial-role-of-the-judiciary/",
-     "published": "2026-11-30T18:57:15Z",
-     "summary": "In this month's Undertones, we explore the nuances of a narrative that demands an independent and impartial judiciary as fundamental to Venezuela’s successful democratic transition.",
-     "stale": false,
-     "author": "Civic Media Observatory"
-    },
-    {
      "title": "Colombia: Guterres urges renewed commitment to landmark peace deal",
      "source": "UN News",
      "feed": "un-americas",
@@ -177,24 +177,24 @@
    "stale": false,
    "items": [
     {
-     "title": "Mountains divide up regions on maps – here’s why they should unite countries instead",
+     "title": "How the slave trade turned human skin into paperwork – and how Africans defied it",
      "source": "The Conversation",
      "feed": "tc-africa",
-     "link": "https://theconversation.com/mountains-divide-up-regions-on-maps-heres-why-they-should-unite-countries-instead-298740",
-     "published": "2026-12-10T12:17:34Z",
+     "link": "https://theconversation.com/how-the-slave-trade-turned-human-skin-into-paperwork-and-how-africans-defied-it-297804",
+     "published": "2026-12-10T16:13:51Z",
      "summary": "",
      "stale": false,
-     "author": "Vincent Ralph Clark, Director & Associate Professor, University of the Free State"
+     "author": "Aldair Rodrigues, Associate professor, Universidade Estadual de Campinas (Unicamp)"
     },
     {
-     "title": "How well do African countries support nature? A new UN index puts Benin second in the world",
+     "title": "Language in African constitutions: 8-country study finds gender quotas matter more than pronouns",
      "source": "The Conversation",
      "feed": "tc-africa",
-     "link": "https://theconversation.com/how-well-do-african-countries-support-nature-a-new-un-index-puts-benin-second-in-the-world-298266",
-     "published": "2026-12-10T12:17:20Z",
+     "link": "https://theconversation.com/language-in-african-constitutions-8-country-study-finds-gender-quotas-matter-more-than-pronouns-297403",
+     "published": "2026-12-10T16:13:37Z",
      "summary": "",
      "stale": false,
-     "author": "Andrew Thatcher, Professor, University of the Witwatersrand"
+     "author": "Amartey Laryea, PhD Candidate in African Studies, Howard University"
     },
     {
      "title": "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
@@ -344,6 +344,15 @@
    "stale": false,
    "items": [
     {
+     "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
+     "source": "UN News",
+     "feed": "un-asia-pacific",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168973",
+     "published": "2026-12-10T12:00:00Z",
+     "summary": "Opium poppy cultivation in Myanmar rose by nine per cent to 58,100 hectares in 2026. Cultivation in northern Shan State increased by 48 per cent. Buying food is the main reason farmers give for growing opium.",
+     "stale": false
+    },
+    {
      "title": "Live: Myanmar crisis in the spotlight",
      "source": "UN News",
      "feed": "un-asia-pacific",
@@ -361,15 +370,6 @@
      "summary": "On December 1, 2026, China announced the extension of its unilateral visa exemption policy through December 31, 2028, for 49 countries, including 35 European countries and not a single African nation included.",
      "stale": false,
      "author": "Jean Sovon"
-    },
-    {
-     "title": "When harmony crosses borders",
-     "source": "UN News",
-     "feed": "un-asia-pacific",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168942",
-     "published": "2026-12-06T12:00:00Z",
-     "summary": "In a dimly lit recording studio in Delhi, India, Grammy winner Ricky Kej, Saudi star Aseel Omran and refugee youth from Afghanistan and Myanmar came together to celebrate hope, solidarity, shared humanity and a song.",
-     "stale": false
     },
     {
      "title": "How Bangladesh’s women fishers are left unprotected by the state",
@@ -720,6 +720,12 @@
   },
   {
    "region": "Americas",
+   "source": "Global Voices",
+   "title": "How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government",
+   "published": "2026-12-10 16:30 UTC"
+  },
+  {
+   "region": "Americas",
    "source": "The Conversation",
    "title": "Pikas could disappear from Rocky Mountain National Park this century",
    "published": "2026-12-10 13:33 UTC"
@@ -750,12 +756,6 @@
   },
   {
    "region": "Americas",
-   "source": "Global Voices",
-   "title": "Venezuela’s transition journey: A narrative on the crucial role of the judiciary",
-   "published": "2026-11-30 18:57 UTC"
-  },
-  {
-   "region": "Americas",
    "source": "UN News",
    "title": "Colombia: Guterres urges renewed commitment to landmark peace deal",
    "published": "2026-11-24 12:00 UTC"
@@ -769,14 +769,14 @@
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Mountains divide up regions on maps – here’s why they should unite countries instead",
-   "published": "2026-12-10 12:17 UTC"
+   "title": "How the slave trade turned human skin into paperwork – and how Africans defied it",
+   "published": "2026-12-10 16:13 UTC"
   },
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "How well do African countries support nature? A new UN index puts Benin second in the world",
-   "published": "2026-12-10 12:17 UTC"
+   "title": "Language in African constitutions: 8-country study finds gender quotas matter more than pronouns",
+   "published": "2026-12-10 16:13 UTC"
   },
   {
    "region": "Africa",
@@ -865,6 +865,12 @@
   {
    "region": "Asia",
    "source": "UN News",
+   "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
+   "published": "2026-12-10 12:00 UTC"
+  },
+  {
+   "region": "Asia",
+   "source": "UN News",
    "title": "Live: Myanmar crisis in the spotlight",
    "published": "2026-12-07 12:00 UTC"
   },
@@ -873,12 +879,6 @@
    "source": "Global Voices",
    "title": "Capital flows while people are sidelined in China–Africa cooperation",
    "published": "2026-12-07 08:46 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "UN News",
-   "title": "When harmony crosses borders",
-   "published": "2026-12-06 12:00 UTC"
   },
   {
    "region": "Asia",
