@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T23:01:25Z",
+ "generatedAt": "2026-12-10T00:01:32Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "AI helped find a weakness in internet security – what it means for your digital privacy",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/ai-helped-find-a-weakness-in-internet-security-what-it-means-for-your-digital-privacy-298656",
+     "published": "2026-12-09T23:16:13Z",
+     "summary": "",
+     "stale": false,
+     "author": "Chetan Jaiswal, Professor of Computer Science, Quinnipiac University"
+    },
+    {
      "title": "How the Federal Reserve’s rate hike will affect your borrowing, from credit cards to mortgages",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "D. Brian Blank, Associate Professor of Finance, Mississippi State University"
-    },
-    {
-     "title": "About The Conversation U.S.’s new AI usage policy",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/about-the-conversation-u-s-s-new-ai-usage-policy-298708",
-     "published": "2026-12-09T17:52:46Z",
-     "summary": "",
-     "stale": false,
-     "author": "Beth Daley, Executive Editor and General Manager, The Conversation"
     },
     {
      "title": "Is Latin America ready to grow old?",
@@ -431,7 +431,7 @@
     {
      "title": "The toll of adversity in childhood is already apparent by age 8, NZ research shows",
      "source": "The Conversation",
-     "feed": "tc-nz",
+     "feed": "tc-au",
      "link": "https://theconversation.com/the-toll-of-adversity-in-childhood-is-already-apparent-by-age-8-nz-research-shows-297732",
      "published": "2026-12-09T22:39:18Z",
      "summary": "",
@@ -459,16 +459,6 @@
      "author": "Karen Elizabeth Waldie, Professor in Neurodevelopmental Psychology, University of Auckland, Waipapa Taumata Rau"
     },
     {
-     "title": "Extremely hot, extremely dry: why emerging ‘hot droughts’ are bad news for Australia’s environment",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/extremely-hot-extremely-dry-why-emerging-hot-droughts-are-bad-news-for-australias-environment-297647",
-     "published": "2026-12-09T18:26:16Z",
-     "summary": "",
-     "stale": false,
-     "author": "Stanley Mastrantonis, Postdoctoral Researcher in Remote Sensing and Geoscience, The University of Western Australia"
-    },
-    {
      "title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
      "source": "The Conversation",
      "feed": "tc-nz",
@@ -477,6 +467,16 @@
      "summary": "",
      "stale": false,
      "author": "Louisa Lim, Associate Professor in Journalism, The University of Melbourne"
+    },
+    {
+     "title": "Discovery of toxic buildup outside the brain opens new path for treatment of Parkinson’s",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/discovery-of-toxic-buildup-outside-the-brain-opens-new-path-for-treatment-of-parkinsons-297479",
+     "published": "2026-12-09T18:23:31Z",
+     "summary": "",
+     "stale": false,
+     "author": "Taylor Stevenson, Research Fellow in Pharmacology, University of Auckland, Waipapa Taumata Rau"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "How the Federal Reserve’s rate hike will affect your borrowing, from credit cards to mortgages",
-   "published": "2026-12-09 19:32 UTC"
+   "title": "AI helped find a weakness in internet security – what it means for your digital privacy",
+   "published": "2026-12-09 23:16 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "About The Conversation U.S.’s new AI usage policy",
-   "published": "2026-12-09 17:52 UTC"
+   "title": "How the Federal Reserve’s rate hike will affect your borrowing, from credit cards to mortgages",
+   "published": "2026-12-09 19:32 UTC"
   },
   {
    "region": "Americas",
@@ -931,14 +931,14 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Extremely hot, extremely dry: why emerging ‘hot droughts’ are bad news for Australia’s environment",
+   "title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
    "published": "2026-12-09 18:26 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
-   "published": "2026-12-09 18:26 UTC"
+   "title": "Discovery of toxic buildup outside the brain opens new path for treatment of Parkinson’s",
+   "published": "2026-12-09 18:23 UTC"
   },
   {
    "region": "Oceania",
