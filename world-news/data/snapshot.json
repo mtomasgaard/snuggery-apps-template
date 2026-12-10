@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T21:02:22Z",
+ "generatedAt": "2026-12-10T22:01:30Z",
  "regions": [
   {
    "key": "europe",
@@ -429,9 +429,19 @@
    "stale": false,
    "items": [
     {
-     "title": "Older LGBTQ+ people face twice the risk of abuse – prevention should be a priority",
+     "title": "Chalmers says $13.2 billion in net savings in budget update targets infrastructure, home batteries and NDIS",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/chalmers-says-13-2-billion-in-net-savings-in-budget-update-targets-infrastructure-home-batteries-and-ndis-298504",
+     "published": "2026-12-10T21:37:01Z",
+     "summary": "",
+     "stale": false,
+     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+    },
+    {
+     "title": "Older LGBTQ+ people face twice the risk of abuse – prevention should be a priority",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/older-lgbtq-people-face-twice-the-risk-of-abuse-prevention-should-be-a-priority-298119",
      "published": "2026-12-10T19:08:21Z",
      "summary": "",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Frank Bongiorno, Director, Vice-Chancellor's Centre of Public Ideas (CoPI) and Donald Horne Professor of History and Public Ideas, University of Canberra"
-    },
-    {
-     "title": "Secret Santa: the best gifts to buy, according to economics",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/secret-santa-the-best-gifts-to-buy-according-to-economics-294893",
-     "published": "2026-12-10T15:23:23Z",
-     "summary": "",
-     "stale": false,
-     "author": "Paul Allan, Associate Head of Academic Operations and Quality, Sheffield Hallam University"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Chalmers says $13.2 billion in net savings in budget update targets infrastructure, home batteries and NDIS",
+   "published": "2026-12-10 21:37 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Older LGBTQ+ people face twice the risk of abuse – prevention should be a priority",
    "published": "2026-12-10 19:08 UTC"
   },
@@ -933,12 +939,6 @@
    "source": "The Conversation",
    "title": "‘Earthquake’ or even ‘revolution’ – 2026 provided upheaval and discontent in Australian politics",
    "published": "2026-12-10 19:05 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Secret Santa: the best gifts to buy, according to economics",
-   "published": "2026-12-10 15:23 UTC"
   },
   {
    "region": "Oceania",
