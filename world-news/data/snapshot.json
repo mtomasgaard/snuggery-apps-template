@@ -1,12 +1,21 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T06:01:39Z",
+ "generatedAt": "2026-12-10T07:01:24Z",
  "regions": [
   {
    "key": "europe",
    "name": "Europe",
    "stale": false,
    "items": [
+    {
+     "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+     "source": "UN News",
+     "feed": "un-europe",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168969",
+     "published": "2026-12-09T12:00:00Z",
+     "summary": "Civilians had gathered in an underground school in Komyshuvakha, a frontline settlement in Ukraine’s Zaporizhzhia region, to collect humanitarian aid on 2 November when Russian aerial glide bombs struck, collapsing the…",
+     "stale": false
+    },
     {
      "title": "Despite progress, recognition for survivors of wartime sexual violence in Bosnia remains uneven",
      "source": "Global Voices",
@@ -55,15 +64,6 @@
      "summary": "“If you live outside a city or the Gaeltacht, it can be difficult to find opportunities to use your Irish in person, so it’s good to have that online community.”",
      "stale": false,
      "author": "Eduardo Avila"
-    },
-    {
-     "title": "New West Africa sea tragedy believed to leave more than 100 dead",
-     "source": "UN News",
-     "feed": "un-europe",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168916",
-     "published": "2026-12-02T12:00:00Z",
-     "summary": "More than 100 people are believed to have died in another sea tragedy involving a migrant boat after it set sail from West Africa trying to reach the Canary Islands, along one of the world’s deadliest migration routes.",
-     "stale": false
     },
     {
      "title": "Ex-lawmaker sentenced to 12.5 years in prison in closed-door trial in Macau",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "View from The Hill: Albanese readies for Trump’s G20, in a trip on the fly",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/view-from-the-hill-albanese-readies-for-trumps-g20-in-a-trip-on-the-fly-297523",
+     "published": "2026-12-10T06:51:46Z",
+     "summary": "",
+     "stale": false,
+     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+    },
+    {
      "title": "The new NGV Triennial is a spectacular showcase of art’s big names and rising stars",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Kym Anderson, George Gollin Professor Emeritus of Economics, Adelaide University"
-    },
-    {
-     "title": "AI is accelerating cyber attacks. But these 6 steps can help organisations defend themselves",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/ai-is-accelerating-cyber-attacks-but-these-6-steps-can-help-organisations-defend-themselves-298711",
-     "published": "2026-12-10T02:18:32Z",
-     "summary": "",
-     "stale": false,
-     "author": "Abu Barkat ullah (Barkat), Associate Professor of Cyber Security, University of Canberra"
     },
     {
      "title": "The toll of adversity in childhood is already apparent by age 8, NZ research shows",
@@ -672,6 +672,12 @@
  "ask": [
   {
    "region": "Europe",
+   "source": "UN News",
+   "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+   "published": "2026-12-09 12:00 UTC"
+  },
+  {
+   "region": "Europe",
    "source": "Global Voices",
    "title": "Despite progress, recognition for survivors of wartime sexual violence in Bosnia remains uneven",
    "published": "2026-12-09 06:11 UTC"
@@ -699,12 +705,6 @@
    "source": "Global Voices",
    "title": "From techno dance parties to podcasting: Multitalented Cúán de Búrca’s efforts to revitalize the Irish language",
    "published": "2026-12-03 08:55 UTC"
-  },
-  {
-   "region": "Europe",
-   "source": "UN News",
-   "title": "New West Africa sea tragedy believed to leave more than 100 dead",
-   "published": "2026-12-02 12:00 UTC"
   },
   {
    "region": "Europe",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "View from The Hill: Albanese readies for Trump’s G20, in a trip on the fly",
+   "published": "2026-12-10 06:51 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "The new NGV Triennial is a spectacular showcase of art’s big names and rising stars",
    "published": "2026-12-10 04:33 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Is there a way out of the current global wine crisis?",
    "published": "2026-12-10 02:43 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "AI is accelerating cyber attacks. But these 6 steps can help organisations defend themselves",
-   "published": "2026-12-10 02:18 UTC"
   },
   {
    "region": "Oceania",
