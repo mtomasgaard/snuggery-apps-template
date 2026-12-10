@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T12:01:25Z",
+ "generatedAt": "2026-12-10T13:01:39Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,35 @@
    "stale": false,
    "items": [
     {
+     "title": "Mountains divide up regions on maps – here’s why they should unite countries instead",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/mountains-divide-up-regions-on-maps-heres-why-they-should-unite-countries-instead-298740",
+     "published": "2026-12-10T12:17:34Z",
+     "summary": "",
+     "stale": false,
+     "author": "Vincent Ralph Clark, Director & Associate Professor, University of the Free State"
+    },
+    {
+     "title": "How well do African countries support nature? A new UN index puts Benin second in the world",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/how-well-do-african-countries-support-nature-a-new-un-index-puts-benin-second-in-the-world-298266",
+     "published": "2026-12-10T12:17:20Z",
+     "summary": "",
+     "stale": false,
+     "author": "Andrew Thatcher, Professor, University of the Witwatersrand"
+    },
+    {
+     "title": "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168960",
+     "published": "2026-12-10T12:00:00Z",
+     "summary": "Thabisa Msakwiza was just 14 when her childhood was suddenly upended. Pregnant by a fellow student, the Malawian schoolgirl was swiftly forced into marriage – and instead of staying in school as planned, she became a…",
+     "stale": false
+    },
+    {
      "title": "CPHIA 2026: Budgets ultimately determine African health sovereignty",
      "source": "Global Voices",
      "feed": "gv-africa",
@@ -185,26 +214,6 @@
      "summary": "CPHIA 2026, held in Addis Ababa from November 23–27 2026, delivered a clear message: Health sovereignty cannot be declared; it must be budgeted.",
      "stale": false,
      "author": "Laura"
-    },
-    {
-     "title": "Spotted hyenas aren’t scary. They’re intelligent and have complex social bonds – new book",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/spotted-hyenas-arent-scary-theyre-intelligent-and-have-complex-social-bonds-new-book-297798",
-     "published": "2026-12-09T13:48:13Z",
-     "summary": "",
-     "stale": false,
-     "author": "Joh R. Henschel, Desert Ecology Research Associate, South African Environmental Observation Network, Centre for Environmental Management, University of the…"
-    },
-    {
-     "title": "Malaria changed us more profoundly than we thought: the impact of malaria on early human populations",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/malaria-changed-us-more-profoundly-than-we-thought-the-impact-of-malaria-on-early-human-populations-288656",
-     "published": "2026-12-09T13:48:01Z",
-     "summary": "",
-     "stale": false,
-     "author": "Margherita Colucci, Postdoctoral Scientist within Human Palaeosystems Research Group, Max Planck Institute of Geoanthropology; University of Cambridge"
     },
     {
      "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
@@ -222,15 +231,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168966",
      "published": "2026-12-09T12:00:00Z",
      "summary": "The UN Security Council met on Wednesday to discuss the situation in the Democratic Republic of the Congo (DRC) against the backdrop of the country’s worst Ebola outbreak, with nearly 13,000 cases and more than 6,000…",
-     "stale": false
-    },
-    {
-     "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168963",
-     "published": "2026-12-08T12:00:00Z",
-     "summary": "Somalia is back in the top10 humanitarian appeals for 2027 as civilians face the “absolutely catastrophic consequences of funding cuts to the response,” Gemma Connel of the UN's Office for the Coordination of…",
      "stale": false
     },
     {
@@ -768,21 +768,27 @@
   },
   {
    "region": "Africa",
+   "source": "The Conversation",
+   "title": "Mountains divide up regions on maps – here’s why they should unite countries instead",
+   "published": "2026-12-10 12:17 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "The Conversation",
+   "title": "How well do African countries support nature? A new UN index puts Benin second in the world",
+   "published": "2026-12-10 12:17 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "UN News",
+   "title": "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
+   "published": "2026-12-10 12:00 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "Global Voices",
    "title": "CPHIA 2026: Budgets ultimately determine African health sovereignty",
    "published": "2026-12-10 08:29 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "Spotted hyenas aren’t scary. They’re intelligent and have complex social bonds – new book",
-   "published": "2026-12-09 13:48 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "Malaria changed us more profoundly than we thought: the impact of malaria on early human populations",
-   "published": "2026-12-09 13:48 UTC"
   },
   {
    "region": "Africa",
@@ -795,12 +801,6 @@
    "source": "UN News",
    "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
    "published": "2026-12-09 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
-   "published": "2026-12-08 12:00 UTC"
   },
   {
    "region": "Africa",
