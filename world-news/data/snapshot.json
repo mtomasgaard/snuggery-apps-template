@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T18:01:30Z",
+ "generatedAt": "2026-12-10T19:01:33Z",
  "regions": [
   {
    "key": "europe",
@@ -197,6 +197,15 @@
      "author": "Amartey Laryea, PhD Candidate in African Studies, Howard University"
     },
     {
+     "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+     "published": "2026-12-10T12:00:00Z",
+     "summary": "A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year’s lean season, after dry spells and conflict wrecked this year’s harvest, three UN agencies warned…",
+     "stale": false
+    },
+    {
      "title": "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
      "source": "UN News",
      "feed": "un-africa",
@@ -222,15 +231,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168970",
      "published": "2026-12-09T12:00:00Z",
      "summary": "At a UN Security Council meeting on Wednesday, the head of the World Health Organization called for a six-month humanitarian truce in the Democratic Republic of Congo (DRC) to allow health teams to contain the deadly…",
-     "stale": false
-    },
-    {
-     "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168966",
-     "published": "2026-12-09T12:00:00Z",
-     "summary": "The UN Security Council met on Wednesday to discuss the situation in the Democratic Republic of the Congo (DRC) against the backdrop of the country’s worst Ebola outbreak, with nearly 13,000 cases and more than 6,000…",
      "stale": false
     },
     {
@@ -781,6 +781,12 @@
   {
    "region": "Africa",
    "source": "UN News",
+   "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+   "published": "2026-12-10 12:00 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "UN News",
    "title": "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
    "published": "2026-12-10 12:00 UTC"
   },
@@ -794,12 +800,6 @@
    "region": "Africa",
    "source": "UN News",
    "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
-   "published": "2026-12-09 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
    "published": "2026-12-09 12:00 UTC"
   },
   {
