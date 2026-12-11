@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-11T13:01:37Z",
+ "generatedAt": "2026-12-11T14:01:36Z",
  "regions": [
   {
    "key": "europe",
@@ -93,14 +93,24 @@
    "stale": false,
    "items": [
     {
-     "title": "The African humanist tradition undergirding Nobel Peace laureate Navi Pillay’s career in justice",
+     "title": "Why blaming unvaccinated rural communities for the measles outbreak misses the problem – and maybe even the solution",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/the-african-humanist-tradition-undergirding-nobel-peace-laureate-navi-pillays-career-in-justice-295818",
-     "published": "2026-12-11T11:42:52Z",
+     "link": "https://theconversation.com/why-blaming-unvaccinated-rural-communities-for-the-measles-outbreak-misses-the-problem-and-maybe-even-the-solution-298125",
+     "published": "2026-12-11T13:27:15Z",
      "summary": "",
      "stale": false,
-     "author": "Sindiso Mnisi, Professor of Legal Studies, UMass Amherst"
+     "author": "Tristan Sharratt, Clinical Lecturer in Nursing, Binghamton University, State University of New York"
+    },
+    {
+     "title": "Domestic violence survivors need housing and legal support, yet popular family justice centers rely heavily on police involvement that can backfire",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/domestic-violence-survivors-need-housing-and-legal-support-yet-popular-family-justice-centers-rely-heavily-on-police-involvement-that-can-backfire-297351",
+     "published": "2026-12-11T13:18:28Z",
+     "summary": "",
+     "stale": false,
+     "author": "Negar Katirai, Clinical Law Professor and Director, Domestic Violence Law Clinic, University of Arizona"
     },
     {
      "title": "How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government",
@@ -111,16 +121,6 @@
      "summary": "Millions of Paraguayans face financial ruin as Ueno Bank’s sudden collapse traps USD 358 million in retirement reserves, triggering mass protests and criminal investigations.",
      "stale": false,
      "author": "El Surti"
-    },
-    {
-     "title": "Pikas could disappear from Rocky Mountain National Park this century",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/pikas-could-disappear-from-rocky-mountain-national-park-this-century-271190",
-     "published": "2026-12-10T13:33:18Z",
-     "summary": "",
-     "stale": false,
-     "author": "Chris Ray, Research Associate, Institute of Arctic and Alpine Research, University of Colorado Boulder"
     },
     {
      "title": "Is Latin America ready to grow old?",
@@ -276,7 +276,7 @@
      "feed": "un-middle-east",
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168961",
      "published": "2026-12-08T12:00:00Z",
-     "summary": "Nearly 4 million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained…",
+     "summary": "Nearly four million Syrian refugees and internally displaced people have returned home in the two years since the political transition in the country, the UN refugee agency (UNHCR) said on Tuesday, calling for sustained…",
      "stale": false
     },
     {
@@ -721,20 +721,20 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "The African humanist tradition undergirding Nobel Peace laureate Navi Pillay’s career in justice",
-   "published": "2026-12-11 11:42 UTC"
+   "title": "Why blaming unvaccinated rural communities for the measles outbreak misses the problem – and maybe even the solution",
+   "published": "2026-12-11 13:27 UTC"
+  },
+  {
+   "region": "Americas",
+   "source": "The Conversation",
+   "title": "Domestic violence survivors need housing and legal support, yet popular family justice centers rely heavily on police involvement that can backfire",
+   "published": "2026-12-11 13:18 UTC"
   },
   {
    "region": "Americas",
    "source": "Global Voices",
    "title": "How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government",
    "published": "2026-12-10 16:30 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "The Conversation",
-   "title": "Pikas could disappear from Rocky Mountain National Park this century",
-   "published": "2026-12-10 13:33 UTC"
   },
   {
    "region": "Americas",
