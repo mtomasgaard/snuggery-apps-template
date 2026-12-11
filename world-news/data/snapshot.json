@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-11T14:01:36Z",
+ "generatedAt": "2026-12-11T15:01:32Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "The AI Policy of The Conversation U.S.",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/the-ai-policy-of-the-conversation-u-s-299032",
+     "published": "2026-12-11T14:01:32Z",
+     "summary": "",
+     "stale": false,
+     "author": "Beth Daley, Executive Editor and General Manager, The Conversation"
+    },
+    {
      "title": "Why blaming unvaccinated rural communities for the measles outbreak misses the problem – and maybe even the solution",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Tristan Sharratt, Clinical Lecturer in Nursing, Binghamton University, State University of New York"
-    },
-    {
-     "title": "Domestic violence survivors need housing and legal support, yet popular family justice centers rely heavily on police involvement that can backfire",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/domestic-violence-survivors-need-housing-and-legal-support-yet-popular-family-justice-centers-rely-heavily-on-police-involvement-that-can-backfire-297351",
-     "published": "2026-12-11T13:18:28Z",
-     "summary": "",
-     "stale": false,
-     "author": "Negar Katirai, Clinical Law Professor and Director, Domestic Violence Law Clinic, University of Arizona"
     },
     {
      "title": "How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Why blaming unvaccinated rural communities for the measles outbreak misses the problem – and maybe even the solution",
-   "published": "2026-12-11 13:27 UTC"
+   "title": "The AI Policy of The Conversation U.S.",
+   "published": "2026-12-11 14:01 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Domestic violence survivors need housing and legal support, yet popular family justice centers rely heavily on police involvement that can backfire",
-   "published": "2026-12-11 13:18 UTC"
+   "title": "Why blaming unvaccinated rural communities for the measles outbreak misses the problem – and maybe even the solution",
+   "published": "2026-12-11 13:27 UTC"
   },
   {
    "region": "Americas",
