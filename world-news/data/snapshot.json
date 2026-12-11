@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-11T04:01:35Z",
+ "generatedAt": "2026-12-11T05:01:20Z",
  "regions": [
   {
    "key": "europe",
@@ -429,9 +429,19 @@
    "stale": false,
    "items": [
     {
-     "title": "Letterboxd is an online haven for film fans. Will it survive being sold to the New York Times?",
+     "title": "Politics with Michelle Grattan: Jim Chalmers on his budget juggle",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/politics-with-michelle-grattan-jim-chalmers-on-his-budget-juggle-298969",
+     "published": "2026-12-11T04:23:31Z",
+     "summary": "",
+     "stale": false,
+     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+    },
+    {
+     "title": "Letterboxd is an online haven for film fans. Will it survive being sold to the New York Times?",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/letterboxd-is-an-online-haven-for-film-fans-will-it-survive-being-sold-to-the-new-york-times-298732",
      "published": "2026-12-11T02:32:37Z",
      "summary": "",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Scott F. Heron, UNESCO Chair on Climate Change Variability of Natural and Cultural Heritage and Professor in Physics, James Cook University"
-    },
-    {
-     "title": "Will new Israeli leader Gadi Eisenkot give the stalled Gaza peace process renewed life?",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/will-new-israeli-leader-gadi-eisenkot-give-the-stalled-gaza-peace-process-renewed-life-298361",
-     "published": "2026-12-10T23:00:59Z",
-     "summary": "",
-     "stale": false,
-     "author": "Michelle Burgis-Kasthala, Professor of International Law, La Trobe University"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Politics with Michelle Grattan: Jim Chalmers on his budget juggle",
+   "published": "2026-12-11 04:23 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Letterboxd is an online haven for film fans. Will it survive being sold to the New York Times?",
    "published": "2026-12-11 02:32 UTC"
   },
@@ -933,12 +939,6 @@
    "source": "The Conversation",
    "title": "A severe heat wave – and more bleaching – likely for the Great Barrier Reef",
    "published": "2026-12-10 23:18 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Will new Israeli leader Gadi Eisenkot give the stalled Gaza peace process renewed life?",
-   "published": "2026-12-10 23:00 UTC"
   },
   {
    "region": "Oceania",
