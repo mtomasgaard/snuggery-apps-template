@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-11T00:01:27Z",
+ "generatedAt": "2026-12-11T01:01:20Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "A new way of feeling alive: in Book of Hours, artists and writers reflect on our uncertain moment",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/a-new-way-of-feeling-alive-in-book-of-hours-artists-and-writers-reflect-on-our-uncertain-moment-297529",
+     "published": "2026-12-11T00:11:20Z",
+     "summary": "",
+     "stale": false,
+     "author": "Jen Webb, Distinguished Professor Emerita of Creative Practice, Faculty of Arts and Design, University of Canberra"
+    },
+    {
      "title": "Companies are failing to protect personal data. ‘Solid pods’ let you control it yourself",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Scott F. Heron, UNESCO Chair on Climate Change Variability of Natural and Cultural Heritage and Professor in Physics, James Cook University"
-    },
-    {
-     "title": "Will new Israeli leader Gadi Eisenkot give the stalled Gaza peace process renewed life?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/will-new-israeli-leader-gadi-eisenkot-give-the-stalled-gaza-peace-process-renewed-life-298361",
-     "published": "2026-12-10T23:00:59Z",
-     "summary": "",
-     "stale": false,
-     "author": "Michelle Burgis-Kasthala, Professor of International Law, La Trobe University"
     },
     {
      "title": "All Blacks score a record sponsorship – but can NZ Rugby sustain its domestic game?",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "A new way of feeling alive: in Book of Hours, artists and writers reflect on our uncertain moment",
+   "published": "2026-12-11 00:11 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Companies are failing to protect personal data. ‘Solid pods’ let you control it yourself",
    "published": "2026-12-10 23:24 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "A severe heat wave – and more bleaching – likely for the Great Barrier Reef",
    "published": "2026-12-10 23:18 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Will new Israeli leader Gadi Eisenkot give the stalled Gaza peace process renewed life?",
-   "published": "2026-12-10 23:00 UTC"
   },
   {
    "region": "Oceania",
