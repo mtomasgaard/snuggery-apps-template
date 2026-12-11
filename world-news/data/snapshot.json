@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-11T02:01:28Z",
+ "generatedAt": "2026-12-11T03:01:21Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Letterboxd is an online haven for film fans. Will it survive being sold to the New York Times?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/letterboxd-is-an-online-haven-for-film-fans-will-it-survive-being-sold-to-the-new-york-times-298732",
+     "published": "2026-12-11T02:32:37Z",
+     "summary": "",
+     "stale": false,
+     "author": "Bradley J. Dixon, Lecturer in Media Studies, RMIT University"
+    },
+    {
      "title": "The government’s budget savings are modest. It could have done more",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Jen Webb, Distinguished Professor Emerita of Creative Practice, Faculty of Arts and Design, University of Canberra"
-    },
-    {
-     "title": "Companies are failing to protect personal data. ‘Solid pods’ let you control it yourself",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/companies-are-failing-to-protect-personal-data-solid-pods-let-you-control-it-yourself-298719",
-     "published": "2026-12-10T23:24:42Z",
-     "summary": "",
-     "stale": false,
-     "author": "Graham Williams, Chief Scientist, Software Innovation Institute and Professor, School of Computing, Australian National University"
     },
     {
      "title": "A severe heat wave – and more bleaching – likely for the Great Barrier Reef",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Letterboxd is an online haven for film fans. Will it survive being sold to the New York Times?",
+   "published": "2026-12-11 02:32 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "The government’s budget savings are modest. It could have done more",
    "published": "2026-12-11 01:15 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "A new way of feeling alive: in Book of Hours, artists and writers reflect on our uncertain moment",
    "published": "2026-12-11 00:11 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Companies are failing to protect personal data. ‘Solid pods’ let you control it yourself",
-   "published": "2026-12-10 23:24 UTC"
   },
   {
    "region": "Oceania",
