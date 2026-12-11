@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-11T01:01:20Z",
+ "generatedAt": "2026-12-11T02:01:28Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "The government’s budget savings are modest. It could have done more",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/the-governments-budget-savings-are-modest-it-could-have-done-more-298714",
+     "published": "2026-12-11T01:15:50Z",
+     "summary": "",
+     "stale": false,
+     "author": "Stephen Bartos, Professor of Economics, University of Canberra"
+    },
+    {
      "title": "A new way of feeling alive: in Book of Hours, artists and writers reflect on our uncertain moment",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -451,7 +461,7 @@
     {
      "title": "A severe heat wave – and more bleaching – likely for the Great Barrier Reef",
      "source": "The Conversation",
-     "feed": "tc-au",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/a-severe-heat-wave-and-more-bleaching-likely-for-the-great-barrier-reef-298358",
      "published": "2026-12-10T23:18:24Z",
      "summary": "",
@@ -459,24 +469,14 @@
      "author": "Scott F. Heron, UNESCO Chair on Climate Change Variability of Natural and Cultural Heritage and Professor in Physics, James Cook University"
     },
     {
-     "title": "All Blacks score a record sponsorship – but can NZ Rugby sustain its domestic game?",
+     "title": "Will new Israeli leader Gadi Eisenkot give the stalled Gaza peace process renewed life?",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/all-blacks-score-a-record-sponsorship-but-can-nz-rugby-sustain-its-domestic-game-298488",
-     "published": "2026-12-10T22:03:16Z",
+     "link": "https://theconversation.com/will-new-israeli-leader-gadi-eisenkot-give-the-stalled-gaza-peace-process-renewed-life-298361",
+     "published": "2026-12-10T23:00:59Z",
      "summary": "",
      "stale": false,
-     "author": "Hoani Smith, Lecturer in Sport Management and Sport Science, Lincoln University, New Zealand; University of Southern Queensland"
-    },
-    {
-     "title": "Older LGBTQ+ people face twice the risk of abuse – prevention should be a priority",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/older-lgbtq-people-face-twice-the-risk-of-abuse-prevention-should-be-a-priority-298119",
-     "published": "2026-12-10T19:08:21Z",
-     "summary": "",
-     "stale": false,
-     "author": "Kathy Peri, Senior Lecturer in Nursing, University of Auckland, University of Auckland, Waipapa Taumata Rau"
+     "author": "Michelle Burgis-Kasthala, Professor of International Law, La Trobe University"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "The government’s budget savings are modest. It could have done more",
+   "published": "2026-12-11 01:15 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "A new way of feeling alive: in Book of Hours, artists and writers reflect on our uncertain moment",
    "published": "2026-12-11 00:11 UTC"
   },
@@ -931,14 +937,8 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "All Blacks score a record sponsorship – but can NZ Rugby sustain its domestic game?",
-   "published": "2026-12-10 22:03 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Older LGBTQ+ people face twice the risk of abuse – prevention should be a priority",
-   "published": "2026-12-10 19:08 UTC"
+   "title": "Will new Israeli leader Gadi Eisenkot give the stalled Gaza peace process renewed life?",
+   "published": "2026-12-10 23:00 UTC"
   },
   {
    "region": "Oceania",
