@@ -1,12 +1,21 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-11T11:01:43Z",
+ "generatedAt": "2026-12-11T12:01:38Z",
  "regions": [
   {
    "key": "europe",
    "name": "Europe",
    "stale": false,
    "items": [
+    {
+     "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+     "source": "UN News",
+     "feed": "un-europe",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168983",
+     "published": "2026-12-10T12:00:00Z",
+     "summary": "The UN can put in place a mechanism to allow grain, fertilizer and other critical commodities to move across the Black Sea, but only if the parties have the political will, the head of the UN Office for Project Services…",
+     "stale": false
+    },
     {
      "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
      "source": "UN News",
@@ -25,15 +34,6 @@
      "summary": "In Bosnia and Herzegovina, the enduring need for full recognition of wartime sexual violence survivors remains, including legal rights for children born of wartime sexual violence and inclusive, permanent memorials.",
      "stale": false,
      "author": "Balkan Diskurs"
-    },
-    {
-     "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
-     "source": "UN News",
-     "feed": "un-europe",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168957",
-     "published": "2026-12-08T12:00:00Z",
-     "summary": "Children in Ukraine are facing their deadliest winter yet since Russia’s full-scale invasion in 2022, with intensifying drone attacks, strikes on energy infrastructure and long power cuts impacting millions, the UN…",
-     "stale": false
     },
     {
      "title": "Serbia has changed; now democracy must take root",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "The African humanist tradition undergirding Nobel Peace laureate Navi Pillay’s career in justice",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/the-african-humanist-tradition-undergirding-nobel-peace-laureate-navi-pillays-career-in-justice-295818",
+     "published": "2026-12-11T11:42:52Z",
+     "summary": "",
+     "stale": false,
+     "author": "Sindiso Mnisi, Professor of Legal Studies, UMass Amherst"
+    },
+    {
      "title": "How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government",
      "source": "Global Voices",
      "feed": "gv-latin-america",
@@ -111,16 +121,6 @@
      "summary": "",
      "stale": false,
      "author": "Chris Ray, Research Associate, Institute of Arctic and Alpine Research, University of Colorado Boulder"
-    },
-    {
-     "title": "Supreme Court considers the AR-15 ban and the purposes of the 2nd Amendment – what do the oral arguments tell us?",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/supreme-court-considers-the-ar-15-ban-and-the-purposes-of-the-2nd-amendment-what-do-the-oral-arguments-tell-us-298186",
-     "published": "2026-12-10T13:16:59Z",
-     "summary": "",
-     "stale": false,
-     "author": "Morgan Marietta, Professor of American Civics, University of Tennessee"
     },
     {
      "title": "Is Latin America ready to grow old?",
@@ -673,6 +673,12 @@
   {
    "region": "Europe",
    "source": "UN News",
+   "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+   "published": "2026-12-10 12:00 UTC"
+  },
+  {
+   "region": "Europe",
+   "source": "UN News",
    "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
    "published": "2026-12-09 12:00 UTC"
   },
@@ -681,12 +687,6 @@
    "source": "Global Voices",
    "title": "Despite progress, recognition for survivors of wartime sexual violence in Bosnia remains uneven",
    "published": "2026-12-09 06:11 UTC"
-  },
-  {
-   "region": "Europe",
-   "source": "UN News",
-   "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
-   "published": "2026-12-08 12:00 UTC"
   },
   {
    "region": "Europe",
@@ -720,6 +720,12 @@
   },
   {
    "region": "Americas",
+   "source": "The Conversation",
+   "title": "The African humanist tradition undergirding Nobel Peace laureate Navi Pillay’s career in justice",
+   "published": "2026-12-11 11:42 UTC"
+  },
+  {
+   "region": "Americas",
    "source": "Global Voices",
    "title": "How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government",
    "published": "2026-12-10 16:30 UTC"
@@ -729,12 +735,6 @@
    "source": "The Conversation",
    "title": "Pikas could disappear from Rocky Mountain National Park this century",
    "published": "2026-12-10 13:33 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "The Conversation",
-   "title": "Supreme Court considers the AR-15 ban and the purposes of the 2nd Amendment – what do the oral arguments tell us?",
-   "published": "2026-12-10 13:16 UTC"
   },
   {
    "region": "Americas",
