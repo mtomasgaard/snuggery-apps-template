@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-11T06:01:34Z",
+ "generatedAt": "2026-12-11T07:01:29Z",
  "regions": [
   {
    "key": "europe",
@@ -344,6 +344,16 @@
    "stale": false,
    "items": [
     {
+     "title": "The O’Shen Wave and its implications for Taiwan’s 2026 local elections",
+     "source": "Global Voices",
+     "feed": "gv-east-asia",
+     "link": "https://globalvoices.org/2026/12/11/the-oshen-wave-and-its-implications-for-taiwans-2026-local-elections/",
+     "published": "2026-12-11T06:28:51Z",
+     "summary": "”We can lose an election, but we must not lose Taiwan’s democracy.” Trading division for dialogue, Puma Shen’s campaign reaffirmed Taiwan’s democratic resilience.",
+     "stale": false,
+     "author": "Yanne C."
+    },
+    {
      "title": "Security Council LIVE: Afghanistan in the spotlight",
      "source": "UN News",
      "feed": "un-asia-pacific",
@@ -400,16 +410,6 @@
      "summary": "AI-generated deepfakes are being used to impersonate doctors and public figures in fake medicine advertisements. Despite arrests, weak platform enforcement and limited digital literacy leave consumers vulnerable.",
      "stale": false,
      "author": "Masudul Zarif"
-    },
-    {
-     "title": "A veteran labour rights activist discusses Hong Kong’s high construction industry fatality rate",
-     "source": "Global Voices",
-     "feed": "gv-east-asia",
-     "link": "https://globalvoices.org/2026/12/02/a-veteran-labour-rights-activist-discusses-hong-kongs-high-construction-industry-fatality-rate/",
-     "published": "2026-12-02T08:18:15Z",
-     "summary": "Global Voices interviewed Fay Siu, director of the Association for the Rights of Industrial Accident Victims, to get the labour rights activist's opinion on Hong Kong’s poor construction safety track record.",
-     "stale": false,
-     "author": "Oiwan Lam"
     },
     {
      "title": "Netflix to debut first Pakistani original series amid a silent ban in India",
@@ -864,6 +864,12 @@
   },
   {
    "region": "Asia",
+   "source": "Global Voices",
+   "title": "The O’Shen Wave and its implications for Taiwan’s 2026 local elections",
+   "published": "2026-12-11 06:28 UTC"
+  },
+  {
+   "region": "Asia",
    "source": "UN News",
    "title": "Security Council LIVE: Afghanistan in the spotlight",
    "published": "2026-12-10 12:00 UTC"
@@ -897,12 +903,6 @@
    "source": "Global Voices",
    "title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
    "published": "2026-12-04 08:06 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "Global Voices",
-   "title": "A veteran labour rights activist discusses Hong Kong’s high construction industry fatality rate",
-   "published": "2026-12-02 08:18 UTC"
   },
   {
    "region": "Asia",
