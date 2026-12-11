@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-11T15:01:32Z",
+ "generatedAt": "2026-12-11T16:01:26Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,15 @@
    "stale": false,
    "items": [
     {
+     "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168985",
+     "published": "2026-12-11T12:00:00Z",
+     "summary": "The UN Security Council will hear on Friday the latest updates on efforts to tackle the scourge of the Lord’s Resistance Army (LRA) and other armed groups that have been spreading terror and lawlessness in Central…",
+     "stale": false
+    },
+    {
      "title": "Ebola de Bundibugyo : trois vaccins candidats face à une épidémie sans précédent",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -223,15 +232,6 @@
      "summary": "CPHIA 2026, held in Addis Ababa from November 23–27 2026, delivered a clear message: Health sovereignty cannot be declared; it must be budgeted.",
      "stale": false,
      "author": "Laura"
-    },
-    {
-     "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168970",
-     "published": "2026-12-09T12:00:00Z",
-     "summary": "At a UN Security Council meeting on Wednesday, the head of the World Health Organization called for a six-month humanitarian truce in the Democratic Republic of Congo (DRC) to allow health teams to contain the deadly…",
-     "stale": false
     },
     {
      "title": "Capital flows while people are sidelined in China–Africa cooperation",
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "UN News",
+   "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
+   "published": "2026-12-11 12:00 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "The Conversation",
    "title": "Ebola de Bundibugyo : trois vaccins candidats face à une épidémie sans précédent",
    "published": "2026-12-11 09:32 UTC"
@@ -795,12 +801,6 @@
    "source": "Global Voices",
    "title": "CPHIA 2026: Budgets ultimately determine African health sovereignty",
    "published": "2026-12-10 08:29 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
-   "published": "2026-12-09 12:00 UTC"
   },
   {
    "region": "Africa",
