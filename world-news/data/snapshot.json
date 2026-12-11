@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-11T21:01:34Z",
+ "generatedAt": "2026-12-11T22:01:25Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,15 @@
    "stale": false,
    "items": [
     {
+     "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168991",
+     "published": "2026-12-11T12:00:00Z",
+     "summary": "Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.",
+     "stale": false
+    },
+    {
      "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
      "source": "UN News",
      "feed": "un-africa",
@@ -212,15 +221,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168980",
      "published": "2026-12-10T12:00:00Z",
      "summary": "A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year’s lean season, after dry spells and conflict wrecked this year’s harvest, three UN agencies warned…",
-     "stale": false
-    },
-    {
-     "title": "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168960",
-     "published": "2026-12-10T12:00:00Z",
-     "summary": "Thabisa Msakwiza was just 14 when her childhood was suddenly upended. Pregnant by a fellow student, the Malawian schoolgirl was swiftly forced into marriage – and instead of staying in school as planned, she became a…",
      "stale": false
     },
     {
@@ -769,6 +769,12 @@
   {
    "region": "Africa",
    "source": "UN News",
+   "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+   "published": "2026-12-11 12:00 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "UN News",
    "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
    "published": "2026-12-11 12:00 UTC"
   },
@@ -788,12 +794,6 @@
    "region": "Africa",
    "source": "UN News",
    "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
-   "published": "2026-12-10 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
    "published": "2026-12-10 12:00 UTC"
   },
   {
