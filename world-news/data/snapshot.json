@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-10T23:01:25Z",
+ "generatedAt": "2026-12-11T00:01:27Z",
  "regions": [
   {
    "key": "europe",
@@ -349,7 +349,7 @@
      "feed": "un-asia-pacific",
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168975",
      "published": "2026-12-10T12:00:00Z",
-     "summary": "Amid sporadic deadly violence, soaring opium production, growing hunger and rising calls for the Taliban to end discriminatory restrictions against women and girls, the UN Security Council will focus on Afghanistan on…",
+     "summary": "Amid sporadic deadly violence, soaring opium production, growing hunger and rising calls for the Taliban to end discriminatory restrictions against women and girls, the UN Security Council focused on Afghanistan on…",
      "stale": false
     },
     {
@@ -429,24 +429,44 @@
    "stale": false,
    "items": [
     {
-     "title": "All Blacks score a record sponsorship – but can NZ Rugby sustain its domestic game?",
+     "title": "Companies are failing to protect personal data. ‘Solid pods’ let you control it yourself",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/companies-are-failing-to-protect-personal-data-solid-pods-let-you-control-it-yourself-298719",
+     "published": "2026-12-10T23:24:42Z",
+     "summary": "",
+     "stale": false,
+     "author": "Graham Williams, Chief Scientist, Software Innovation Institute and Professor, School of Computing, Australian National University"
+    },
+    {
+     "title": "A severe heat wave – and more bleaching – likely for the Great Barrier Reef",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/a-severe-heat-wave-and-more-bleaching-likely-for-the-great-barrier-reef-298358",
+     "published": "2026-12-10T23:18:24Z",
+     "summary": "",
+     "stale": false,
+     "author": "Scott F. Heron, UNESCO Chair on Climate Change Variability of Natural and Cultural Heritage and Professor in Physics, James Cook University"
+    },
+    {
+     "title": "Will new Israeli leader Gadi Eisenkot give the stalled Gaza peace process renewed life?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/will-new-israeli-leader-gadi-eisenkot-give-the-stalled-gaza-peace-process-renewed-life-298361",
+     "published": "2026-12-10T23:00:59Z",
+     "summary": "",
+     "stale": false,
+     "author": "Michelle Burgis-Kasthala, Professor of International Law, La Trobe University"
+    },
+    {
+     "title": "All Blacks score a record sponsorship – but can NZ Rugby sustain its domestic game?",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/all-blacks-score-a-record-sponsorship-but-can-nz-rugby-sustain-its-domestic-game-298488",
      "published": "2026-12-10T22:03:16Z",
      "summary": "",
      "stale": false,
      "author": "Hoani Smith, Lecturer in Sport Management and Sport Science, Lincoln University, New Zealand; University of Southern Queensland"
-    },
-    {
-     "title": "Chalmers says $13.2 billion in net savings in budget update targets infrastructure, home batteries and NDIS",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/chalmers-says-13-2-billion-in-net-savings-in-budget-update-targets-infrastructure-home-batteries-and-ndis-298504",
-     "published": "2026-12-10T21:37:01Z",
-     "summary": "",
-     "stale": false,
-     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
     },
     {
      "title": "Older LGBTQ+ people face twice the risk of abuse – prevention should be a priority",
@@ -457,26 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Kathy Peri, Senior Lecturer in Nursing, University of Auckland, University of Auckland, Waipapa Taumata Rau"
-    },
-    {
-     "title": "‘It’s not fair!’: how to respond to your child’s meltdown in public",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/its-not-fair-how-to-respond-to-your-childs-meltdown-in-public-297492",
-     "published": "2026-12-10T19:07:42Z",
-     "summary": "",
-     "stale": false,
-     "author": "Michelle Andrews Luke, Educational and Developmental Psychologist and Course Coordinator, Master of Psychology (Educational and Developmental), The University…"
-    },
-    {
-     "title": "‘Earthquake’ or even ‘revolution’ – 2026 provided upheaval and discontent in Australian politics",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/earthquake-or-even-revolution-2026-provided-upheaval-and-discontent-in-australian-politics-296507",
-     "published": "2026-12-10T19:05:44Z",
-     "summary": "",
-     "stale": false,
-     "author": "Frank Bongiorno, Director, Vice-Chancellor's Centre of Public Ideas (CoPI) and Donald Horne Professor of History and Public Ideas, University of Canberra"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -913,32 +913,32 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Companies are failing to protect personal data. ‘Solid pods’ let you control it yourself",
+   "published": "2026-12-10 23:24 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "A severe heat wave – and more bleaching – likely for the Great Barrier Reef",
+   "published": "2026-12-10 23:18 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Will new Israeli leader Gadi Eisenkot give the stalled Gaza peace process renewed life?",
+   "published": "2026-12-10 23:00 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "All Blacks score a record sponsorship – but can NZ Rugby sustain its domestic game?",
    "published": "2026-12-10 22:03 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Chalmers says $13.2 billion in net savings in budget update targets infrastructure, home batteries and NDIS",
-   "published": "2026-12-10 21:37 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
    "title": "Older LGBTQ+ people face twice the risk of abuse – prevention should be a priority",
    "published": "2026-12-10 19:08 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "‘It’s not fair!’: how to respond to your child’s meltdown in public",
-   "published": "2026-12-10 19:07 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "‘Earthquake’ or even ‘revolution’ – 2026 provided upheaval and discontent in Australian politics",
-   "published": "2026-12-10 19:05 UTC"
   },
   {
    "region": "Oceania",
