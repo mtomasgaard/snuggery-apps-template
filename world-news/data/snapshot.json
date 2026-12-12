@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-12T17:01:29Z",
+ "generatedAt": "2026-12-12T18:01:29Z",
  "regions": [
   {
    "key": "europe",
@@ -261,6 +261,15 @@
    "stale": false,
    "items": [
     {
+     "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168987",
+     "published": "2026-12-12T12:00:00Z",
+     "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
+     "stale": false
+    },
+    {
      "title": "Security Council LIVE: Syria’s fragile progress",
      "source": "UN News",
      "feed": "un-middle-east",
@@ -295,15 +304,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168949",
      "published": "2026-12-07T12:00:00Z",
      "summary": "The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran’s nuclear programme.",
-     "stale": false
-    },
-    {
-     "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168950",
-     "published": "2026-12-07T12:00:00Z",
-     "summary": "The UN General Assembly on Monday adopted a resolution reaffirming its support for the UN agency for Palestine refugees (UNRWA), demanding that Israel lift restrictions on its operations and urging Member States to…",
      "stale": false
     },
     {
@@ -817,6 +817,12 @@
   {
    "region": "Middle East",
    "source": "UN News",
+   "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+   "published": "2026-12-12 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
+   "source": "UN News",
    "title": "Security Council LIVE: Syria’s fragile progress",
    "published": "2026-12-11 12:00 UTC"
   },
@@ -836,12 +842,6 @@
    "region": "Middle East",
    "source": "UN News",
    "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
-   "published": "2026-12-07 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
    "published": "2026-12-07 12:00 UTC"
   },
   {
