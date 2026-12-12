@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-12T22:01:18Z",
+ "generatedAt": "2026-12-12T23:01:22Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Trump’s G20 arrives with notable absences and low expectations – but it could signal a future of smaller, more focused summits",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/trumps-g20-arrives-with-notable-absences-and-low-expectations-but-it-could-signal-a-future-of-smaller-more-focused-summits-298808",
+     "published": "2026-12-12T22:03:18Z",
+     "summary": "",
+     "stale": false,
+     "author": "Tamar Gutner, Professor of Politics, Governance & Economics, American University School of International Service"
+    },
+    {
      "title": "The AI Policy of The Conversation U.S.",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Beth Daley, Executive Editor and General Manager, The Conversation"
-    },
-    {
-     "title": "Why blaming unvaccinated rural communities for the measles outbreak misses the problem – and maybe even the solution",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/why-blaming-unvaccinated-rural-communities-for-the-measles-outbreak-misses-the-problem-and-maybe-even-the-solution-298125",
-     "published": "2026-12-11T13:27:15Z",
-     "summary": "",
-     "stale": false,
-     "author": "Tristan Sharratt, Clinical Lecturer in Nursing, Binghamton University, State University of New York"
     },
     {
      "title": "How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "The AI Policy of The Conversation U.S.",
-   "published": "2026-12-11 14:01 UTC"
+   "title": "Trump’s G20 arrives with notable absences and low expectations – but it could signal a future of smaller, more focused summits",
+   "published": "2026-12-12 22:03 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Why blaming unvaccinated rural communities for the measles outbreak misses the problem – and maybe even the solution",
-   "published": "2026-12-11 13:27 UTC"
+   "title": "The AI Policy of The Conversation U.S.",
+   "published": "2026-12-11 14:01 UTC"
   },
   {
    "region": "Americas",
