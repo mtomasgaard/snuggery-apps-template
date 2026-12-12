@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-12T14:01:19Z",
+ "generatedAt": "2026-12-12T15:01:23Z",
  "regions": [
   {
    "key": "europe",
@@ -261,6 +261,15 @@
    "stale": false,
    "items": [
     {
+     "title": "Security Council LIVE: Syria’s fragile progress",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168990",
+     "published": "2026-12-11T12:00:00Z",
+     "summary": "Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war. The Security Council heard the…",
+     "stale": false
+    },
+    {
      "title": "Bahrain’s Nabeel Rajab: Milestones in a remarkable human rights career and a transnational legacy",
      "source": "Global Voices",
      "feed": "gv-west-asia",
@@ -295,15 +304,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168950",
      "published": "2026-12-07T12:00:00Z",
      "summary": "The UN General Assembly on Monday adopted a resolution reaffirming its support for the UN agency for Palestine refugees (UNRWA), demanding that Israel lift restrictions on its operations and urging Member States to…",
-     "stale": false
-    },
-    {
-     "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168946",
-     "published": "2026-12-07T12:00:00Z",
-     "summary": "Despite the massive destruction of war all around them, schoolchildren in the southern Lebanon village of Zawtar al-Gharbiyeh are eager to catch up on all the lessons they have missed, because of the Hezbollah-Israel…",
      "stale": false
     },
     {
@@ -816,6 +816,12 @@
   },
   {
    "region": "Middle East",
+   "source": "UN News",
+   "title": "Security Council LIVE: Syria’s fragile progress",
+   "published": "2026-12-11 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
    "source": "Global Voices",
    "title": "Bahrain’s Nabeel Rajab: Milestones in a remarkable human rights career and a transnational legacy",
    "published": "2026-12-08 15:16 UTC"
@@ -836,12 +842,6 @@
    "region": "Middle East",
    "source": "UN News",
    "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
-   "published": "2026-12-07 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
    "published": "2026-12-07 12:00 UTC"
   },
   {
