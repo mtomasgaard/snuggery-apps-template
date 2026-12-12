@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-12T01:01:32Z",
+ "generatedAt": "2026-12-12T02:01:22Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Q&A: Meet Kambai Akau, Tyap Language Activist",
+     "source": "Global Voices",
+     "feed": "gv-africa",
+     "link": "https://globalvoices.org/2026/12/12/qa-meet-kambai-akau-tyap-language-activist/",
+     "published": "2026-12-12T01:37:10Z",
+     "summary": "Kambai A̱ka̱u is a minoritized language activist dedicated to the preservation, promotion, and intergenerational transmission of Tyap and other Nenzit (Platoid) languages in Nigeria’s Middle Belt.",
+     "stale": false,
+     "author": "Franca Umasoye Igwe"
+    },
+    {
      "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
      "source": "UN News",
      "feed": "un-africa",
@@ -242,16 +252,6 @@
      "summary": "On December 1, 2026, China announced the extension of its unilateral visa exemption policy through December 31, 2028, for 49 countries, including 35 European countries and not a single African nation included.",
      "stale": false,
      "author": "Jean Sovon"
-    },
-    {
-     "title": "Q&A: Meet Jemima Antwi , Twi Language Activist",
-     "source": "Global Voices",
-     "feed": "gv-africa",
-     "link": "https://globalvoices.org/2026/12/06/qa-meet-jemima-antwi-twi-language-activist/",
-     "published": "2026-12-06T18:16:36Z",
-     "summary": "Jemima Antwi, a Ghanaian Asante woman and advocate for African languages and cultural heritage, shares her journey promoting Twi through digital platforms.",
-     "stale": false,
-     "author": "Franca Umasoye Igwe"
     }
    ]
   },
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "Global Voices",
+   "title": "Q&A: Meet Kambai Akau, Tyap Language Activist",
+   "published": "2026-12-12 01:37 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "UN News",
    "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
    "published": "2026-12-11 12:00 UTC"
@@ -807,12 +813,6 @@
    "source": "Global Voices",
    "title": "Capital flows while people are sidelined in China–Africa cooperation",
    "published": "2026-12-07 08:46 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "Global Voices",
-   "title": "Q&A: Meet Jemima Antwi , Twi Language Activist",
-   "published": "2026-12-06 18:16 UTC"
   },
   {
    "region": "Middle East",
