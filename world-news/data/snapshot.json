@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-13T21:01:35Z",
+ "generatedAt": "2026-12-13T22:01:22Z",
  "regions": [
   {
    "key": "europe",
@@ -459,24 +459,24 @@
      "author": "Katherine L. Cooper, Lecturer in Nursing, Western Sydney University"
     },
     {
-     "title": "Letterboxd is an online haven for film fans. Will it survive being sold to the New York Times?",
+     "title": "A year on from the Bondi terror attack, Australia remains divided in grief",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/letterboxd-is-an-online-haven-for-film-fans-will-it-survive-being-sold-to-the-new-york-times-298732",
-     "published": "2026-12-11T02:32:37Z",
+     "link": "https://theconversation.com/a-year-on-from-the-bondi-terror-attack-australia-remains-divided-in-grief-298345",
+     "published": "2026-12-13T18:42:37Z",
      "summary": "",
      "stale": false,
-     "author": "Bradley J. Dixon, Lecturer in Media Studies, RMIT University"
+     "author": "Keiran Hardy, Associate Professor, Griffith Criminology Institute, Griffith University"
     },
     {
-     "title": "A severe heat wave – and more bleaching – likely for the Great Barrier Reef",
+     "title": "Trump’s G20 arrives with notable absences and low expectations – but it could signal a future of smaller, more focused summits",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/a-severe-heat-wave-and-more-bleaching-likely-for-the-great-barrier-reef-298358",
-     "published": "2026-12-10T23:18:24Z",
+     "link": "https://theconversation.com/trumps-g20-arrives-with-notable-absences-and-low-expectations-but-it-could-signal-a-future-of-smaller-more-focused-summits-298808",
+     "published": "2026-12-12T22:03:18Z",
      "summary": "",
      "stale": false,
-     "author": "Scott F. Heron, UNESCO Chair on Climate Change Variability of Natural and Cultural Heritage and Professor in Physics, James Cook University"
+     "author": "Tamar Gutner, Professor of Politics, Governance & Economics, American University School of International Service"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -931,14 +931,14 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Letterboxd is an online haven for film fans. Will it survive being sold to the New York Times?",
-   "published": "2026-12-11 02:32 UTC"
+   "title": "A year on from the Bondi terror attack, Australia remains divided in grief",
+   "published": "2026-12-13 18:42 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "A severe heat wave – and more bleaching – likely for the Great Barrier Reef",
-   "published": "2026-12-10 23:18 UTC"
+   "title": "Trump’s G20 arrives with notable absences and low expectations – but it could signal a future of smaller, more focused summits",
+   "published": "2026-12-12 22:03 UTC"
   },
   {
    "region": "Oceania",
