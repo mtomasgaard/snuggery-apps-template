@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-13T11:01:27Z",
+ "generatedAt": "2026-12-13T12:01:23Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,26 @@
    "stale": false,
    "items": [
     {
+     "title": "Nigeria’s 2027 elections: five essential reads on what’s at stake",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/nigerias-2027-elections-five-essential-reads-on-whats-at-stake-298809",
+     "published": "2026-12-13T11:03:46Z",
+     "summary": "",
+     "stale": false,
+     "author": "Adejuwon Soyinka, Regional Editor West Africa, The Conversation"
+    },
+    {
+     "title": "Nigeria’s 2027 elections: three urgent steps to protect voters and electoral integrity",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/nigerias-2027-elections-three-urgent-steps-to-protect-voters-and-electoral-integrity-297565",
+     "published": "2026-12-13T11:03:07Z",
+     "summary": "",
+     "stale": false,
+     "author": "Onyedikachi Madueke, Postdoctoral Research Fellow, University of Edinburgh"
+    },
+    {
      "title": "Q&A: Meet Kambai Akau, Tyap Language Activist",
      "source": "Global Voices",
      "feed": "gv-africa",
@@ -203,26 +223,6 @@
      "published": "2026-12-11T12:00:00Z",
      "summary": "The UN Security Council heard on Friday the latest updates on efforts to tackle the scourge of the Lord’s Resistance Army (LRA) and other armed groups that have been spreading terror and lawlessness in Central Africa.",
      "stale": false
-    },
-    {
-     "title": "Ebola de Bundibugyo : trois vaccins candidats face à une épidémie sans précédent",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/ebola-de-bundibugyo-trois-vaccins-candidats-face-a-une-epidemie-sans-precedent-298766",
-     "published": "2026-12-11T09:32:47Z",
-     "summary": "",
-     "stale": false,
-     "author": "Shirin Ashraf, Postdoctoral Researcher, MRC-Centre for Virus Research, University of Glasgow"
-    },
-    {
-     "title": "How the slave trade turned human skin into paperwork – and how Africans defied it",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/how-the-slave-trade-turned-human-skin-into-paperwork-and-how-africans-defied-it-297804",
-     "published": "2026-12-10T16:13:51Z",
-     "summary": "",
-     "stale": false,
-     "author": "Aldair Rodrigues, Associate professor, Universidade Estadual de Campinas (Unicamp)"
     },
     {
      "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
@@ -768,6 +768,18 @@
   },
   {
    "region": "Africa",
+   "source": "The Conversation",
+   "title": "Nigeria’s 2027 elections: five essential reads on what’s at stake",
+   "published": "2026-12-13 11:03 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "The Conversation",
+   "title": "Nigeria’s 2027 elections: three urgent steps to protect voters and electoral integrity",
+   "published": "2026-12-13 11:03 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "Global Voices",
    "title": "Q&A: Meet Kambai Akau, Tyap Language Activist",
    "published": "2026-12-12 01:37 UTC"
@@ -783,18 +795,6 @@
    "source": "UN News",
    "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
    "published": "2026-12-11 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "Ebola de Bundibugyo : trois vaccins candidats face à une épidémie sans précédent",
-   "published": "2026-12-11 09:32 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "How the slave trade turned human skin into paperwork – and how Africans defied it",
-   "published": "2026-12-10 16:13 UTC"
   },
   {
    "region": "Africa",
