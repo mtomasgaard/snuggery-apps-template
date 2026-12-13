@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-13T19:01:41Z",
+ "generatedAt": "2026-12-13T20:01:18Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,15 @@
    "stale": false,
    "items": [
     {
+     "title": "Treating malnutrition, one child at a time in central Haiti",
+     "source": "UN News",
+     "feed": "un-americas",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168986",
+     "published": "2026-12-13T12:00:00Z",
+     "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
+     "stale": false
+    },
+    {
      "title": "Trump’s G20 arrives with notable absences and low expectations – but it could signal a future of smaller, more focused summits",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -158,15 +167,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/11/1168864",
      "published": "2026-11-24T12:00:00Z",
      "summary": "UN Secretary-General António Guterres has commended Colombia for progress achieved in the decade since a landmark accord known as the Final Peace Agreement ended more than 50 years of insurgency but stressed the need to…",
-     "stale": false
-    },
-    {
-     "title": "Guterres laments COP31 outcome, urges climate justice from Barbados",
-     "source": "UN News",
-     "feed": "un-americas",
-     "link": "https://news.un.org/feed/view/en/story/2026/11/1168856",
-     "published": "2026-11-22T12:00:00Z",
-     "summary": "Secretary-General António Guterres on Sunday expressed deep disappointment over the collapse of COP31 climate negotiations, using a visit to Barbados to call for stronger action on fossil fuels, climate finance and…",
      "stale": false
     }
    ]
@@ -429,14 +429,34 @@
    "stale": false,
    "items": [
     {
-     "title": "Politics with Michelle Grattan: Jim Chalmers on his budget juggle",
+     "title": "How to be thoughtful about the toys you choose for children this Christmas",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/politics-with-michelle-grattan-jim-chalmers-on-his-budget-juggle-298969",
-     "published": "2026-12-11T04:23:31Z",
+     "link": "https://theconversation.com/how-to-be-thoughtful-about-the-toys-you-choose-for-children-this-christmas-298496",
+     "published": "2026-12-13T18:44:05Z",
      "summary": "",
      "stale": false,
-     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+     "author": "Lisa Kervin, Professor, Early Childhood, Monash University"
+    },
+    {
+     "title": "Love a Christmas gift card? Here’s why retailers love them even more",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/love-a-christmas-gift-card-heres-why-retailers-love-them-even-more-298490",
+     "published": "2026-12-13T18:43:50Z",
+     "summary": "",
+     "stale": false,
+     "author": "Matt Pinnuck, Professor of Financial Accounting, The University of Melbourne"
+    },
+    {
+     "title": "For people in a suicidal crisis, an emergency department can offer hope. But patients don’t always get the care they need",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/for-people-in-a-suicidal-crisis-an-emergency-department-can-offer-hope-but-patients-dont-always-get-the-care-they-need-294857",
+     "published": "2026-12-13T18:43:37Z",
+     "summary": "",
+     "stale": false,
+     "author": "Katherine L. Cooper, Lecturer in Nursing, Western Sydney University"
     },
     {
      "title": "Letterboxd is an online haven for film fans. Will it survive being sold to the New York Times?",
@@ -447,26 +467,6 @@
      "summary": "",
      "stale": false,
      "author": "Bradley J. Dixon, Lecturer in Media Studies, RMIT University"
-    },
-    {
-     "title": "The government’s budget savings are modest. It could have done more",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/the-governments-budget-savings-are-modest-it-could-have-done-more-298714",
-     "published": "2026-12-11T01:15:50Z",
-     "summary": "",
-     "stale": false,
-     "author": "Stephen Bartos, Professor of Economics, University of Canberra"
-    },
-    {
-     "title": "A new way of feeling alive: in Book of Hours, artists and writers reflect on our uncertain moment",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/a-new-way-of-feeling-alive-in-book-of-hours-artists-and-writers-reflect-on-our-uncertain-moment-297529",
-     "published": "2026-12-11T00:11:20Z",
-     "summary": "",
-     "stale": false,
-     "author": "Jen Webb, Distinguished Professor Emerita of Creative Practice, Faculty of Arts and Design, University of Canberra"
     },
     {
      "title": "A severe heat wave – and more bleaching – likely for the Great Barrier Reef",
@@ -720,6 +720,12 @@
   },
   {
    "region": "Americas",
+   "source": "UN News",
+   "title": "Treating malnutrition, one child at a time in central Haiti",
+   "published": "2026-12-13 12:00 UTC"
+  },
+  {
+   "region": "Americas",
    "source": "The Conversation",
    "title": "Trump’s G20 arrives with notable absences and low expectations – but it could signal a future of smaller, more focused summits",
    "published": "2026-12-12 22:03 UTC"
@@ -759,12 +765,6 @@
    "source": "UN News",
    "title": "Colombia: Guterres urges renewed commitment to landmark peace deal",
    "published": "2026-11-24 12:00 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "UN News",
-   "title": "Guterres laments COP31 outcome, urges climate justice from Barbados",
-   "published": "2026-11-22 12:00 UTC"
   },
   {
    "region": "Africa",
@@ -913,26 +913,26 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Politics with Michelle Grattan: Jim Chalmers on his budget juggle",
-   "published": "2026-12-11 04:23 UTC"
+   "title": "How to be thoughtful about the toys you choose for children this Christmas",
+   "published": "2026-12-13 18:44 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Love a Christmas gift card? Here’s why retailers love them even more",
+   "published": "2026-12-13 18:43 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "For people in a suicidal crisis, an emergency department can offer hope. But patients don’t always get the care they need",
+   "published": "2026-12-13 18:43 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
    "title": "Letterboxd is an online haven for film fans. Will it survive being sold to the New York Times?",
    "published": "2026-12-11 02:32 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "The government’s budget savings are modest. It could have done more",
-   "published": "2026-12-11 01:15 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "A new way of feeling alive: in Book of Hours, artists and writers reflect on our uncertain moment",
-   "published": "2026-12-11 00:11 UTC"
   },
   {
    "region": "Oceania",
