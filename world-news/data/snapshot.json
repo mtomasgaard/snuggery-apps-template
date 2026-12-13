@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-13T09:01:21Z",
+ "generatedAt": "2026-12-13T10:01:21Z",
  "regions": [
   {
    "key": "europe",
@@ -344,6 +344,16 @@
    "stale": false,
    "items": [
     {
+     "title": "How remembering Hong Kong’s deadly Tai Po fire became a ‘national security matter’",
+     "source": "Global Voices",
+     "feed": "gv-east-asia",
+     "link": "https://globalvoices.org/2026/12/13/how-remembering-hong-kongs-deadly-tai-po-fire-became-a-national-security-matter/",
+     "published": "2026-12-13T00:00:00Z",
+     "summary": "From arrests to media censorship, HKFP looks back at moments that the narrative around Wang Fuk Court fire was contested and controlled by Hong Kong authorities over the past year.",
+     "stale": false,
+     "author": "Hong Kong Free Press"
+    },
+    {
      "title": "Conservation and justice in an Indian jungle: The pipes outside Bahubali’s forest",
      "source": "Global Voices",
      "feed": "gv-south-asia",
@@ -400,16 +410,6 @@
      "summary": "Despite women's vital roles in fishing, only 2.5 percent of Bangladesh's 1.7 million registered fishers are women. Without these crucial ID cards they miss out on government benefits and support.",
      "stale": false,
      "author": "Maksuda Akter"
-    },
-    {
-     "title": "What China’s state media asks a football tournament to prove",
-     "source": "Global Voices",
-     "feed": "gv-east-asia",
-     "link": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove/",
-     "published": "2026-12-05T08:03:46Z",
-     "summary": "The Atush Cup draws on the Uyghur region’s deep love of football. Its official coverage tells us whose stories Chinese authorities want the public to see.",
-     "stale": false,
-     "author": "Asiye Uyghur"
     },
     {
      "title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
@@ -865,6 +865,12 @@
   {
    "region": "Asia",
    "source": "Global Voices",
+   "title": "How remembering Hong Kong’s deadly Tai Po fire became a ‘national security matter’",
+   "published": "2026-12-13 00:00 UTC"
+  },
+  {
+   "region": "Asia",
+   "source": "Global Voices",
    "title": "Conservation and justice in an Indian jungle: The pipes outside Bahubali’s forest",
    "published": "2026-12-11 18:29 UTC"
   },
@@ -897,12 +903,6 @@
    "source": "Global Voices",
    "title": "How Bangladesh’s women fishers are left unprotected by the state",
    "published": "2026-12-06 08:42 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "Global Voices",
-   "title": "What China’s state media asks a football tournament to prove",
-   "published": "2026-12-05 08:03 UTC"
   },
   {
    "region": "Asia",
