@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-14T01:01:21Z",
+ "generatedAt": "2026-12-14T02:01:34Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Your say: week beginning December 14",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/your-say-week-beginning-december-14-299083",
+     "published": "2026-12-14T00:51:49Z",
+     "summary": "",
+     "stale": false,
+     "author": "Judy Ingham, Social Media Manager, The Conversation"
+    },
+    {
      "title": "7 findings from a cosmic atlas open a new window to the mysteries of the universe",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "John Woinarski, Professor of Conservation Biology, Charles Darwin University"
-    },
-    {
-     "title": "Coalition wins 74 of 88 lower house seats at Victorian election, with just three for Labor",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/coalition-wins-74-of-88-lower-house-seats-at-victorian-election-with-just-three-for-labor-298862",
-     "published": "2026-12-13T22:52:57Z",
-     "summary": "",
-     "stale": false,
-     "author": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne"
     },
     {
      "title": "NZ fossil rewrites the evolutionary history of toothed whales and dolphins – new research",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Your say: week beginning December 14",
+   "published": "2026-12-14 00:51 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "7 findings from a cosmic atlas open a new window to the mysteries of the universe",
    "published": "2026-12-13 23:01 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Has bird flu fizzled out in Australia? No – but the virus hasn’t yet spread as we expected",
    "published": "2026-12-13 22:53 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Coalition wins 74 of 88 lower house seats at Victorian election, with just three for Labor",
-   "published": "2026-12-13 22:52 UTC"
   },
   {
    "region": "Oceania",
