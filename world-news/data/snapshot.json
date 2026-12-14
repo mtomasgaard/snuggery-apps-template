@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-14T22:58:04Z",
+ "generatedAt": "2026-12-14T23:01:32Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "AI-powered toys or trusty old favourites? What young brains need this Christmas",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/ai-powered-toys-or-trusty-old-favourites-what-young-brains-need-this-christmas-296929",
+     "published": "2026-12-14T22:49:24Z",
+     "summary": "",
+     "stale": false,
+     "author": "Miriam McCaleb, Fellow in Public Health, Faculty of Health, University of Canterbury"
+    },
+    {
      "title": "Heat with reach: how, exactly, can an El Niño in the Pacific Ocean drive drought in Australia?",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -441,7 +451,7 @@
     {
      "title": "NZ is transforming its science system – but how will we know if the reforms work?",
      "source": "The Conversation",
-     "feed": "tc-nz",
+     "feed": "tc-au",
      "link": "https://theconversation.com/nz-is-transforming-its-science-system-but-how-will-we-know-if-the-reforms-work-297974",
      "published": "2026-12-14T18:55:59Z",
      "summary": "",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Will Jeffery, Associate Lecturer, Faculty of Arts and Social Sciences, University of Sydney"
-    },
-    {
-     "title": "Is your child finishing primary school? 3 ways to support this big change",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/is-your-child-finishing-primary-school-3-ways-to-support-this-big-change-298877",
-     "published": "2026-12-14T18:49:32Z",
-     "summary": "",
-     "stale": false,
-     "author": "Shane Rogers, Senior Lecturer in Psychology, Edith Cowan University"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "AI-powered toys or trusty old favourites? What young brains need this Christmas",
+   "published": "2026-12-14 22:49 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Heat with reach: how, exactly, can an El Niño in the Pacific Ocean drive drought in Australia?",
    "published": "2026-12-14 18:56 UTC"
   },
@@ -933,12 +939,6 @@
    "source": "The Conversation",
    "title": "It’s a Wonderful Life at 80: this perfect Christmas watch reminds us of the value of our lives",
    "published": "2026-12-14 18:54 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Is your child finishing primary school? 3 ways to support this big change",
-   "published": "2026-12-14 18:49 UTC"
   },
   {
    "region": "Oceania",
