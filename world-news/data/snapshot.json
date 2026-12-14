@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-14T20:01:30Z",
+ "generatedAt": "2026-12-14T21:01:33Z",
  "regions": [
   {
    "key": "europe",
@@ -13,7 +13,7 @@
      "feed": "un-europe",
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168998",
      "published": "2026-12-14T12:00:00Z",
-     "summary": "Russian attacks are ramping up, with intensifying drone attacks and strikes on civilians and growing casualties and widespread damage. The Security Council will hear the latest briefings on developments on the ground in…",
+     "summary": "Russian attacks are ramping up, with intensifying drone attacks and strikes on civilians and growing casualties and widespread damage. On Monday, the Security Council heard the latest briefings on developments on the…",
      "stale": false
     },
     {
