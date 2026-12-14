@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-13T23:01:26Z",
+ "generatedAt": "2026-12-14T00:01:41Z",
  "regions": [
   {
    "key": "europe",
@@ -429,34 +429,44 @@
    "stale": false,
    "items": [
     {
-     "title": "How to be thoughtful about the toys you choose for children this Christmas",
+     "title": "7 findings from a cosmic atlas open a new window to the mysteries of the universe",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/how-to-be-thoughtful-about-the-toys-you-choose-for-children-this-christmas-298496",
-     "published": "2026-12-13T18:44:05Z",
+     "link": "https://theconversation.com/7-findings-from-a-cosmic-atlas-open-a-new-window-to-the-mysteries-of-the-universe-297656",
+     "published": "2026-12-13T23:01:11Z",
      "summary": "",
      "stale": false,
-     "author": "Lisa Kervin, Professor, Early Childhood, Monash University"
+     "author": "Andrew Hopkins, Professor of Astronomy, Macquarie University"
     },
     {
-     "title": "Love a Christmas gift card? Here’s why retailers love them even more",
+     "title": "Has bird flu fizzled out in Australia? No – but the virus hasn’t yet spread as we expected",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/love-a-christmas-gift-card-heres-why-retailers-love-them-even-more-298490",
-     "published": "2026-12-13T18:43:50Z",
+     "link": "https://theconversation.com/has-bird-flu-fizzled-out-in-australia-no-but-the-virus-hasnt-yet-spread-as-we-expected-298873",
+     "published": "2026-12-13T22:53:28Z",
      "summary": "",
      "stale": false,
-     "author": "Matt Pinnuck, Professor of Financial Accounting, The University of Melbourne"
+     "author": "John Woinarski, Professor of Conservation Biology, Charles Darwin University"
     },
     {
-     "title": "For people in a suicidal crisis, an emergency department can offer hope. But patients don’t always get the care they need",
+     "title": "Coalition wins 74 of 88 lower house seats at Victorian election, with just three for Labor",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/for-people-in-a-suicidal-crisis-an-emergency-department-can-offer-hope-but-patients-dont-always-get-the-care-they-need-294857",
-     "published": "2026-12-13T18:43:37Z",
+     "link": "https://theconversation.com/coalition-wins-74-of-88-lower-house-seats-at-victorian-election-with-just-three-for-labor-298862",
+     "published": "2026-12-13T22:52:57Z",
      "summary": "",
      "stale": false,
-     "author": "Katherine L. Cooper, Lecturer in Nursing, Western Sydney University"
+     "author": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne"
+    },
+    {
+     "title": "NZ fossil rewrites the evolutionary history of toothed whales and dolphins – new research",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/nz-fossil-rewrites-the-evolutionary-history-of-toothed-whales-and-dolphins-new-research-298463",
+     "published": "2026-12-13T22:22:00Z",
+     "summary": "",
+     "stale": false,
+     "author": "Felix Georg Marx, Curator of Vertebrates, Museum of New Zealand Te Papa Tongarewa"
     },
     {
      "title": "A year on from the Bondi terror attack, Australia remains divided in grief",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Keiran Hardy, Associate Professor, Griffith Criminology Institute, Griffith University"
-    },
-    {
-     "title": "Trump’s G20 arrives with notable absences and low expectations – but it could signal a future of smaller, more focused summits",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/trumps-g20-arrives-with-notable-absences-and-low-expectations-but-it-could-signal-a-future-of-smaller-more-focused-summits-298808",
-     "published": "2026-12-12T22:03:18Z",
-     "summary": "",
-     "stale": false,
-     "author": "Tamar Gutner, Professor of Politics, Governance & Economics, American University School of International Service"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -913,32 +913,32 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "How to be thoughtful about the toys you choose for children this Christmas",
-   "published": "2026-12-13 18:44 UTC"
+   "title": "7 findings from a cosmic atlas open a new window to the mysteries of the universe",
+   "published": "2026-12-13 23:01 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Love a Christmas gift card? Here’s why retailers love them even more",
-   "published": "2026-12-13 18:43 UTC"
+   "title": "Has bird flu fizzled out in Australia? No – but the virus hasn’t yet spread as we expected",
+   "published": "2026-12-13 22:53 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "For people in a suicidal crisis, an emergency department can offer hope. But patients don’t always get the care they need",
-   "published": "2026-12-13 18:43 UTC"
+   "title": "Coalition wins 74 of 88 lower house seats at Victorian election, with just three for Labor",
+   "published": "2026-12-13 22:52 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "NZ fossil rewrites the evolutionary history of toothed whales and dolphins – new research",
+   "published": "2026-12-13 22:22 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
    "title": "A year on from the Bondi terror attack, Australia remains divided in grief",
    "published": "2026-12-13 18:42 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Trump’s G20 arrives with notable absences and low expectations – but it could signal a future of smaller, more focused summits",
-   "published": "2026-12-12 22:03 UTC"
   },
   {
    "region": "Oceania",
