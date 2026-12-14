@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-14T13:01:42Z",
+ "generatedAt": "2026-12-14T14:01:35Z",
  "regions": [
   {
    "key": "europe",
@@ -8,21 +8,21 @@
    "stale": false,
    "items": [
     {
+     "title": "Serbia: UN official calls for investigation after deadly blast",
+     "source": "UN News",
+     "feed": "un-europe",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168995",
+     "published": "2026-12-14T12:00:00Z",
+     "summary": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and…",
+     "stale": false
+    },
+    {
      "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
      "source": "UN News",
      "feed": "un-europe",
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168983",
      "published": "2026-12-10T12:00:00Z",
      "summary": "The UN can put in place a mechanism to allow grain, fertilizer and other critical commodities to move across the Black Sea, but only if the parties have the political will, the head of the UN Office for Project Services…",
-     "stale": false
-    },
-    {
-     "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
-     "source": "UN News",
-     "feed": "un-europe",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168969",
-     "published": "2026-12-09T12:00:00Z",
-     "summary": "Civilians had gathered in an underground school in Komyshuvakha, a frontline settlement in Ukraine’s Zaporizhzhia region, to collect humanitarian aid on 2 November when Russian aerial glide bombs struck, collapsing the…",
      "stale": false
     },
     {
@@ -93,6 +93,26 @@
    "stale": false,
    "items": [
     {
+     "title": "My smoke alarm expired like a carton of milk – your holiday gadgets don’t have to",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to-297581",
+     "published": "2026-12-14T13:45:54Z",
+     "summary": "",
+     "stale": false,
+     "author": "Aakash Gautam, Assistant Professor at the School of Computing and Information, University of Pittsburgh"
+    },
+    {
+     "title": "The Gordie Howe International Bridge is reshaping the flow of trade and travel between the US and Canada – the first 4 months of data",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/the-gordie-howe-international-bridge-is-reshaping-the-flow-of-trade-and-travel-between-the-us-and-canada-the-first-4-months-of-data-295060",
+     "published": "2026-12-14T13:45:37Z",
+     "summary": "",
+     "stale": false,
+     "author": "Robert W Pfaff, Assistant Professor of Urban Planning and Development, Iowa State University"
+    },
+    {
      "title": "How corporate control of seeds threatens farmers’ autonomy in Bolivia",
      "source": "Global Voices",
      "feed": "gv-latin-america",
@@ -110,26 +130,6 @@
      "published": "2026-12-13T12:00:00Z",
      "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
      "stale": false
-    },
-    {
-     "title": "Trump’s G20 arrives with notable absences and low expectations – but it could signal a future of smaller, more focused summits",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/trumps-g20-arrives-with-notable-absences-and-low-expectations-but-it-could-signal-a-future-of-smaller-more-focused-summits-298808",
-     "published": "2026-12-12T22:03:18Z",
-     "summary": "",
-     "stale": false,
-     "author": "Tamar Gutner, Professor of Politics, Governance & Economics, American University School of International Service"
-    },
-    {
-     "title": "The AI Policy of The Conversation U.S.",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/the-ai-policy-of-the-conversation-u-s-299032",
-     "published": "2026-12-11T14:01:32Z",
-     "summary": "",
-     "stale": false,
-     "author": "Beth Daley, Executive Editor and General Manager, The Conversation"
     },
     {
      "title": "How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Why do some people migrate, even risking their lives to leave home, while others stay?",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/why-do-some-people-migrate-even-risking-their-lives-to-leave-home-while-others-stay-298625",
+     "published": "2026-12-14T13:24:49Z",
+     "summary": "",
+     "stale": false,
+     "author": "Ezenwa E. Olumba, Leverhulme Early Career Fellow, Aston University"
+    },
+    {
      "title": "Comment la traite négrière a transformé la peau humaine en document administratif – et comment les Africains y ont résisté",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -185,16 +195,6 @@
      "summary": "",
      "stale": false,
      "author": "Aldair Rodrigues, Associate professor, Universidade Estadual de Campinas (Unicamp)"
-    },
-    {
-     "title": "Nigeria’s 2027 elections: five essential reads on what’s at stake",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/nigerias-2027-elections-five-essential-reads-on-whats-at-stake-298809",
-     "published": "2026-12-13T11:03:46Z",
-     "summary": "",
-     "stale": false,
-     "author": "Adejuwon Soyinka, Regional Editor West Africa, The Conversation"
     },
     {
      "title": "Q&A: Meet Kambai Akau, Tyap Language Activist",
@@ -673,14 +673,14 @@
   {
    "region": "Europe",
    "source": "UN News",
-   "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
-   "published": "2026-12-10 12:00 UTC"
+   "title": "Serbia: UN official calls for investigation after deadly blast",
+   "published": "2026-12-14 12:00 UTC"
   },
   {
    "region": "Europe",
    "source": "UN News",
-   "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
-   "published": "2026-12-09 12:00 UTC"
+   "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+   "published": "2026-12-10 12:00 UTC"
   },
   {
    "region": "Europe",
@@ -720,6 +720,18 @@
   },
   {
    "region": "Americas",
+   "source": "The Conversation",
+   "title": "My smoke alarm expired like a carton of milk – your holiday gadgets don’t have to",
+   "published": "2026-12-14 13:45 UTC"
+  },
+  {
+   "region": "Americas",
+   "source": "The Conversation",
+   "title": "The Gordie Howe International Bridge is reshaping the flow of trade and travel between the US and Canada – the first 4 months of data",
+   "published": "2026-12-14 13:45 UTC"
+  },
+  {
+   "region": "Americas",
    "source": "Global Voices",
    "title": "How corporate control of seeds threatens farmers’ autonomy in Bolivia",
    "published": "2026-12-14 06:00 UTC"
@@ -729,18 +741,6 @@
    "source": "UN News",
    "title": "Treating malnutrition, one child at a time in central Haiti",
    "published": "2026-12-13 12:00 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "The Conversation",
-   "title": "Trump’s G20 arrives with notable absences and low expectations – but it could signal a future of smaller, more focused summits",
-   "published": "2026-12-12 22:03 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "The Conversation",
-   "title": "The AI Policy of The Conversation U.S.",
-   "published": "2026-12-11 14:01 UTC"
   },
   {
    "region": "Americas",
@@ -769,14 +769,14 @@
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Comment la traite négrière a transformé la peau humaine en document administratif – et comment les Africains y ont résisté",
-   "published": "2026-12-14 09:46 UTC"
+   "title": "Why do some people migrate, even risking their lives to leave home, while others stay?",
+   "published": "2026-12-14 13:24 UTC"
   },
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Nigeria’s 2027 elections: five essential reads on what’s at stake",
-   "published": "2026-12-13 11:03 UTC"
+   "title": "Comment la traite négrière a transformé la peau humaine en document administratif – et comment les Africains y ont résisté",
+   "published": "2026-12-14 09:46 UTC"
   },
   {
    "region": "Africa",
