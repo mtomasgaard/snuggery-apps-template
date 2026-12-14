@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-14T03:01:28Z",
+ "generatedAt": "2026-12-14T04:01:23Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/what-is-artex-a-cybersecurity-expert-explains-hackers-new-ai-powered-tool-299078",
+     "published": "2026-12-14T02:27:59Z",
+     "summary": "",
+     "stale": false,
+     "author": "Jennifer Medbury, Lecturer in Intelligence and Security, Edith Cowan University"
+    },
+    {
      "title": "NACC refers former aged care pricing commissioner for possible prosecution for ‘serious corrupt conduct’",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Judy Ingham, Social Media Manager, The Conversation"
-    },
-    {
-     "title": "7 findings from a cosmic atlas open a new window to the mysteries of the universe",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/7-findings-from-a-cosmic-atlas-open-a-new-window-to-the-mysteries-of-the-universe-297656",
-     "published": "2026-12-13T23:01:11Z",
-     "summary": "",
-     "stale": false,
-     "author": "Andrew Hopkins, Professor of Astronomy, Macquarie University"
     },
     {
      "title": "NZ fossil rewrites the evolutionary history of toothed whales and dolphins – new research",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool",
+   "published": "2026-12-14 02:27 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "NACC refers former aged care pricing commissioner for possible prosecution for ‘serious corrupt conduct’",
    "published": "2026-12-14 01:25 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Your say: week beginning December 14",
    "published": "2026-12-14 00:51 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "7 findings from a cosmic atlas open a new window to the mysteries of the universe",
-   "published": "2026-12-13 23:01 UTC"
   },
   {
    "region": "Oceania",
