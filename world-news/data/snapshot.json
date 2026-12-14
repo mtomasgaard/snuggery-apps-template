@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-14T19:01:32Z",
+ "generatedAt": "2026-12-14T20:01:30Z",
  "regions": [
   {
    "key": "europe",
@@ -429,54 +429,54 @@
    "stale": false,
    "items": [
     {
-     "title": "What will the extra NDIS cuts mean for participants?",
+     "title": "Heat with reach: how, exactly, can an El Niño in the Pacific Ocean drive drought in Australia?",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/what-will-the-extra-ndis-cuts-mean-for-participants-298982",
-     "published": "2026-12-14T18:48:10Z",
+     "link": "https://theconversation.com/heat-with-reach-how-exactly-can-an-el-nino-in-the-pacific-ocean-drive-drought-in-australia-294479",
+     "published": "2026-12-14T18:56:17Z",
      "summary": "",
      "stale": false,
-     "author": "Dennis Petrie, Professor of Health Economics, Centre for Health Economics, Monash University"
+     "author": "Steve Turton, Adjunct Professor of Environmental Geography, CQUniversity Australia"
     },
     {
-     "title": "Canberra police are crowdsourcing dashcam footage to catch dangerous driving. Should more states do the same?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/canberra-police-are-crowdsourcing-dashcam-footage-to-catch-dangerous-driving-should-more-states-do-the-same-298603",
-     "published": "2026-12-14T04:34:15Z",
-     "summary": "",
-     "stale": false,
-     "author": "Milad Haghani, Associate Professor and Principal Fellow in Urban Risk and Resilience, The University of Melbourne"
-    },
-    {
-     "title": "What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/what-is-artex-a-cybersecurity-expert-explains-hackers-new-ai-powered-tool-299078",
-     "published": "2026-12-14T02:27:59Z",
-     "summary": "",
-     "stale": false,
-     "author": "Jennifer Medbury, Lecturer in Intelligence and Security, Edith Cowan University"
-    },
-    {
-     "title": "NZ fossil rewrites the evolutionary history of toothed whales and dolphins – new research",
+     "title": "NZ is transforming its science system – but how will we know if the reforms work?",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/nz-fossil-rewrites-the-evolutionary-history-of-toothed-whales-and-dolphins-new-research-298463",
-     "published": "2026-12-13T22:22:00Z",
+     "link": "https://theconversation.com/nz-is-transforming-its-science-system-but-how-will-we-know-if-the-reforms-work-297974",
+     "published": "2026-12-14T18:55:59Z",
      "summary": "",
      "stale": false,
-     "author": "Felix Georg Marx, Curator of Vertebrates, Museum of New Zealand Te Papa Tongarewa"
+     "author": "Shaun Hendy, Adjunct Professor, School of Science in Society, Te Herenga Waka — Victoria University of Wellington"
     },
     {
-     "title": "A year on from the Bondi terror attack, Australia remains divided in grief",
+     "title": "Emergency medicine is in crisis – a doctor’s memoir reveals the human cost",
      "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/a-year-on-from-the-bondi-terror-attack-australia-remains-divided-in-grief-298345",
-     "published": "2026-12-13T18:42:37Z",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/emergency-medicine-is-in-crisis-a-doctors-memoir-reveals-the-human-cost-296834",
+     "published": "2026-12-14T18:55:46Z",
      "summary": "",
      "stale": false,
-     "author": "Keiran Hardy, Associate Professor, Griffith Criminology Institute, Griffith University"
+     "author": "Amber Gwynne, Lecturer in Writing, The University of Queensland"
+    },
+    {
+     "title": "It’s a Wonderful Life at 80: this perfect Christmas watch reminds us of the value of our lives",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/its-a-wonderful-life-at-80-this-perfect-christmas-watch-reminds-us-of-the-value-of-our-lives-298253",
+     "published": "2026-12-14T18:54:33Z",
+     "summary": "",
+     "stale": false,
+     "author": "Will Jeffery, Associate Lecturer, Faculty of Arts and Social Sciences, University of Sydney"
+    },
+    {
+     "title": "Is your child finishing primary school? 3 ways to support this big change",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/is-your-child-finishing-primary-school-3-ways-to-support-this-big-change-298877",
+     "published": "2026-12-14T18:49:32Z",
+     "summary": "",
+     "stale": false,
+     "author": "Shane Rogers, Senior Lecturer in Psychology, Edith Cowan University"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -913,32 +913,32 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "What will the extra NDIS cuts mean for participants?",
-   "published": "2026-12-14 18:48 UTC"
+   "title": "Heat with reach: how, exactly, can an El Niño in the Pacific Ocean drive drought in Australia?",
+   "published": "2026-12-14 18:56 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Canberra police are crowdsourcing dashcam footage to catch dangerous driving. Should more states do the same?",
-   "published": "2026-12-14 04:34 UTC"
+   "title": "NZ is transforming its science system – but how will we know if the reforms work?",
+   "published": "2026-12-14 18:55 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool",
-   "published": "2026-12-14 02:27 UTC"
+   "title": "Emergency medicine is in crisis – a doctor’s memoir reveals the human cost",
+   "published": "2026-12-14 18:55 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "NZ fossil rewrites the evolutionary history of toothed whales and dolphins – new research",
-   "published": "2026-12-13 22:22 UTC"
+   "title": "It’s a Wonderful Life at 80: this perfect Christmas watch reminds us of the value of our lives",
+   "published": "2026-12-14 18:54 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "A year on from the Bondi terror attack, Australia remains divided in grief",
-   "published": "2026-12-13 18:42 UTC"
+   "title": "Is your child finishing primary school? 3 ways to support this big change",
+   "published": "2026-12-14 18:49 UTC"
   },
   {
    "region": "Oceania",
