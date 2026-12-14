@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-14T22:01:32Z",
+ "generatedAt": "2026-12-14T22:58:04Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Trump administration’s crackdown on American Bar Association is about more than law school standards",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/trump-administrations-crackdown-on-american-bar-association-is-about-more-than-law-school-standards-299125",
+     "published": "2026-12-14T22:03:28Z",
+     "summary": "",
+     "stale": false,
+     "author": "Austin Sarat, William Nelson Cromwell Professor of Jurisprudence and Political Science, Amherst College"
+    },
+    {
      "title": "How a 1988 videocassette law became the Supreme Court’s new weapon against online tracking",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Carolina Rossini, Professor of Practice and Director of Public Interest Technology Programs, UMass Amherst"
-    },
-    {
-     "title": "My smoke alarm expired like a carton of milk – your holiday gadgets don’t have to",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to-297581",
-     "published": "2026-12-14T13:45:54Z",
-     "summary": "",
-     "stale": false,
-     "author": "Aakash Gautam, Assistant Professor at the School of Computing and Information, University of Pittsburgh"
     },
     {
      "title": "How corporate control of seeds threatens farmers’ autonomy in Bolivia",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "How a 1988 videocassette law became the Supreme Court’s new weapon against online tracking",
-   "published": "2026-12-14 20:53 UTC"
+   "title": "Trump administration’s crackdown on American Bar Association is about more than law school standards",
+   "published": "2026-12-14 22:03 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "My smoke alarm expired like a carton of milk – your holiday gadgets don’t have to",
-   "published": "2026-12-14 13:45 UTC"
+   "title": "How a 1988 videocassette law became the Supreme Court’s new weapon against online tracking",
+   "published": "2026-12-14 20:53 UTC"
   },
   {
    "region": "Americas",
