@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-14T21:01:33Z",
+ "generatedAt": "2026-12-14T22:01:32Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "How a 1988 videocassette law became the Supreme Court’s new weapon against online tracking",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/how-a-1988-videocassette-law-became-the-supreme-courts-new-weapon-against-online-tracking-298980",
+     "published": "2026-12-14T20:53:18Z",
+     "summary": "",
+     "stale": false,
+     "author": "Carolina Rossini, Professor of Practice and Director of Public Interest Technology Programs, UMass Amherst"
+    },
+    {
      "title": "My smoke alarm expired like a carton of milk – your holiday gadgets don’t have to",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Aakash Gautam, Assistant Professor at the School of Computing and Information, University of Pittsburgh"
-    },
-    {
-     "title": "The Gordie Howe International Bridge is reshaping the flow of trade and travel between the US and Canada – the first 4 months of data",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/the-gordie-howe-international-bridge-is-reshaping-the-flow-of-trade-and-travel-between-the-us-and-canada-the-first-4-months-of-data-295060",
-     "published": "2026-12-14T13:45:37Z",
-     "summary": "",
-     "stale": false,
-     "author": "Robert W Pfaff, Assistant Professor of Urban Planning and Development, Iowa State University"
     },
     {
      "title": "How corporate control of seeds threatens farmers’ autonomy in Bolivia",
@@ -721,13 +721,13 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "My smoke alarm expired like a carton of milk – your holiday gadgets don’t have to",
-   "published": "2026-12-14 13:45 UTC"
+   "title": "How a 1988 videocassette law became the Supreme Court’s new weapon against online tracking",
+   "published": "2026-12-14 20:53 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "The Gordie Howe International Bridge is reshaping the flow of trade and travel between the US and Canada – the first 4 months of data",
+   "title": "My smoke alarm expired like a carton of milk – your holiday gadgets don’t have to",
    "published": "2026-12-14 13:45 UTC"
   },
   {
