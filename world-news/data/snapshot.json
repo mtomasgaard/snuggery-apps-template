@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-14T10:01:49Z",
+ "generatedAt": "2026-12-14T11:01:38Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Comment la traite négrière a transformé la peau humaine en document administratif – et comment les Africains y ont résisté",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/comment-la-traite-negriere-a-transforme-la-peau-humaine-en-document-administratif-et-comment-les-africains-y-ont-resiste-298997",
+     "published": "2026-12-14T09:46:56Z",
+     "summary": "",
+     "stale": false,
+     "author": "Aldair Rodrigues, Associate professor, Universidade Estadual de Campinas (Unicamp)"
+    },
+    {
      "title": "Nigeria’s 2027 elections: five essential reads on what’s at stake",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -185,16 +195,6 @@
      "summary": "",
      "stale": false,
      "author": "Adejuwon Soyinka, Regional Editor West Africa, The Conversation"
-    },
-    {
-     "title": "Nigeria’s 2027 elections: three urgent steps to protect voters and electoral integrity",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/nigerias-2027-elections-three-urgent-steps-to-protect-voters-and-electoral-integrity-297565",
-     "published": "2026-12-13T11:03:07Z",
-     "summary": "",
-     "stale": false,
-     "author": "Onyedikachi Madueke, Postdoctoral Research Fellow, University of Edinburgh"
     },
     {
      "title": "Q&A: Meet Kambai Akau, Tyap Language Activist",
@@ -769,13 +769,13 @@
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Nigeria’s 2027 elections: five essential reads on what’s at stake",
-   "published": "2026-12-13 11:03 UTC"
+   "title": "Comment la traite négrière a transformé la peau humaine en document administratif – et comment les Africains y ont résisté",
+   "published": "2026-12-14 09:46 UTC"
   },
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Nigeria’s 2027 elections: three urgent steps to protect voters and electoral integrity",
+   "title": "Nigeria’s 2027 elections: five essential reads on what’s at stake",
    "published": "2026-12-13 11:03 UTC"
   },
   {
