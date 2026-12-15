@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-15T02:01:55Z",
+ "generatedAt": "2026-12-15T03:01:29Z",
  "regions": [
   {
    "key": "europe",
@@ -62,7 +62,7 @@
      "link": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language/",
      "published": "2026-12-03T08:55:13Z",
      "summary": "“If you live outside a city or the Gaeltacht, it can be difficult to find opportunities to use your Irish in person, so it’s good to have that online community.”",
-     "stale": true,
+     "stale": false,
      "author": "Eduardo Avila"
     },
     {
@@ -72,7 +72,7 @@
      "link": "https://globalvoices.org/2026/11/10/ex-lawmaker-sentenced-to-12-5-years-in-prison-in-closed-door-trial-in-macau/",
      "published": "2026-11-10T05:36:17Z",
      "summary": "Macau recorded its first conviction under the city’s national security law on November 6, 2026, sentencing 69-year-old former lawmaker Au Kam San to 12.5 years in prison. Observers call it an “unfair” “sham trial”",
-     "stale": true,
+     "stale": false,
      "author": "Global Voices East Asia"
     },
     {
@@ -82,7 +82,7 @@
      "link": "https://globalvoices.org/2026/10/30/when-chatbots-become-answer-engines-ai-geopolitics-and-truth/",
      "published": "2026-10-30T19:30:47Z",
      "summary": "As AI chatbots become everyday sources of information, research from Kosovo raises questions about how these systems present and sometimes distort geopolitical narratives.",
-     "stale": true,
+     "stale": false,
      "author": "Guest Contributor"
     }
    ]
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "From Tim Winton to Fiona Stanley, writers rally for Scott Reef",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/from-tim-winton-to-fiona-stanley-writers-rally-for-scott-reef-297991",
+     "published": "2026-12-15T01:16:08Z",
+     "summary": "",
+     "stale": false,
+     "author": "Katherine Johnson, Adjunct Researcher in Humanities, University of Tasmania"
+    },
+    {
      "title": "Newspoll has Labor at lowest ever primary vote as Coalition surges",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -457,16 +467,6 @@
      "summary": "",
      "stale": false,
      "author": "Miriam McCaleb, Fellow in Public Health, Faculty of Health, University of Canterbury"
-    },
-    {
-     "title": "Heat with reach: how, exactly, can an El Niño in the Pacific Ocean drive drought in Australia?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/heat-with-reach-how-exactly-can-an-el-nino-in-the-pacific-ocean-drive-drought-in-australia-294479",
-     "published": "2026-12-14T18:56:17Z",
-     "summary": "",
-     "stale": false,
-     "author": "Steve Turton, Adjunct Professor of Environmental Geography, CQUniversity Australia"
     },
     {
      "title": "NZ is transforming its science system – but how will we know if the reforms work?",
@@ -536,9 +536,9 @@
    "id": "gv-western-europe",
    "source": "Global Voices",
    "region": "Europe",
-   "ok": false,
-   "items": 3,
-   "note": "URLError: <urlopen error timed out>; kept 3 cached"
+   "ok": true,
+   "items": 15,
+   "note": null
   },
   {
    "id": "gv-eastern-europe",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "From Tim Winton to Fiona Stanley, writers rally for Scott Reef",
+   "published": "2026-12-15 01:16 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Newspoll has Labor at lowest ever primary vote as Coalition surges",
    "published": "2026-12-15 01:02 UTC"
   },
@@ -927,12 +933,6 @@
    "source": "The Conversation",
    "title": "AI-powered toys or trusty old favourites? What young brains need this Christmas",
    "published": "2026-12-14 22:49 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Heat with reach: how, exactly, can an El Niño in the Pacific Ocean drive drought in Australia?",
-   "published": "2026-12-14 18:56 UTC"
   },
   {
    "region": "Oceania",
