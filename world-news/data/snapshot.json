@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-15T12:01:47Z",
+ "generatedAt": "2026-12-15T13:01:35Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Burkina Faso : comment les cybermilices contribuent à contrôler le débat public en ligne",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/burkina-faso-comment-les-cybermilices-contribuent-a-controler-le-debat-public-en-ligne-297934",
+     "published": "2026-12-15T11:45:50Z",
+     "summary": "",
+     "stale": false,
+     "author": "Samba Dialimpa Badji, chercheur, Oslo Metropolitan University"
+    },
+    {
      "title": "Why do some people migrate, even risking their lives to leave home, while others stay?",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -203,16 +213,6 @@
      "published": "2026-12-14T12:00:00Z",
      "summary": "In Burundi, more than two million children face growing threats from El Niño-driven flooding, displacement and disease.",
      "stale": false
-    },
-    {
-     "title": "Comment la traite négrière a transformé la peau humaine en document administratif – et comment les Africains y ont résisté",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/comment-la-traite-negriere-a-transforme-la-peau-humaine-en-document-administratif-et-comment-les-africains-y-ont-resiste-298997",
-     "published": "2026-12-14T09:46:56Z",
-     "summary": "",
-     "stale": false,
-     "author": "Aldair Rodrigues, Associate professor, Universidade Estadual de Campinas (Unicamp)"
     },
     {
      "title": "Q&A: Meet Kambai Akau, Tyap Language Activist",
@@ -769,6 +769,12 @@
   {
    "region": "Africa",
    "source": "The Conversation",
+   "title": "Burkina Faso : comment les cybermilices contribuent à contrôler le débat public en ligne",
+   "published": "2026-12-15 11:45 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "The Conversation",
    "title": "Why do some people migrate, even risking their lives to leave home, while others stay?",
    "published": "2026-12-14 13:24 UTC"
   },
@@ -783,12 +789,6 @@
    "source": "UN News",
    "title": "El Niño threatens more than 2 million children in Burundi",
    "published": "2026-12-14 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "Comment la traite négrière a transformé la peau humaine en document administratif – et comment les Africains y ont résisté",
-   "published": "2026-12-14 09:46 UTC"
   },
   {
    "region": "Africa",
