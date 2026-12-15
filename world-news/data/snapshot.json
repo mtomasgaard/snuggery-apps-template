@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-15T21:01:52Z",
+ "generatedAt": "2026-12-15T22:02:14Z",
  "regions": [
   {
    "key": "europe",
@@ -8,21 +8,21 @@
    "stale": false,
    "items": [
     {
+     "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
+     "source": "UN News",
+     "feed": "un-europe",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169007",
+     "published": "2026-12-15T12:00:00Z",
+     "summary": "Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry…",
+     "stale": false
+    },
+    {
      "title": "Security Council LIVE: Ukraine under fire",
      "source": "UN News",
      "feed": "un-europe",
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168998",
      "published": "2026-12-14T12:00:00Z",
      "summary": "Russian attacks are ramping up, with intensifying drone attacks and strikes on civilians and growing casualties and widespread damage. On Monday, the Security Council heard the latest briefings on developments on the…",
-     "stale": false
-    },
-    {
-     "title": "Serbia: UN official calls for investigation after deadly blast",
-     "source": "UN News",
-     "feed": "un-europe",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168995",
-     "published": "2026-12-14T12:00:00Z",
-     "summary": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and…",
      "stale": false
     },
     {
@@ -62,7 +62,7 @@
      "link": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language/",
      "published": "2026-12-03T08:55:13Z",
      "summary": "“If you live outside a city or the Gaeltacht, it can be difficult to find opportunities to use your Irish in person, so it’s good to have that online community.”",
-     "stale": false,
+     "stale": true,
      "author": "Eduardo Avila"
     },
     {
@@ -72,7 +72,7 @@
      "link": "https://globalvoices.org/2026/11/10/ex-lawmaker-sentenced-to-12-5-years-in-prison-in-closed-door-trial-in-macau/",
      "published": "2026-11-10T05:36:17Z",
      "summary": "Macau recorded its first conviction under the city’s national security law on November 6, 2026, sentencing 69-year-old former lawmaker Au Kam San to 12.5 years in prison. Observers call it an “unfair” “sham trial”",
-     "stale": false,
+     "stale": true,
      "author": "Global Voices East Asia"
     },
     {
@@ -82,7 +82,7 @@
      "link": "https://globalvoices.org/2026/10/30/when-chatbots-become-answer-engines-ai-geopolitics-and-truth/",
      "published": "2026-10-30T19:30:47Z",
      "summary": "As AI chatbots become everyday sources of information, research from Kosovo raises questions about how these systems present and sometimes distort geopolitical narratives.",
-     "stale": false,
+     "stale": true,
      "author": "Guest Contributor"
     }
    ]
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Trump seeks tariffs on Brazil’s jets, which could increase US airfares without boosting US aircraft sales",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/trump-seeks-tariffs-on-brazils-jets-which-could-increase-us-airfares-without-boosting-us-aircraft-sales-298930",
+     "published": "2026-12-15T20:54:55Z",
+     "summary": "",
+     "stale": false,
+     "author": "Filipe Mendonça, Associate Professor of International Relations, Universidade Federal de Uberlândia (UFU)"
+    },
+    {
      "title": "FDA approves first blood test to detect over 50 cancers – but caveats about its effectiveness remain",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Andrew Wolf, Professor Emeritus of Medicine, University of Virginia"
-    },
-    {
-     "title": "‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/blue-wave-would-have-been-even-bigger-without-gerrymandered-maps-in-louisiana-florida-and-texas-299235",
-     "published": "2026-12-15T18:25:23Z",
-     "summary": "",
-     "stale": false,
-     "author": "Charlie Hunt, Associate Professor of Political Science, Boise State University"
     },
     {
      "title": "Child homicide rates in Latin America and Caribbean triple global average",
@@ -536,9 +536,9 @@
    "id": "gv-western-europe",
    "source": "Global Voices",
    "region": "Europe",
-   "ok": true,
-   "items": 15,
-   "note": null
+   "ok": false,
+   "items": 3,
+   "note": "URLError: <urlopen error timed out>; kept 3 cached"
   },
   {
    "id": "gv-eastern-europe",
@@ -673,13 +673,13 @@
   {
    "region": "Europe",
    "source": "UN News",
-   "title": "Security Council LIVE: Ukraine under fire",
-   "published": "2026-12-14 12:00 UTC"
+   "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
+   "published": "2026-12-15 12:00 UTC"
   },
   {
    "region": "Europe",
    "source": "UN News",
-   "title": "Serbia: UN official calls for investigation after deadly blast",
+   "title": "Security Council LIVE: Ukraine under fire",
    "published": "2026-12-14 12:00 UTC"
   },
   {
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "FDA approves first blood test to detect over 50 cancers – but caveats about its effectiveness remain",
-   "published": "2026-12-15 18:42 UTC"
+   "title": "Trump seeks tariffs on Brazil’s jets, which could increase US airfares without boosting US aircraft sales",
+   "published": "2026-12-15 20:54 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas",
-   "published": "2026-12-15 18:25 UTC"
+   "title": "FDA approves first blood test to detect over 50 cancers – but caveats about its effectiveness remain",
+   "published": "2026-12-15 18:42 UTC"
   },
   {
    "region": "Americas",
