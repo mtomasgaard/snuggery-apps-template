@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-15T01:01:53Z",
+ "generatedAt": "2026-12-15T02:01:55Z",
  "regions": [
   {
    "key": "europe",
@@ -62,7 +62,7 @@
      "link": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language/",
      "published": "2026-12-03T08:55:13Z",
      "summary": "“If you live outside a city or the Gaeltacht, it can be difficult to find opportunities to use your Irish in person, so it’s good to have that online community.”",
-     "stale": false,
+     "stale": true,
      "author": "Eduardo Avila"
     },
     {
@@ -72,7 +72,7 @@
      "link": "https://globalvoices.org/2026/11/10/ex-lawmaker-sentenced-to-12-5-years-in-prison-in-closed-door-trial-in-macau/",
      "published": "2026-11-10T05:36:17Z",
      "summary": "Macau recorded its first conviction under the city’s national security law on November 6, 2026, sentencing 69-year-old former lawmaker Au Kam San to 12.5 years in prison. Observers call it an “unfair” “sham trial”",
-     "stale": false,
+     "stale": true,
      "author": "Global Voices East Asia"
     },
     {
@@ -82,7 +82,7 @@
      "link": "https://globalvoices.org/2026/10/30/when-chatbots-become-answer-engines-ai-geopolitics-and-truth/",
      "published": "2026-10-30T19:30:47Z",
      "summary": "As AI chatbots become everyday sources of information, research from Kosovo raises questions about how these systems present and sometimes distort geopolitical narratives.",
-     "stale": false,
+     "stale": true,
      "author": "Guest Contributor"
     }
    ]
@@ -429,9 +429,29 @@
    "stale": false,
    "items": [
     {
-     "title": "AI-powered toys or trusty old favourites? What young brains need this Christmas",
+     "title": "Newspoll has Labor at lowest ever primary vote as Coalition surges",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/newspoll-has-labor-at-lowest-ever-primary-vote-as-coalition-surges-299068",
+     "published": "2026-12-15T01:02:24Z",
+     "summary": "",
+     "stale": false,
+     "author": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne"
+    },
+    {
+     "title": "A new machine-resistant font confounds AI crawlers to help protect creative work",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/a-new-machine-resistant-font-confounds-ai-crawlers-to-help-protect-creative-work-298481",
+     "published": "2026-12-15T00:35:38Z",
+     "summary": "",
+     "stale": false,
+     "author": "Lisa Waller, Professor of Digital Communication, RMIT University"
+    },
+    {
+     "title": "AI-powered toys or trusty old favourites? What young brains need this Christmas",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/ai-powered-toys-or-trusty-old-favourites-what-young-brains-need-this-christmas-296929",
      "published": "2026-12-14T22:49:24Z",
      "summary": "",
@@ -457,26 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Shaun Hendy, Adjunct Professor, School of Science in Society, Te Herenga Waka — Victoria University of Wellington"
-    },
-    {
-     "title": "Emergency medicine is in crisis – a doctor’s memoir reveals the human cost",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/emergency-medicine-is-in-crisis-a-doctors-memoir-reveals-the-human-cost-296834",
-     "published": "2026-12-14T18:55:46Z",
-     "summary": "",
-     "stale": false,
-     "author": "Amber Gwynne, Lecturer in Writing, The University of Queensland"
-    },
-    {
-     "title": "It’s a Wonderful Life at 80: this perfect Christmas watch reminds us of the value of our lives",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/its-a-wonderful-life-at-80-this-perfect-christmas-watch-reminds-us-of-the-value-of-our-lives-298253",
-     "published": "2026-12-14T18:54:33Z",
-     "summary": "",
-     "stale": false,
-     "author": "Will Jeffery, Associate Lecturer, Faculty of Arts and Social Sciences, University of Sydney"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -536,9 +536,9 @@
    "id": "gv-western-europe",
    "source": "Global Voices",
    "region": "Europe",
-   "ok": true,
-   "items": 15,
-   "note": null
+   "ok": false,
+   "items": 3,
+   "note": "URLError: <urlopen error timed out>; kept 3 cached"
   },
   {
    "id": "gv-eastern-europe",
@@ -913,6 +913,18 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Newspoll has Labor at lowest ever primary vote as Coalition surges",
+   "published": "2026-12-15 01:02 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "A new machine-resistant font confounds AI crawlers to help protect creative work",
+   "published": "2026-12-15 00:35 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "AI-powered toys or trusty old favourites? What young brains need this Christmas",
    "published": "2026-12-14 22:49 UTC"
   },
@@ -927,18 +939,6 @@
    "source": "The Conversation",
    "title": "NZ is transforming its science system – but how will we know if the reforms work?",
    "published": "2026-12-14 18:55 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Emergency medicine is in crisis – a doctor’s memoir reveals the human cost",
-   "published": "2026-12-14 18:55 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "It’s a Wonderful Life at 80: this perfect Christmas watch reminds us of the value of our lives",
-   "published": "2026-12-14 18:54 UTC"
   },
   {
    "region": "Oceania",
