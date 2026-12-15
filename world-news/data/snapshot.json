@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-15T22:02:14Z",
+ "generatedAt": "2026-12-15T23:02:00Z",
  "regions": [
   {
    "key": "europe",
@@ -429,34 +429,34 @@
    "stale": false,
    "items": [
     {
-     "title": "Blind cave shrimp and other strange creatures are hiding underground in WA. How did they get there?",
+     "title": "Those three arrows don’t always mean your Christmas packaging can be recycled",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/blind-cave-shrimp-and-other-strange-creatures-are-hiding-underground-in-wa-how-did-they-get-there-290052",
-     "published": "2026-12-15T19:05:38Z",
+     "link": "https://theconversation.com/those-three-arrows-dont-always-mean-your-christmas-packaging-can-be-recycled-298723",
+     "published": "2026-12-15T22:33:26Z",
      "summary": "",
      "stale": false,
-     "author": "Michelle Guzik, Senior Lecturer in Environmental Science, Adelaide University"
+     "author": "Micael-Lee Johnstone, Senior Lecturer, School of Marketing and International Business, Te Herenga Waka — Victoria University of Wellington"
     },
     {
-     "title": "What fashion and photography can tell us about women’s lives in colonial South Australia",
+     "title": "How do you protect what you can’t see? Drone cameras reveal elusive tree kangaroos to PNG communities",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/what-fashion-and-photography-can-tell-us-about-womens-lives-in-colonial-south-australia-298476",
-     "published": "2026-12-15T19:05:15Z",
+     "link": "https://theconversation.com/how-do-you-protect-what-you-cant-see-drone-cameras-reveal-elusive-tree-kangaroos-to-png-communities-298876",
+     "published": "2026-12-15T22:21:10Z",
      "summary": "",
      "stale": false,
-     "author": "Catherine Speck, Emerita Professor, Art History and Curatorship, Adelaide University"
+     "author": "Emmeline Norris, PhD Candidate, Conservation Biology, James Cook University"
     },
     {
-     "title": "Australian poetry classics: Gwen Harwood’s In the Park captures one moment in a multitude",
+     "title": "Horse-drawn carriages are fun for tourists – but what about for the horses?",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/australian-poetry-classics-gwen-harwoods-in-the-park-captures-one-moment-in-a-multitude-287870",
-     "published": "2026-12-15T19:05:00Z",
+     "link": "https://theconversation.com/horse-drawn-carriages-are-fun-for-tourists-but-what-about-for-the-horses-298716",
+     "published": "2026-12-15T22:16:26Z",
      "summary": "",
      "stale": false,
-     "author": "Kimberly K. Williams, Lecturer, Academic Literacies, CQUniversity Australia"
+     "author": "Barbara Padalino, Associate Professor of Animal Behaviour, Husbandry and Welfare, Southern Cross University"
     },
     {
      "title": "AI agents can now do our Christmas shopping. But can we trust them?",
@@ -913,20 +913,20 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Blind cave shrimp and other strange creatures are hiding underground in WA. How did they get there?",
-   "published": "2026-12-15 19:05 UTC"
+   "title": "Those three arrows don’t always mean your Christmas packaging can be recycled",
+   "published": "2026-12-15 22:33 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "What fashion and photography can tell us about women’s lives in colonial South Australia",
-   "published": "2026-12-15 19:05 UTC"
+   "title": "How do you protect what you can’t see? Drone cameras reveal elusive tree kangaroos to PNG communities",
+   "published": "2026-12-15 22:21 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Australian poetry classics: Gwen Harwood’s In the Park captures one moment in a multitude",
-   "published": "2026-12-15 19:05 UTC"
+   "title": "Horse-drawn carriages are fun for tourists – but what about for the horses?",
+   "published": "2026-12-15 22:16 UTC"
   },
   {
    "region": "Oceania",
