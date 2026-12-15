@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-15T18:01:46Z",
+ "generatedAt": "2026-12-15T19:01:43Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/blue-wave-would-have-been-even-bigger-without-gerrymandered-maps-in-louisiana-florida-and-texas-299235",
+     "published": "2026-12-15T18:25:23Z",
+     "summary": "",
+     "stale": false,
+     "author": "Charlie Hunt, Associate Professor of Political Science, Boise State University"
+    },
+    {
      "title": "Ketamine is a confusingly effective ‘miracle drug’ for depression – a neuroscientist explains its curious biochemistry",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Samantha Schwarz, Ph.D. Candidate in Biomedical Sciences, University at Buffalo"
-    },
-    {
-     "title": "King tides are returning to California for Christmas – here’s how El Niño, storms and sea-level rise combine to supercharge the damage",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/king-tides-are-returning-to-california-for-christmas-heres-how-el-nino-storms-and-sea-level-rise-combine-to-supercharge-the-damage-299049",
-     "published": "2026-12-15T13:42:21Z",
-     "summary": "",
-     "stale": false,
-     "author": "Jean Taylor Ellis, Professor of Geography, University of South Carolina"
     },
     {
      "title": "Child homicide rates in Latin America and Caribbean triple global average",
@@ -721,13 +721,13 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Ketamine is a confusingly effective ‘miracle drug’ for depression – a neuroscientist explains its curious biochemistry",
-   "published": "2026-12-15 13:42 UTC"
+   "title": "‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas",
+   "published": "2026-12-15 18:25 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "King tides are returning to California for Christmas – here’s how El Niño, storms and sea-level rise combine to supercharge the damage",
+   "title": "Ketamine is a confusingly effective ‘miracle drug’ for depression – a neuroscientist explains its curious biochemistry",
    "published": "2026-12-15 13:42 UTC"
   },
   {
