@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-15T13:01:35Z",
+ "generatedAt": "2026-12-15T14:01:39Z",
  "regions": [
   {
    "key": "europe",
@@ -93,24 +93,24 @@
    "stale": false,
    "items": [
     {
-     "title": "Trump administration’s crackdown on American Bar Association is about more than law school standards",
+     "title": "Ketamine is a confusingly effective ‘miracle drug’ for depression – a neuroscientist explains its curious biochemistry",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/trump-administrations-crackdown-on-american-bar-association-is-about-more-than-law-school-standards-299125",
-     "published": "2026-12-14T22:03:28Z",
+     "link": "https://theconversation.com/ketamine-is-a-confusingly-effective-miracle-drug-for-depression-a-neuroscientist-explains-its-curious-biochemistry-297395",
+     "published": "2026-12-15T13:42:34Z",
      "summary": "",
      "stale": false,
-     "author": "Austin Sarat, William Nelson Cromwell Professor of Jurisprudence and Political Science, Amherst College"
+     "author": "Samantha Schwarz, Ph.D. Candidate in Biomedical Sciences, University at Buffalo"
     },
     {
-     "title": "How a 1988 videocassette law became the Supreme Court’s new weapon against online tracking",
+     "title": "King tides are returning to California for Christmas – here’s how El Niño, storms and sea-level rise combine to supercharge the damage",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/how-a-1988-videocassette-law-became-the-supreme-courts-new-weapon-against-online-tracking-298980",
-     "published": "2026-12-14T20:53:18Z",
+     "link": "https://theconversation.com/king-tides-are-returning-to-california-for-christmas-heres-how-el-nino-storms-and-sea-level-rise-combine-to-supercharge-the-damage-299049",
+     "published": "2026-12-15T13:42:21Z",
      "summary": "",
      "stale": false,
-     "author": "Carolina Rossini, Professor of Practice and Director of Public Interest Technology Programs, UMass Amherst"
+     "author": "Jean Taylor Ellis, Professor of Geography, University of South Carolina"
     },
     {
      "title": "How corporate control of seeds threatens farmers’ autonomy in Bolivia",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "South Africa’s economy is in a hole: would this three-pillar strategy for growth and jobs work?",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/south-africas-economy-is-in-a-hole-would-this-three-pillar-strategy-for-growth-and-jobs-work-299003",
+     "published": "2026-12-15T13:27:24Z",
+     "summary": "",
+     "stale": false,
+     "author": "Brian Levy, Lecturer (part-time), Luskin School of Public Affairs, UCLA, University of California, Los Angeles"
+    },
+    {
      "title": "Burkina Faso : comment les cybermilices contribuent à contrôler le débat public en ligne",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -185,16 +195,6 @@
      "summary": "",
      "stale": false,
      "author": "Samba Dialimpa Badji, chercheur, Oslo Metropolitan University"
-    },
-    {
-     "title": "Why do some people migrate, even risking their lives to leave home, while others stay?",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/why-do-some-people-migrate-even-risking-their-lives-to-leave-home-while-others-stay-298625",
-     "published": "2026-12-14T13:24:49Z",
-     "summary": "",
-     "stale": false,
-     "author": "Ezenwa E. Olumba, Leverhulme Early Career Fellow, Aston University"
     },
     {
      "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Trump administration’s crackdown on American Bar Association is about more than law school standards",
-   "published": "2026-12-14 22:03 UTC"
+   "title": "Ketamine is a confusingly effective ‘miracle drug’ for depression – a neuroscientist explains its curious biochemistry",
+   "published": "2026-12-15 13:42 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "How a 1988 videocassette law became the Supreme Court’s new weapon against online tracking",
-   "published": "2026-12-14 20:53 UTC"
+   "title": "King tides are returning to California for Christmas – here’s how El Niño, storms and sea-level rise combine to supercharge the damage",
+   "published": "2026-12-15 13:42 UTC"
   },
   {
    "region": "Americas",
@@ -769,14 +769,14 @@
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Burkina Faso : comment les cybermilices contribuent à contrôler le débat public en ligne",
-   "published": "2026-12-15 11:45 UTC"
+   "title": "South Africa’s economy is in a hole: would this three-pillar strategy for growth and jobs work?",
+   "published": "2026-12-15 13:27 UTC"
   },
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Why do some people migrate, even risking their lives to leave home, while others stay?",
-   "published": "2026-12-14 13:24 UTC"
+   "title": "Burkina Faso : comment les cybermilices contribuent à contrôler le débat public en ligne",
+   "published": "2026-12-15 11:45 UTC"
   },
   {
    "region": "Africa",
