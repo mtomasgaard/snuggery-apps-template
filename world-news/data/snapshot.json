@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-15T14:01:39Z",
+ "generatedAt": "2026-12-15T15:01:49Z",
  "regions": [
   {
    "key": "europe",
@@ -177,24 +177,24 @@
    "stale": false,
    "items": [
     {
-     "title": "South Africa’s economy is in a hole: would this three-pillar strategy for growth and jobs work?",
+     "title": "Armed drones could prolong Africa’s wars – and spark new ones",
      "source": "The Conversation",
      "feed": "tc-africa",
-     "link": "https://theconversation.com/south-africas-economy-is-in-a-hole-would-this-three-pillar-strategy-for-growth-and-jobs-work-299003",
-     "published": "2026-12-15T13:27:24Z",
+     "link": "https://theconversation.com/armed-drones-could-prolong-africas-wars-and-spark-new-ones-299194",
+     "published": "2026-12-15T14:04:16Z",
      "summary": "",
      "stale": false,
-     "author": "Brian Levy, Lecturer (part-time), Luskin School of Public Affairs, UCLA, University of California, Los Angeles"
+     "author": "Brendon J. Cannon, Associate Professor, Khalifa University"
     },
     {
-     "title": "Burkina Faso : comment les cybermilices contribuent à contrôler le débat public en ligne",
+     "title": "Can 2Baba still surprise? The Nigerian star’s first album in six years mostly plays it safe",
      "source": "The Conversation",
      "feed": "tc-africa",
-     "link": "https://theconversation.com/burkina-faso-comment-les-cybermilices-contribuent-a-controler-le-debat-public-en-ligne-297934",
-     "published": "2026-12-15T11:45:50Z",
+     "link": "https://theconversation.com/can-2baba-still-surprise-the-nigerian-stars-first-album-in-six-years-mostly-plays-it-safe-298539",
+     "published": "2026-12-15T14:04:05Z",
      "summary": "",
      "stale": false,
-     "author": "Samba Dialimpa Badji, chercheur, Oslo Metropolitan University"
+     "author": "Garhe Osiebe, Research Fellow, Rhodes University"
     },
     {
      "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
@@ -769,14 +769,14 @@
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "South Africa’s economy is in a hole: would this three-pillar strategy for growth and jobs work?",
-   "published": "2026-12-15 13:27 UTC"
+   "title": "Armed drones could prolong Africa’s wars – and spark new ones",
+   "published": "2026-12-15 14:04 UTC"
   },
   {
    "region": "Africa",
    "source": "The Conversation",
-   "title": "Burkina Faso : comment les cybermilices contribuent à contrôler le débat public en ligne",
-   "published": "2026-12-15 11:45 UTC"
+   "title": "Can 2Baba still surprise? The Nigerian star’s first album in six years mostly plays it safe",
+   "published": "2026-12-15 14:04 UTC"
   },
   {
    "region": "Africa",
