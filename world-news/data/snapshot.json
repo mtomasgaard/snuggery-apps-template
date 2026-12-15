@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-15T19:01:43Z",
+ "generatedAt": "2026-12-15T20:01:40Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "FDA approves first blood test to detect over 50 cancers – but caveats about its effectiveness remain",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/fda-approves-first-blood-test-to-detect-over-50-cancers-but-caveats-about-its-effectiveness-remain-299244",
+     "published": "2026-12-15T18:42:24Z",
+     "summary": "",
+     "stale": false,
+     "author": "Andrew Wolf, Professor Emeritus of Medicine, University of Virginia"
+    },
+    {
      "title": "‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Charlie Hunt, Associate Professor of Political Science, Boise State University"
-    },
-    {
-     "title": "Ketamine is a confusingly effective ‘miracle drug’ for depression – a neuroscientist explains its curious biochemistry",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/ketamine-is-a-confusingly-effective-miracle-drug-for-depression-a-neuroscientist-explains-its-curious-biochemistry-297395",
-     "published": "2026-12-15T13:42:34Z",
-     "summary": "",
-     "stale": false,
-     "author": "Samantha Schwarz, Ph.D. Candidate in Biomedical Sciences, University at Buffalo"
     },
     {
      "title": "Child homicide rates in Latin America and Caribbean triple global average",
@@ -429,34 +429,44 @@
    "stale": false,
    "items": [
     {
-     "title": "AI agents can now do our Christmas shopping. But can we trust them?",
+     "title": "Blind cave shrimp and other strange creatures are hiding underground in WA. How did they get there?",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/blind-cave-shrimp-and-other-strange-creatures-are-hiding-underground-in-wa-how-did-they-get-there-290052",
+     "published": "2026-12-15T19:05:38Z",
+     "summary": "",
+     "stale": false,
+     "author": "Michelle Guzik, Senior Lecturer in Environmental Science, Adelaide University"
+    },
+    {
+     "title": "What fashion and photography can tell us about women’s lives in colonial South Australia",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/what-fashion-and-photography-can-tell-us-about-womens-lives-in-colonial-south-australia-298476",
+     "published": "2026-12-15T19:05:15Z",
+     "summary": "",
+     "stale": false,
+     "author": "Catherine Speck, Emerita Professor, Art History and Curatorship, Adelaide University"
+    },
+    {
+     "title": "Australian poetry classics: Gwen Harwood’s In the Park captures one moment in a multitude",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/australian-poetry-classics-gwen-harwoods-in-the-park-captures-one-moment-in-a-multitude-287870",
+     "published": "2026-12-15T19:05:00Z",
+     "summary": "",
+     "stale": false,
+     "author": "Kimberly K. Williams, Lecturer, Academic Literacies, CQUniversity Australia"
+    },
+    {
+     "title": "AI agents can now do our Christmas shopping. But can we trust them?",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them-299176",
      "published": "2026-12-15T17:11:44Z",
      "summary": "",
      "stale": false,
      "author": "Bodo Lang, Professor in Marketing, Te Kunenga ki Pūrehuroa – Massey University"
-    },
-    {
-     "title": "How Indigenous knowledge and global satellites reveal the dynamic world of wetlands",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/how-indigenous-knowledge-and-global-satellites-reveal-the-dynamic-world-of-wetlands-297741",
-     "published": "2026-12-15T03:06:38Z",
-     "summary": "",
-     "stale": false,
-     "author": "Porni Mollick, PhD candidate in environmental sciences, Charles Darwin University"
-    },
-    {
-     "title": "Cyber attacks are rising. Is it time to keep some cash at home?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/cyber-attacks-are-rising-is-it-time-to-keep-some-cash-at-home-299085",
-     "published": "2026-12-15T03:04:01Z",
-     "summary": "",
-     "stale": false,
-     "author": "Damien Manuel, Adjunct Professor, Centre for Cyber Resilience and Trust, Deakin University"
     },
     {
      "title": "AI-powered toys or trusty old favourites? What young brains need this Christmas",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Miriam McCaleb, Fellow in Public Health, Faculty of Health, University of Canterbury"
-    },
-    {
-     "title": "NZ is transforming its science system – but how will we know if the reforms work?",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/nz-is-transforming-its-science-system-but-how-will-we-know-if-the-reforms-work-297974",
-     "published": "2026-12-14T18:55:59Z",
-     "summary": "",
-     "stale": false,
-     "author": "Shaun Hendy, Adjunct Professor, School of Science in Society, Te Herenga Waka — Victoria University of Wellington"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas",
-   "published": "2026-12-15 18:25 UTC"
+   "title": "FDA approves first blood test to detect over 50 cancers – but caveats about its effectiveness remain",
+   "published": "2026-12-15 18:42 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Ketamine is a confusingly effective ‘miracle drug’ for depression – a neuroscientist explains its curious biochemistry",
-   "published": "2026-12-15 13:42 UTC"
+   "title": "‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas",
+   "published": "2026-12-15 18:25 UTC"
   },
   {
    "region": "Americas",
@@ -913,32 +913,32 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Blind cave shrimp and other strange creatures are hiding underground in WA. How did they get there?",
+   "published": "2026-12-15 19:05 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "What fashion and photography can tell us about women’s lives in colonial South Australia",
+   "published": "2026-12-15 19:05 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Australian poetry classics: Gwen Harwood’s In the Park captures one moment in a multitude",
+   "published": "2026-12-15 19:05 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "AI agents can now do our Christmas shopping. But can we trust them?",
    "published": "2026-12-15 17:11 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "How Indigenous knowledge and global satellites reveal the dynamic world of wetlands",
-   "published": "2026-12-15 03:06 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Cyber attacks are rising. Is it time to keep some cash at home?",
-   "published": "2026-12-15 03:04 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
    "title": "AI-powered toys or trusty old favourites? What young brains need this Christmas",
    "published": "2026-12-14 22:49 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "NZ is transforming its science system – but how will we know if the reforms work?",
-   "published": "2026-12-14 18:55 UTC"
   },
   {
    "region": "Oceania",
