@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-15T03:01:29Z",
+ "generatedAt": "2026-12-15T04:01:37Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,26 @@
    "stale": false,
    "items": [
     {
+     "title": "How Indigenous knowledge and global satellites reveal the dynamic world of wetlands",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/how-indigenous-knowledge-and-global-satellites-reveal-the-dynamic-world-of-wetlands-297741",
+     "published": "2026-12-15T03:06:38Z",
+     "summary": "",
+     "stale": false,
+     "author": "Porni Mollick, PhD candidate in environmental sciences, Charles Darwin University"
+    },
+    {
+     "title": "Cyber attacks are rising. Is it time to keep some cash at home?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/cyber-attacks-are-rising-is-it-time-to-keep-some-cash-at-home-299085",
+     "published": "2026-12-15T03:04:01Z",
+     "summary": "",
+     "stale": false,
+     "author": "Damien Manuel, Adjunct Professor, Centre for Cyber Resilience and Trust, Deakin University"
+    },
+    {
      "title": "From Tim Winton to Fiona Stanley, writers rally for Scott Reef",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -437,26 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Katherine Johnson, Adjunct Researcher in Humanities, University of Tasmania"
-    },
-    {
-     "title": "Newspoll has Labor at lowest ever primary vote as Coalition surges",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/newspoll-has-labor-at-lowest-ever-primary-vote-as-coalition-surges-299068",
-     "published": "2026-12-15T01:02:24Z",
-     "summary": "",
-     "stale": false,
-     "author": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne"
-    },
-    {
-     "title": "A new machine-resistant font confounds AI crawlers to help protect creative work",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/a-new-machine-resistant-font-confounds-ai-crawlers-to-help-protect-creative-work-298481",
-     "published": "2026-12-15T00:35:38Z",
-     "summary": "",
-     "stale": false,
-     "author": "Lisa Waller, Professor of Digital Communication, RMIT University"
     },
     {
      "title": "AI-powered toys or trusty old favourites? What young brains need this Christmas",
@@ -913,20 +913,20 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "How Indigenous knowledge and global satellites reveal the dynamic world of wetlands",
+   "published": "2026-12-15 03:06 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Cyber attacks are rising. Is it time to keep some cash at home?",
+   "published": "2026-12-15 03:04 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "From Tim Winton to Fiona Stanley, writers rally for Scott Reef",
    "published": "2026-12-15 01:16 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Newspoll has Labor at lowest ever primary vote as Coalition surges",
-   "published": "2026-12-15 01:02 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "A new machine-resistant font confounds AI crawlers to help protect creative work",
-   "published": "2026-12-15 00:35 UTC"
   },
   {
    "region": "Oceania",
