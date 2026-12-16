@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-16T07:01:24Z",
+ "generatedAt": "2026-12-16T08:01:38Z",
  "regions": [
   {
    "key": "europe",
@@ -113,6 +113,15 @@
      "author": "Andrew Wolf, Professor Emeritus of Medicine, University of Virginia"
     },
     {
+     "title": "Cuba facing its ‘most difficult year’ in decades",
+     "source": "UN News",
+     "feed": "un-americas",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169010",
+     "published": "2026-12-15T12:00:00Z",
+     "summary": "Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official there told…",
+     "stale": false
+    },
+    {
      "title": "Child homicide rates in Latin America and Caribbean triple global average",
      "source": "UN News",
      "feed": "un-americas",
@@ -159,15 +168,6 @@
      "summary": "In Latin America, the population is aging faster than its safety nets and institutions can adapt.",
      "stale": false,
      "author": "Connectas"
-    },
-    {
-     "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
-     "source": "UN News",
-     "feed": "un-americas",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168907",
-     "published": "2026-12-01T12:00:00Z",
-     "summary": "Roughly 1.5 million people are internally displaced across Haiti, the highest number ever recorded by the International Organization for Migration (IOM), while more than 283,000 citizens were forcibly returned from…",
-     "stale": false
     }
    ]
   },
@@ -176,6 +176,16 @@
    "name": "Africa",
    "stale": false,
    "items": [
+    {
+     "title": "What makes a blind date successful? What I learned from couples on a reality TV show",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/what-makes-a-blind-date-successful-what-i-learned-from-couples-on-a-reality-tv-show-292926",
+     "published": "2026-12-16T07:17:29Z",
+     "summary": "",
+     "stale": false,
+     "author": "Mthobeli Ngcongo, Associate professor, University of Johannesburg"
+    },
     {
      "title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
      "source": "Global Voices",
@@ -205,16 +215,6 @@
      "summary": "",
      "stale": false,
      "author": "Brendon J. Cannon, Associate Professor, Khalifa University"
-    },
-    {
-     "title": "Can 2Baba still surprise? The Nigerian star’s first album in six years mostly plays it safe",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/can-2baba-still-surprise-the-nigerian-stars-first-album-in-six-years-mostly-plays-it-safe-298539",
-     "published": "2026-12-15T14:04:05Z",
-     "summary": "",
-     "stale": false,
-     "author": "Garhe Osiebe, Research Fellow, Rhodes University"
     },
     {
      "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
@@ -733,6 +733,12 @@
   {
    "region": "Americas",
    "source": "UN News",
+   "title": "Cuba facing its ‘most difficult year’ in decades",
+   "published": "2026-12-15 12:00 UTC"
+  },
+  {
+   "region": "Americas",
+   "source": "UN News",
    "title": "Child homicide rates in Latin America and Caribbean triple global average",
    "published": "2026-12-15 12:00 UTC"
   },
@@ -761,10 +767,10 @@
    "published": "2026-12-02 16:30 UTC"
   },
   {
-   "region": "Americas",
-   "source": "UN News",
-   "title": "Record 1.5 million displaced in Haiti, UN migration agency reports",
-   "published": "2026-12-01 12:00 UTC"
+   "region": "Africa",
+   "source": "The Conversation",
+   "title": "What makes a blind date successful? What I learned from couples on a reality TV show",
+   "published": "2026-12-16 07:17 UTC"
   },
   {
    "region": "Africa",
@@ -782,12 +788,6 @@
    "region": "Africa",
    "source": "The Conversation",
    "title": "Armed drones could prolong Africa’s wars – and spark new ones",
-   "published": "2026-12-15 14:04 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "Can 2Baba still surprise? The Nigerian star’s first album in six years mostly plays it safe",
    "published": "2026-12-15 14:04 UTC"
   },
   {
