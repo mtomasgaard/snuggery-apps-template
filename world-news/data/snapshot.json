@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-16T19:01:48Z",
+ "generatedAt": "2026-12-16T20:01:47Z",
  "regions": [
   {
    "key": "europe",
@@ -429,54 +429,54 @@
    "stale": false,
    "items": [
     {
-     "title": "Trump and Xi’s G20 dinner signals calm, but US-China tensions aren’t going away",
+     "title": "‘The tone of a robot’: what early childhood educators think about using AI",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/the-tone-of-a-robot-what-early-childhood-educators-think-about-using-ai-298861",
+     "published": "2026-12-16T19:10:53Z",
+     "summary": "",
+     "stale": false,
+     "author": "Holly Tootell, Senior Lecturer, STEM Education, University of Canberra"
+    },
+    {
+     "title": "We found a galaxy so primitive, it shows what the universe’s very first stars were like",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/we-found-a-galaxy-so-primitive-it-shows-what-the-universes-very-first-stars-were-like-298254",
+     "published": "2026-12-16T19:10:42Z",
+     "summary": "",
+     "stale": false,
+     "author": "Emma Ryan-Weber, Professor, Astrophysics, Swinburne University of Technology"
+    },
+    {
+     "title": "Who The Hell Is Hamish? paints the picture of a con-man and lovable rogue. Let’s call it what it is: domestic violence",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/who-the-hell-is-hamish-paints-the-picture-of-a-con-man-and-lovable-rogue-lets-call-it-what-it-is-domestic-violence-298870",
+     "published": "2026-12-16T19:10:28Z",
+     "summary": "",
+     "stale": false,
+     "author": "Xanthe Weston, Associate Professor of Domestic and Family Violence, Queensland Centre for Domestic and Family Violence Research, CQUniversity Australia"
+    },
+    {
+     "title": "There’s no way to ‘de-extinct’ lost species – and it distracts from the urgency of saving living ones",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/theres-no-way-to-de-extinct-lost-species-and-it-distracts-from-the-urgency-of-saving-living-ones-298340",
+     "published": "2026-12-16T19:09:48Z",
+     "summary": "",
+     "stale": false,
+     "author": "Philip Seddon, Professor of Wildlife Management, University of Otago"
+    },
+    {
+     "title": "Trump and Xi’s G20 dinner signals calm, but US-China tensions aren’t going away",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/trump-and-xis-g20-dinner-signals-calm-but-us-china-tensions-arent-going-away-299267",
      "published": "2026-12-16T05:36:28Z",
      "summary": "",
      "stale": false,
      "author": "Rebecca Strating, Director, La Trobe Centre for Global Security, and Professor of International Relations, La Trobe University"
-    },
-    {
-     "title": "The Woolworths cyber attack has hit food supplies hard. Fixing things won’t be easy",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/the-woolworths-cyber-attack-has-hit-food-supplies-hard-fixing-things-wont-be-easy-299192",
-     "published": "2026-12-16T04:00:26Z",
-     "summary": "",
-     "stale": false,
-     "author": "Flavio Macau, Associate Dean, School of Business and Law, Edith Cowan University"
-    },
-    {
-     "title": "Should the government have tightened means testing in the mid-year budget? Maybe not",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/should-the-government-have-tightened-means-testing-in-the-mid-year-budget-maybe-not-298872",
-     "published": "2026-12-16T01:39:24Z",
-     "summary": "",
-     "stale": false,
-     "author": "Ben Spies-Butcher, Honorary associate professor of economy and society, Macquarie University"
-    },
-    {
-     "title": "Artists Maree Clarke and megan evans reckon with colonisation in The Uncomfortable Truth",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/artists-maree-clarke-and-megan-evans-reckon-with-colonisation-in-the-uncomfortable-truth-299177",
-     "published": "2026-12-16T00:15:28Z",
-     "summary": "",
-     "stale": false,
-     "author": "Lisa Radford, Senior Lecturer in Fine Art, The University of Melbourne"
-    },
-    {
-     "title": "Those three arrows don’t always mean your Christmas packaging can be recycled",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/those-three-arrows-dont-always-mean-your-christmas-packaging-can-be-recycled-298723",
-     "published": "2026-12-15T22:33:26Z",
-     "summary": "",
-     "stale": false,
-     "author": "Micael-Lee Johnstone, Senior Lecturer, School of Marketing and International Business, Te Herenga Waka — Victoria University of Wellington"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -913,32 +913,32 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "‘The tone of a robot’: what early childhood educators think about using AI",
+   "published": "2026-12-16 19:10 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "We found a galaxy so primitive, it shows what the universe’s very first stars were like",
+   "published": "2026-12-16 19:10 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Who The Hell Is Hamish? paints the picture of a con-man and lovable rogue. Let’s call it what it is: domestic violence",
+   "published": "2026-12-16 19:10 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "There’s no way to ‘de-extinct’ lost species – and it distracts from the urgency of saving living ones",
+   "published": "2026-12-16 19:09 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Trump and Xi’s G20 dinner signals calm, but US-China tensions aren’t going away",
    "published": "2026-12-16 05:36 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "The Woolworths cyber attack has hit food supplies hard. Fixing things won’t be easy",
-   "published": "2026-12-16 04:00 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Should the government have tightened means testing in the mid-year budget? Maybe not",
-   "published": "2026-12-16 01:39 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Artists Maree Clarke and megan evans reckon with colonisation in The Uncomfortable Truth",
-   "published": "2026-12-16 00:15 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Those three arrows don’t always mean your Christmas packaging can be recycled",
-   "published": "2026-12-15 22:33 UTC"
   },
   {
    "region": "Oceania",
