@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-16T06:01:31Z",
+ "generatedAt": "2026-12-16T07:01:24Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
+     "source": "Global Voices",
+     "feed": "gv-africa",
+     "link": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
+     "published": "2026-12-16T06:29:37Z",
+     "summary": "Juliana Kageni Loshiro, popularly known as the Bee Whisperer, is working to revitalise Yaakunte, the endangered language of Kenya's Yaaku community. Inspired by the knowledge passed down by her grandfather.",
+     "stale": false,
+     "author": "Franca Umasoye Igwe"
+    },
+    {
      "title": "Building resilient digital communities: Angela Minayo on the fight for online freedom in Kenya",
      "source": "Global Voices",
      "feed": "gv-africa",
@@ -242,16 +252,6 @@
      "published": "2026-12-11T12:00:00Z",
      "summary": "Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.",
      "stale": false
-    },
-    {
-     "title": "CPHIA 2026: Budgets ultimately determine African health sovereignty",
-     "source": "Global Voices",
-     "feed": "gv-africa",
-     "link": "https://globalvoices.org/2026/12/10/cphia-2026-budgets-ultimately-determine-african-health-sovereignty/",
-     "published": "2026-12-10T08:29:59Z",
-     "summary": "CPHIA 2026, held in Addis Ababa from November 23–27 2026, delivered a clear message: Health sovereignty cannot be declared; it must be budgeted.",
-     "stale": false,
-     "author": "Laura"
     }
    ]
   },
@@ -441,7 +441,7 @@
     {
      "title": "The Woolworths cyber attack has hit food supplies hard. Fixing things won’t be easy",
      "source": "The Conversation",
-     "feed": "tc-au",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/the-woolworths-cyber-attack-has-hit-food-supplies-hard-fixing-things-wont-be-easy-299192",
      "published": "2026-12-16T04:00:26Z",
      "summary": "",
@@ -459,6 +459,16 @@
      "author": "Ben Spies-Butcher, Honorary associate professor of economy and society, Macquarie University"
     },
     {
+     "title": "Artists Maree Clarke and megan evans reckon with colonisation in The Uncomfortable Truth",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/artists-maree-clarke-and-megan-evans-reckon-with-colonisation-in-the-uncomfortable-truth-299177",
+     "published": "2026-12-16T00:15:28Z",
+     "summary": "",
+     "stale": false,
+     "author": "Lisa Radford, Senior Lecturer in Fine Art, The University of Melbourne"
+    },
+    {
      "title": "Those three arrows don’t always mean your Christmas packaging can be recycled",
      "source": "The Conversation",
      "feed": "tc-nz",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Micael-Lee Johnstone, Senior Lecturer, School of Marketing and International Business, Te Herenga Waka — Victoria University of Wellington"
-    },
-    {
-     "title": "AI agents can now do our Christmas shopping. But can we trust them?",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them-299176",
-     "published": "2026-12-15T17:11:44Z",
-     "summary": "",
-     "stale": false,
-     "author": "Bodo Lang, Professor in Marketing, Te Kunenga ki Pūrehuroa – Massey University"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -769,6 +769,12 @@
   {
    "region": "Africa",
    "source": "Global Voices",
+   "title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
+   "published": "2026-12-16 06:29 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "Global Voices",
    "title": "Building resilient digital communities: Angela Minayo on the fight for online freedom in Kenya",
    "published": "2026-12-15 20:48 UTC"
   },
@@ -807,12 +813,6 @@
    "source": "UN News",
    "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
    "published": "2026-12-11 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "Global Voices",
-   "title": "CPHIA 2026: Budgets ultimately determine African health sovereignty",
-   "published": "2026-12-10 08:29 UTC"
   },
   {
    "region": "Middle East",
@@ -931,14 +931,14 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Those three arrows don’t always mean your Christmas packaging can be recycled",
-   "published": "2026-12-15 22:33 UTC"
+   "title": "Artists Maree Clarke and megan evans reckon with colonisation in The Uncomfortable Truth",
+   "published": "2026-12-16 00:15 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "AI agents can now do our Christmas shopping. But can we trust them?",
-   "published": "2026-12-15 17:11 UTC"
+   "title": "Those three arrows don’t always mean your Christmas packaging can be recycled",
+   "published": "2026-12-15 22:33 UTC"
   },
   {
    "region": "Oceania",
