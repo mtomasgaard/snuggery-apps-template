@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-15T23:01:40Z",
+ "generatedAt": "2026-12-16T05:01:25Z",
  "zone": "NO2",
  "zoneName": "Norway south-west",
  "timezone": "Europe/Oslo",
@@ -704,13 +704,13 @@
    "date": "2026-12-16",
    "appliance": "Dishwasher",
    "runHours": 2.0,
-   "windowScope": "from 00:00",
-   "cheapestStart": "01:00",
-   "cheapestEnd": "03:00",
-   "avgPrice": 143.31,
+   "windowScope": "from 06:00",
+   "cheapestStart": "22:00",
+   "cheapestEnd": "00:00",
+   "avgPrice": 155.16,
    "dayMean": 164.15,
    "unit": "EUR/MWh",
-   "savingPct": 13
+   "savingPct": 5
   },
   {
    "row": "appliance",
@@ -732,13 +732,13 @@
    "date": "2026-12-16",
    "appliance": "Washing machine",
    "runHours": 1.5,
-   "windowScope": "from 00:00",
-   "cheapestStart": "01:15",
-   "cheapestEnd": "02:45",
-   "avgPrice": 142.7,
+   "windowScope": "from 06:00",
+   "cheapestStart": "22:30",
+   "cheapestEnd": "00:00",
+   "avgPrice": 153.5,
    "dayMean": 164.15,
    "unit": "EUR/MWh",
-   "savingPct": 13
+   "savingPct": 6
   },
   {
    "row": "appliance",
@@ -760,13 +760,13 @@
    "date": "2026-12-16",
    "appliance": "Car charging",
    "runHours": 4.0,
-   "windowScope": "from 00:00",
-   "cheapestStart": "00:15",
-   "cheapestEnd": "04:15",
-   "avgPrice": 146.04,
+   "windowScope": "from 06:00",
+   "cheapestStart": "20:00",
+   "cheapestEnd": "00:00",
+   "avgPrice": 157.73,
    "dayMean": 164.15,
    "unit": "EUR/MWh",
-   "savingPct": 11
+   "savingPct": 4
   },
   {
    "row": "appliance",
@@ -788,13 +788,13 @@
    "date": "2026-12-16",
    "appliance": "Tumble dryer",
    "runHours": 2.0,
-   "windowScope": "from 00:00",
-   "cheapestStart": "01:00",
-   "cheapestEnd": "03:00",
-   "avgPrice": 143.31,
+   "windowScope": "from 06:00",
+   "cheapestStart": "22:00",
+   "cheapestEnd": "00:00",
+   "avgPrice": 155.16,
    "dayMean": 164.15,
    "unit": "EUR/MWh",
-   "savingPct": 13
+   "savingPct": 5
   }
  ]
 }
