@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-15T23:02:00Z",
+ "generatedAt": "2026-12-16T00:01:31Z",
  "regions": [
   {
    "key": "europe",
@@ -62,7 +62,7 @@
      "link": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language/",
      "published": "2026-12-03T08:55:13Z",
      "summary": "“If you live outside a city or the Gaeltacht, it can be difficult to find opportunities to use your Irish in person, so it’s good to have that online community.”",
-     "stale": true,
+     "stale": false,
      "author": "Eduardo Avila"
     },
     {
@@ -72,7 +72,7 @@
      "link": "https://globalvoices.org/2026/11/10/ex-lawmaker-sentenced-to-12-5-years-in-prison-in-closed-door-trial-in-macau/",
      "published": "2026-11-10T05:36:17Z",
      "summary": "Macau recorded its first conviction under the city’s national security law on November 6, 2026, sentencing 69-year-old former lawmaker Au Kam San to 12.5 years in prison. Observers call it an “unfair” “sham trial”",
-     "stale": true,
+     "stale": false,
      "author": "Global Voices East Asia"
     },
     {
@@ -82,7 +82,7 @@
      "link": "https://globalvoices.org/2026/10/30/when-chatbots-become-answer-engines-ai-geopolitics-and-truth/",
      "published": "2026-10-30T19:30:47Z",
      "summary": "As AI chatbots become everyday sources of information, research from Kosovo raises questions about how these systems present and sometimes distort geopolitical narratives.",
-     "stale": true,
+     "stale": false,
      "author": "Guest Contributor"
     }
    ]
@@ -429,34 +429,44 @@
    "stale": false,
    "items": [
     {
-     "title": "Those three arrows don’t always mean your Christmas packaging can be recycled",
+     "title": "Wetlands in the Murray Darling Basin aren’t getting enough water: new research",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/wetlands-in-the-murray-darling-basin-arent-getting-enough-water-new-research-298854",
+     "published": "2026-12-16T00:00:19Z",
+     "summary": "",
+     "stale": false,
+     "author": "Jamie Pittock, Professor, Fenner School of Environment and Society, Australian National University"
+    },
+    {
+     "title": "Is ‘closure’ real? Yes, and these three things can help you find it",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/is-closure-real-yes-and-these-three-things-can-help-you-find-it-298878",
+     "published": "2026-12-15T23:09:57Z",
+     "summary": "",
+     "stale": false,
+     "author": "Blake Quinney, College of Education, Behavioural and Social Sciences, School of Psychology, Adelaide University"
+    },
+    {
+     "title": "Big tech is spending billions on AI but still failing to tackle online child abuse – new report",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/big-tech-is-spending-billions-on-ai-but-still-failing-to-tackle-online-child-abuse-new-report-299188",
+     "published": "2026-12-15T23:06:21Z",
+     "summary": "",
+     "stale": false,
+     "author": "Joel Scanlan, Adjunct Associate Professor, School of Law; Academic Co-Lead, CSAM Deterrence Centre, University of Tasmania"
+    },
+    {
+     "title": "Those three arrows don’t always mean your Christmas packaging can be recycled",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/those-three-arrows-dont-always-mean-your-christmas-packaging-can-be-recycled-298723",
      "published": "2026-12-15T22:33:26Z",
      "summary": "",
      "stale": false,
      "author": "Micael-Lee Johnstone, Senior Lecturer, School of Marketing and International Business, Te Herenga Waka — Victoria University of Wellington"
-    },
-    {
-     "title": "How do you protect what you can’t see? Drone cameras reveal elusive tree kangaroos to PNG communities",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/how-do-you-protect-what-you-cant-see-drone-cameras-reveal-elusive-tree-kangaroos-to-png-communities-298876",
-     "published": "2026-12-15T22:21:10Z",
-     "summary": "",
-     "stale": false,
-     "author": "Emmeline Norris, PhD Candidate, Conservation Biology, James Cook University"
-    },
-    {
-     "title": "Horse-drawn carriages are fun for tourists – but what about for the horses?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/horse-drawn-carriages-are-fun-for-tourists-but-what-about-for-the-horses-298716",
-     "published": "2026-12-15T22:16:26Z",
-     "summary": "",
-     "stale": false,
-     "author": "Barbara Padalino, Associate Professor of Animal Behaviour, Husbandry and Welfare, Southern Cross University"
     },
     {
      "title": "AI agents can now do our Christmas shopping. But can we trust them?",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Bodo Lang, Professor in Marketing, Te Kunenga ki Pūrehuroa – Massey University"
-    },
-    {
-     "title": "Dentistry, violence, proteins and species interbreeding – here are 2026’s biggest discoveries in human evolution",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/dentistry-violence-proteins-and-species-interbreeding-here-are-2026s-biggest-discoveries-in-human-evolution-295613",
-     "published": "2026-12-15T13:40:30Z",
-     "summary": "",
-     "stale": false,
-     "author": "Ryan McRae, Paleoanthropologist, Human Origins Program, Smithsonian Institution"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -536,9 +536,9 @@
    "id": "gv-western-europe",
    "source": "Global Voices",
    "region": "Europe",
-   "ok": false,
-   "items": 3,
-   "note": "URLError: <urlopen error timed out>; kept 3 cached"
+   "ok": true,
+   "items": 15,
+   "note": null
   },
   {
    "id": "gv-eastern-europe",
@@ -913,32 +913,32 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Wetlands in the Murray Darling Basin aren’t getting enough water: new research",
+   "published": "2026-12-16 00:00 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Is ‘closure’ real? Yes, and these three things can help you find it",
+   "published": "2026-12-15 23:09 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Big tech is spending billions on AI but still failing to tackle online child abuse – new report",
+   "published": "2026-12-15 23:06 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Those three arrows don’t always mean your Christmas packaging can be recycled",
    "published": "2026-12-15 22:33 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "How do you protect what you can’t see? Drone cameras reveal elusive tree kangaroos to PNG communities",
-   "published": "2026-12-15 22:21 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Horse-drawn carriages are fun for tourists – but what about for the horses?",
-   "published": "2026-12-15 22:16 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
    "title": "AI agents can now do our Christmas shopping. But can we trust them?",
    "published": "2026-12-15 17:11 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Dentistry, violence, proteins and species interbreeding – here are 2026’s biggest discoveries in human evolution",
-   "published": "2026-12-15 13:40 UTC"
   },
   {
    "region": "Oceania",
