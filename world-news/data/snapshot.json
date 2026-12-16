@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-16T00:01:31Z",
+ "generatedAt": "2026-12-16T01:01:30Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Artists Maree Clarke and megan evans reckon with colonisation in The Uncomfortable Truth",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/artists-maree-clarke-and-megan-evans-reckon-with-colonisation-in-the-uncomfortable-truth-299177",
+     "published": "2026-12-16T00:15:28Z",
+     "summary": "",
+     "stale": false,
+     "author": "Lisa Radford, Senior Lecturer in Fine Art, The University of Melbourne"
+    },
+    {
      "title": "Wetlands in the Murray Darling Basin aren’t getting enough water: new research",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Blake Quinney, College of Education, Behavioural and Social Sciences, School of Psychology, Adelaide University"
-    },
-    {
-     "title": "Big tech is spending billions on AI but still failing to tackle online child abuse – new report",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/big-tech-is-spending-billions-on-ai-but-still-failing-to-tackle-online-child-abuse-new-report-299188",
-     "published": "2026-12-15T23:06:21Z",
-     "summary": "",
-     "stale": false,
-     "author": "Joel Scanlan, Adjunct Associate Professor, School of Law; Academic Co-Lead, CSAM Deterrence Centre, University of Tasmania"
     },
     {
      "title": "Those three arrows don’t always mean your Christmas packaging can be recycled",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Artists Maree Clarke and megan evans reckon with colonisation in The Uncomfortable Truth",
+   "published": "2026-12-16 00:15 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Wetlands in the Murray Darling Basin aren’t getting enough water: new research",
    "published": "2026-12-16 00:00 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Is ‘closure’ real? Yes, and these three things can help you find it",
    "published": "2026-12-15 23:09 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Big tech is spending billions on AI but still failing to tackle online child abuse – new report",
-   "published": "2026-12-15 23:06 UTC"
   },
   {
    "region": "Oceania",
