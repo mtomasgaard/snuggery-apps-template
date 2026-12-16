@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-16T22:01:53Z",
+ "generatedAt": "2026-12-16T23:01:54Z",
  "regions": [
   {
    "key": "europe",
@@ -62,7 +62,7 @@
      "link": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language/",
      "published": "2026-12-03T08:55:13Z",
      "summary": "“If you live outside a city or the Gaeltacht, it can be difficult to find opportunities to use your Irish in person, so it’s good to have that online community.”",
-     "stale": false,
+     "stale": true,
      "author": "Eduardo Avila"
     },
     {
@@ -72,7 +72,7 @@
      "link": "https://globalvoices.org/2026/11/10/ex-lawmaker-sentenced-to-12-5-years-in-prison-in-closed-door-trial-in-macau/",
      "published": "2026-11-10T05:36:17Z",
      "summary": "Macau recorded its first conviction under the city’s national security law on November 6, 2026, sentencing 69-year-old former lawmaker Au Kam San to 12.5 years in prison. Observers call it an “unfair” “sham trial”",
-     "stale": false,
+     "stale": true,
      "author": "Global Voices East Asia"
     },
     {
@@ -82,7 +82,7 @@
      "link": "https://globalvoices.org/2026/10/30/when-chatbots-become-answer-engines-ai-geopolitics-and-truth/",
      "published": "2026-10-30T19:30:47Z",
      "summary": "As AI chatbots become everyday sources of information, research from Kosovo raises questions about how these systems present and sometimes distort geopolitical narratives.",
-     "stale": false,
+     "stale": true,
      "author": "Guest Contributor"
     }
    ]
@@ -113,6 +113,15 @@
      "author": "Lauren Beitelspacher, Professor of Marketing, Babson College"
     },
     {
+     "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+     "source": "UN News",
+     "feed": "un-americas",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169018",
+     "published": "2026-12-16T12:00:00Z",
+     "summary": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour…",
+     "stale": false
+    },
+    {
      "title": "Cuba facing its ‘most difficult year’ in decades",
      "source": "UN News",
      "feed": "un-americas",
@@ -139,15 +148,6 @@
      "summary": "Highlighting the difficulties rural and Indigenous communities face in preserving their crops, researcher Georgina Catacora Vargas challenges the power of the seed industry and the promises of industrial agriculture.",
      "stale": false,
      "author": "Carlos E. Flores"
-    },
-    {
-     "title": "Treating malnutrition, one child at a time in central Haiti",
-     "source": "UN News",
-     "feed": "un-americas",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168986",
-     "published": "2026-12-13T12:00:00Z",
-     "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
-     "stale": false
     },
     {
      "title": "How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government",
@@ -429,6 +429,26 @@
    "stale": false,
    "items": [
     {
+     "title": "NZ companies have big climate ambitions. How many match what science demands?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/nz-companies-have-big-climate-ambitions-how-many-match-what-science-demands-298965",
+     "published": "2026-12-16T22:36:10Z",
+     "summary": "",
+     "stale": false,
+     "author": "Hang Pham, Lecturer, School of Accounting and Commercial Law, Te Herenga Waka — Victoria University of Wellington"
+    },
+    {
+     "title": "14 writers collaborated on a new kind of climate story – here’s what they learned",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/14-writers-collaborated-on-a-new-kind-of-climate-story-heres-what-they-learned-298850",
+     "published": "2026-12-16T22:12:07Z",
+     "summary": "",
+     "stale": false,
+     "author": "Rachel Hennessy, Senior Lecturer in Creative Writing, The University of Melbourne"
+    },
+    {
      "title": "‘The tone of a robot’: what early childhood educators think about using AI",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -441,22 +461,12 @@
     {
      "title": "We found a galaxy so primitive, it shows what the universe’s very first stars were like",
      "source": "The Conversation",
-     "feed": "tc-au",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/we-found-a-galaxy-so-primitive-it-shows-what-the-universes-very-first-stars-were-like-298254",
      "published": "2026-12-16T19:10:42Z",
      "summary": "",
      "stale": false,
      "author": "Emma Ryan-Weber, Professor, Astrophysics, Swinburne University of Technology"
-    },
-    {
-     "title": "Who The Hell Is Hamish? paints the picture of a con-man and lovable rogue. Let’s call it what it is: domestic violence",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/who-the-hell-is-hamish-paints-the-picture-of-a-con-man-and-lovable-rogue-lets-call-it-what-it-is-domestic-violence-298870",
-     "published": "2026-12-16T19:10:28Z",
-     "summary": "",
-     "stale": false,
-     "author": "Xanthe Weston, Associate Professor of Domestic and Family Violence, Queensland Centre for Domestic and Family Violence Research, CQUniversity Australia"
     },
     {
      "title": "There’s no way to ‘de-extinct’ lost species – and it distracts from the urgency of saving living ones",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Philip Seddon, Professor of Wildlife Management, University of Otago"
-    },
-    {
-     "title": "Trump and Xi’s G20 dinner signals calm, but US-China tensions aren’t going away",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/trump-and-xis-g20-dinner-signals-calm-but-us-china-tensions-arent-going-away-299267",
-     "published": "2026-12-16T05:36:28Z",
-     "summary": "",
-     "stale": false,
-     "author": "Rebecca Strating, Director, La Trobe Centre for Global Security, and Professor of International Relations, La Trobe University"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -536,9 +536,9 @@
    "id": "gv-western-europe",
    "source": "Global Voices",
    "region": "Europe",
-   "ok": true,
-   "items": 15,
-   "note": null
+   "ok": false,
+   "items": 3,
+   "note": "URLError: <urlopen error timed out>; kept 3 cached"
   },
   {
    "id": "gv-eastern-europe",
@@ -733,6 +733,12 @@
   {
    "region": "Americas",
    "source": "UN News",
+   "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+   "published": "2026-12-16 12:00 UTC"
+  },
+  {
+   "region": "Americas",
+   "source": "UN News",
    "title": "Cuba facing its ‘most difficult year’ in decades",
    "published": "2026-12-15 12:00 UTC"
   },
@@ -747,12 +753,6 @@
    "source": "Global Voices",
    "title": "How corporate control of seeds threatens farmers’ autonomy in Bolivia",
    "published": "2026-12-14 06:00 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "UN News",
-   "title": "Treating malnutrition, one child at a time in central Haiti",
-   "published": "2026-12-13 12:00 UTC"
   },
   {
    "region": "Americas",
@@ -913,6 +913,18 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "NZ companies have big climate ambitions. How many match what science demands?",
+   "published": "2026-12-16 22:36 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "14 writers collaborated on a new kind of climate story – here’s what they learned",
+   "published": "2026-12-16 22:12 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "‘The tone of a robot’: what early childhood educators think about using AI",
    "published": "2026-12-16 19:10 UTC"
   },
@@ -925,20 +937,8 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Who The Hell Is Hamish? paints the picture of a con-man and lovable rogue. Let’s call it what it is: domestic violence",
-   "published": "2026-12-16 19:10 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
    "title": "There’s no way to ‘de-extinct’ lost species – and it distracts from the urgency of saving living ones",
    "published": "2026-12-16 19:09 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Trump and Xi’s G20 dinner signals calm, but US-China tensions aren’t going away",
-   "published": "2026-12-16 05:36 UTC"
   },
   {
    "region": "Oceania",
