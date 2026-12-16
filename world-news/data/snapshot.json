@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-16T04:01:42Z",
+ "generatedAt": "2026-12-16T05:01:27Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "The Woolworths cyber attack has hit food supplies hard. Fixing things won’t be easy",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/the-woolworths-cyber-attack-has-hit-food-supplies-hard-fixing-things-wont-be-easy-299192",
+     "published": "2026-12-16T04:00:26Z",
+     "summary": "",
+     "stale": false,
+     "author": "Flavio Macau, Associate Dean, School of Business and Law, Edith Cowan University"
+    },
+    {
      "title": "Should the government have tightened means testing in the mid-year budget? Maybe not",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Lisa Radford, Senior Lecturer in Fine Art, The University of Melbourne"
-    },
-    {
-     "title": "Wetlands in the Murray Darling Basin aren’t getting enough water: new research",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/wetlands-in-the-murray-darling-basin-arent-getting-enough-water-new-research-298854",
-     "published": "2026-12-16T00:00:19Z",
-     "summary": "",
-     "stale": false,
-     "author": "Jamie Pittock, Professor, Fenner School of Environment and Society, Australian National University"
     },
     {
      "title": "Those three arrows don’t always mean your Christmas packaging can be recycled",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "The Woolworths cyber attack has hit food supplies hard. Fixing things won’t be easy",
+   "published": "2026-12-16 04:00 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Should the government have tightened means testing in the mid-year budget? Maybe not",
    "published": "2026-12-16 01:39 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Artists Maree Clarke and megan evans reckon with colonisation in The Uncomfortable Truth",
    "published": "2026-12-16 00:15 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Wetlands in the Murray Darling Basin aren’t getting enough water: new research",
-   "published": "2026-12-16 00:00 UTC"
   },
   {
    "region": "Oceania",
