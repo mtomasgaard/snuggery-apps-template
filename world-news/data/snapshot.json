@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-16T13:01:37Z",
+ "generatedAt": "2026-12-16T14:01:29Z",
  "regions": [
   {
    "key": "europe",
@@ -93,24 +93,24 @@
    "stale": false,
    "items": [
     {
-     "title": "Trump seeks tariffs on Brazil’s jets, which could increase US airfares without boosting US aircraft sales",
+     "title": "GLP-1 drugs are forcing retailers to overhaul return policies for clothes",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/trump-seeks-tariffs-on-brazils-jets-which-could-increase-us-airfares-without-boosting-us-aircraft-sales-298930",
-     "published": "2026-12-15T20:54:55Z",
+     "link": "https://theconversation.com/glp-1-drugs-are-forcing-retailers-to-overhaul-return-policies-for-clothes-296804",
+     "published": "2026-12-16T13:43:40Z",
      "summary": "",
      "stale": false,
-     "author": "Filipe Mendonça, Associate Professor of International Relations, Universidade Federal de Uberlândia (UFU)"
+     "author": "Lauren Beitelspacher, Professor of Marketing, Babson College"
     },
     {
-     "title": "FDA approves first blood test to detect over 50 cancers – but caveats about its effectiveness remain",
+     "title": "Why the Supreme Court may have declined a Ten Commandments appeal",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/fda-approves-first-blood-test-to-detect-over-50-cancers-but-caveats-about-its-effectiveness-remain-299244",
-     "published": "2026-12-15T18:42:24Z",
+     "link": "https://theconversation.com/why-the-supreme-court-may-have-declined-a-ten-commandments-appeal-299233",
+     "published": "2026-12-16T13:43:30Z",
      "summary": "",
      "stale": false,
-     "author": "Andrew Wolf, Professor Emeritus of Medicine, University of Virginia"
+     "author": "Rachel Bayefsky, Professor of Law, University of Virginia"
     },
     {
      "title": "Cuba facing its ‘most difficult year’ in decades",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Trump seeks tariffs on Brazil’s jets, which could increase US airfares without boosting US aircraft sales",
-   "published": "2026-12-15 20:54 UTC"
+   "title": "GLP-1 drugs are forcing retailers to overhaul return policies for clothes",
+   "published": "2026-12-16 13:43 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "FDA approves first blood test to detect over 50 cancers – but caveats about its effectiveness remain",
-   "published": "2026-12-15 18:42 UTC"
+   "title": "Why the Supreme Court may have declined a Ten Commandments appeal",
+   "published": "2026-12-16 13:43 UTC"
   },
   {
    "region": "Americas",
