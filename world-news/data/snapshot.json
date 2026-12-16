@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-16T20:01:47Z",
+ "generatedAt": "2026-12-16T21:01:52Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Free returns let online shoppers delay their final purchase decisions, changing how people make choices",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/free-returns-let-online-shoppers-delay-their-final-purchase-decisions-changing-how-people-make-choices-297366",
+     "published": "2026-12-16T19:37:40Z",
+     "summary": "",
+     "stale": false,
+     "author": "Yanliu Huang, Professor of Marketing, Drexel University"
+    },
+    {
      "title": "GLP-1 drugs are forcing retailers to overhaul return policies for clothes",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Lauren Beitelspacher, Professor of Marketing, Babson College"
-    },
-    {
-     "title": "Why the Supreme Court may have declined a Ten Commandments appeal",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/why-the-supreme-court-may-have-declined-a-ten-commandments-appeal-299233",
-     "published": "2026-12-16T13:43:30Z",
-     "summary": "",
-     "stale": false,
-     "author": "Rachel Bayefsky, Professor of Law, University of Virginia"
     },
     {
      "title": "Cuba facing its ‘most difficult year’ in decades",
@@ -344,6 +344,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Hong Kong press freedom index hits record low among public, journalist group finds",
+     "source": "Global Voices",
+     "feed": "gv-east-asia",
+     "link": "https://globalvoices.org/2026/12/16/hong-kong-press-freedom-index-hits-record-low-among-public-journalist-group-finds/",
+     "published": "2026-12-16T20:11:50Z",
+     "summary": "Journalists also reported higher degrees of self-censorship and difficulty in obtaining information.",
+     "stale": false,
+     "author": "Hong Kong Free Press"
+    },
+    {
      "title": "Bhutan certified malaria-free by WHO",
      "source": "UN News",
      "feed": "un-asia-pacific",
@@ -381,16 +391,6 @@
      "summary": "Sometimes doing something, for the environment or for anything else, isn’t as hard as we think. And we aren’t as small as we think either.",
      "stale": false,
      "author": "GV Contributor"
-    },
-    {
-     "title": "The O’Shen Wave and its implications for Taiwan’s 2026 local elections",
-     "source": "Global Voices",
-     "feed": "gv-east-asia",
-     "link": "https://globalvoices.org/2026/12/11/the-oshen-wave-and-its-implications-for-taiwans-2026-local-elections/",
-     "published": "2026-12-11T06:28:51Z",
-     "summary": "”We can lose an election, but we must not lose Taiwan’s democracy.” Trading division for dialogue, Puma Shen’s campaign reaffirmed Taiwan’s democratic resilience.",
-     "stale": false,
-     "author": "Yanne C."
     },
     {
      "title": "Security Council LIVE: Afghanistan in the spotlight",
@@ -721,13 +721,13 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "GLP-1 drugs are forcing retailers to overhaul return policies for clothes",
-   "published": "2026-12-16 13:43 UTC"
+   "title": "Free returns let online shoppers delay their final purchase decisions, changing how people make choices",
+   "published": "2026-12-16 19:37 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Why the Supreme Court may have declined a Ten Commandments appeal",
+   "title": "GLP-1 drugs are forcing retailers to overhaul return policies for clothes",
    "published": "2026-12-16 13:43 UTC"
   },
   {
@@ -864,6 +864,12 @@
   },
   {
    "region": "Asia",
+   "source": "Global Voices",
+   "title": "Hong Kong press freedom index hits record low among public, journalist group finds",
+   "published": "2026-12-16 20:11 UTC"
+  },
+  {
+   "region": "Asia",
    "source": "UN News",
    "title": "Bhutan certified malaria-free by WHO",
    "published": "2026-12-16 12:00 UTC"
@@ -885,12 +891,6 @@
    "source": "Global Voices",
    "title": "Conservation and justice in an Indian jungle: The pipes outside Bahubali’s forest",
    "published": "2026-12-11 18:29 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "Global Voices",
-   "title": "The O’Shen Wave and its implications for Taiwan’s 2026 local elections",
-   "published": "2026-12-11 06:28 UTC"
   },
   {
    "region": "Asia",
