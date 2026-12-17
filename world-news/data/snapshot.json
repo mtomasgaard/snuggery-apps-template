@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-17T02:01:46Z",
+ "generatedAt": "2026-12-17T03:01:28Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "‘Strict liability’: The legal standard several states are using to try to rein in AI",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+     "published": "2026-12-17T01:56:11Z",
+     "summary": "",
+     "stale": false,
+     "author": "Deven Desai, Professor of Business Law and Ethics; Associate Director for Law, Policy, and Ethics at the Machine Learning Center, Georgia Institute of…"
+    },
+    {
      "title": "How the burning of Black churches shaped the laws meant to protect American mosques today",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Asma Uddin, Assistant Professor of Law, Michigan State University; Institute for Humane Studies"
-    },
-    {
-     "title": "Free returns let online shoppers delay their final purchase decisions, changing how people make choices",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/free-returns-let-online-shoppers-delay-their-final-purchase-decisions-changing-how-people-make-choices-297366",
-     "published": "2026-12-16T19:37:40Z",
-     "summary": "",
-     "stale": false,
-     "author": "Yanliu Huang, Professor of Marketing, Drexel University"
     },
     {
      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "How the burning of Black churches shaped the laws meant to protect American mosques today",
-   "published": "2026-12-16 23:37 UTC"
+   "title": "‘Strict liability’: The legal standard several states are using to try to rein in AI",
+   "published": "2026-12-17 01:56 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Free returns let online shoppers delay their final purchase decisions, changing how people make choices",
-   "published": "2026-12-16 19:37 UTC"
+   "title": "How the burning of Black churches shaped the laws meant to protect American mosques today",
+   "published": "2026-12-16 23:37 UTC"
   },
   {
    "region": "Americas",
