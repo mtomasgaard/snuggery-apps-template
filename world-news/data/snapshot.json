@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-17T17:01:29Z",
+ "generatedAt": "2026-12-17T18:01:30Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Parts of NZ saw record-low winter and spring rain. Now comes an El Niño summer",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/parts-of-nz-saw-record-low-winter-and-spring-rain-now-comes-an-el-nino-summer-299276",
+     "published": "2026-12-17T17:09:53Z",
+     "summary": "",
+     "stale": false,
+     "author": "Hamish Lewis, Lecturer of Climate Science, University of Waikato"
+    },
+    {
      "title": "Can we power AI data centres without burning more fossil fuels?",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -439,6 +449,26 @@
      "author": "Grace Jennings-Edquist, Executive Producer, Podcasts, The Conversation"
     },
     {
+     "title": "UN secretary general: why the deadlock over the top job matters for the world",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/un-secretary-general-why-the-deadlock-over-the-top-job-matters-for-the-world-299382",
+     "published": "2026-12-17T15:07:11Z",
+     "summary": "",
+     "stale": false,
+     "author": "Jago Salmon, Principal Policy Fellow, Politics and Governance, ODI Global"
+    },
+    {
+     "title": "Why Christmas tree worms wear crowns and spiders give gifts all year round",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/why-christmas-tree-worms-wear-crowns-and-spiders-give-gifts-all-year-round-298415",
+     "published": "2026-12-17T13:50:41Z",
+     "summary": "",
+     "stale": false,
+     "author": "Alex Dittrich, Senior Lecturer in Zoology, Nottingham Trent University"
+    },
+    {
      "title": "Victorian upper house result: 16 Coalition, nine One Nation, nine Greens, six Labor",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,36 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne"
-    },
-    {
-     "title": "Grattan on Friday: Not even AI can tell us how fortunes will move for Albanese, Taylor and Hanson in 2027",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/grattan-on-friday-not-even-ai-can-tell-us-how-fortunes-will-move-for-albanese-taylor-and-hanson-in-2027-298501",
-     "published": "2026-12-17T06:36:50Z",
-     "summary": "",
-     "stale": false,
-     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
-    },
-    {
-     "title": "NZ companies have big climate ambitions. How many match what science demands?",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/nz-companies-have-big-climate-ambitions-how-many-match-what-science-demands-298965",
-     "published": "2026-12-16T22:36:10Z",
-     "summary": "",
-     "stale": false,
-     "author": "Hang Pham, Lecturer, School of Accounting and Commercial Law, Te Herenga Waka — Victoria University of Wellington"
-    },
-    {
-     "title": "We found a galaxy so primitive, it shows what the universe’s very first stars were like",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/we-found-a-galaxy-so-primitive-it-shows-what-the-universes-very-first-stars-were-like-298254",
-     "published": "2026-12-16T19:10:42Z",
-     "summary": "",
-     "stale": false,
-     "author": "Emma Ryan-Weber, Professor, Astrophysics, Swinburne University of Technology"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -913,32 +913,32 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Parts of NZ saw record-low winter and spring rain. Now comes an El Niño summer",
+   "published": "2026-12-17 17:09 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Can we power AI data centres without burning more fossil fuels?",
    "published": "2026-12-17 16:01 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "UN secretary general: why the deadlock over the top job matters for the world",
+   "published": "2026-12-17 15:07 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Why Christmas tree worms wear crowns and spiders give gifts all year round",
+   "published": "2026-12-17 13:50 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Victorian upper house result: 16 Coalition, nine One Nation, nine Greens, six Labor",
    "published": "2026-12-17 07:34 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Grattan on Friday: Not even AI can tell us how fortunes will move for Albanese, Taylor and Hanson in 2027",
-   "published": "2026-12-17 06:36 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "NZ companies have big climate ambitions. How many match what science demands?",
-   "published": "2026-12-16 22:36 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "We found a galaxy so primitive, it shows what the universe’s very first stars were like",
-   "published": "2026-12-16 19:10 UTC"
   },
   {
    "region": "Oceania",
