@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-17T22:01:24Z",
+ "generatedAt": "2026-12-17T23:01:46Z",
  "regions": [
   {
    "key": "europe",
@@ -429,9 +429,19 @@
    "stale": false,
    "items": [
     {
-     "title": "Number games: why two statistics that mean the same thing can seem so different",
+     "title": "Two Australian novels excavate historical traumas to shed light on our difficult present",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/two-australian-novels-excavate-historical-traumas-to-shed-light-on-our-difficult-present-296933",
+     "published": "2026-12-17T22:59:32Z",
+     "summary": "",
+     "stale": false,
+     "author": "Lucy Neave, Associate Professor, English, School of Literature, Languages and Linguistics, Australian National University"
+    },
+    {
+     "title": "Number games: why two statistics that mean the same thing can seem so different",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/number-games-why-two-statistics-that-mean-the-same-thing-can-seem-so-different-296597",
      "published": "2026-12-17T20:45:06Z",
      "summary": "",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Hamish Lewis, Lecturer of Climate Science, University of Waikato"
-    },
-    {
-     "title": "UN secretary general: why the deadlock over the top job matters for the world",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/un-secretary-general-why-the-deadlock-over-the-top-job-matters-for-the-world-299382",
-     "published": "2026-12-17T15:07:11Z",
-     "summary": "",
-     "stale": false,
-     "author": "Jago Salmon, Principal Policy Fellow, Politics and Governance, ODI Global"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Two Australian novels excavate historical traumas to shed light on our difficult present",
+   "published": "2026-12-17 22:59 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Number games: why two statistics that mean the same thing can seem so different",
    "published": "2026-12-17 20:45 UTC"
   },
@@ -933,12 +939,6 @@
    "source": "The Conversation",
    "title": "Parts of NZ saw record-low winter and spring rain. Now comes an El Niño summer",
    "published": "2026-12-17 17:09 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "UN secretary general: why the deadlock over the top job matters for the world",
-   "published": "2026-12-17 15:07 UTC"
   },
   {
    "region": "Oceania",
