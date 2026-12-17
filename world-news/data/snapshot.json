@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-17T06:01:42Z",
+ "generatedAt": "2026-12-17T07:01:49Z",
  "regions": [
   {
    "key": "europe",
@@ -62,7 +62,7 @@
      "link": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language/",
      "published": "2026-12-03T08:55:13Z",
      "summary": "“If you live outside a city or the Gaeltacht, it can be difficult to find opportunities to use your Irish in person, so it’s good to have that online community.”",
-     "stale": false,
+     "stale": true,
      "author": "Eduardo Avila"
     },
     {
@@ -72,7 +72,7 @@
      "link": "https://globalvoices.org/2026/11/10/ex-lawmaker-sentenced-to-12-5-years-in-prison-in-closed-door-trial-in-macau/",
      "published": "2026-11-10T05:36:17Z",
      "summary": "Macau recorded its first conviction under the city’s national security law on November 6, 2026, sentencing 69-year-old former lawmaker Au Kam San to 12.5 years in prison. Observers call it an “unfair” “sham trial”",
-     "stale": false,
+     "stale": true,
      "author": "Global Voices East Asia"
     },
     {
@@ -82,7 +82,7 @@
      "link": "https://globalvoices.org/2026/10/30/when-chatbots-become-answer-engines-ai-geopolitics-and-truth/",
      "published": "2026-10-30T19:30:47Z",
      "summary": "As AI chatbots become everyday sources of information, research from Kosovo raises questions about how these systems present and sometimes distort geopolitical narratives.",
-     "stale": false,
+     "stale": true,
      "author": "Guest Contributor"
     }
    ]
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Grattan on Friday: Not even AI can tell us how fortunes will move for Albanese, Taylor and Hanson in 2027",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/grattan-on-friday-not-even-ai-can-tell-us-how-fortunes-will-move-for-albanese-taylor-and-hanson-in-2027-298501",
+     "published": "2026-12-17T06:36:50Z",
+     "summary": "",
+     "stale": false,
+     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+    },
+    {
      "title": "Aboriginal mental health workers bridge a gap in a fragmented system. Here’s how",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Ramesh Thakur, Professor of International Relations, Australian National University"
-    },
-    {
-     "title": "Why are cats so revered in Islam?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/why-are-cats-so-revered-in-islam-298370",
-     "published": "2026-12-17T03:56:30Z",
-     "summary": "",
-     "stale": false,
-     "author": "Mehmet Ozalp, Professor of Islamic Studies, Head of School, The Centre for Islamic Studies and Civilisation, Charles Sturt University"
     },
     {
      "title": "NZ companies have big climate ambitions. How many match what science demands?",
@@ -536,9 +536,9 @@
    "id": "gv-western-europe",
    "source": "Global Voices",
    "region": "Europe",
-   "ok": true,
-   "items": 15,
-   "note": null
+   "ok": false,
+   "items": 3,
+   "note": "URLError: <urlopen error timed out>; kept 3 cached"
   },
   {
    "id": "gv-eastern-europe",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Grattan on Friday: Not even AI can tell us how fortunes will move for Albanese, Taylor and Hanson in 2027",
+   "published": "2026-12-17 06:36 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Aboriginal mental health workers bridge a gap in a fragmented system. Here’s how",
    "published": "2026-12-17 05:37 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "The UN can’t agree on a new secretary-general. What happens now?",
    "published": "2026-12-17 05:08 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Why are cats so revered in Islam?",
-   "published": "2026-12-17 03:56 UTC"
   },
   {
    "region": "Oceania",
