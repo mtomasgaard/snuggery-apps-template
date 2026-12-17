@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-17T00:01:47Z",
+ "generatedAt": "2026-12-17T01:01:42Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "How the burning of Black churches shaped the laws meant to protect American mosques today",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/how-the-burning-of-black-churches-shaped-the-laws-meant-to-protect-american-mosques-today-299227",
+     "published": "2026-12-16T23:37:16Z",
+     "summary": "",
+     "stale": false,
+     "author": "Asma Uddin, Assistant Professor of Law, Michigan State University; Institute for Humane Studies"
+    },
+    {
      "title": "Free returns let online shoppers delay their final purchase decisions, changing how people make choices",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Yanliu Huang, Professor of Marketing, Drexel University"
-    },
-    {
-     "title": "GLP-1 drugs are forcing retailers to overhaul return policies for clothes",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/glp-1-drugs-are-forcing-retailers-to-overhaul-return-policies-for-clothes-296804",
-     "published": "2026-12-16T13:43:40Z",
-     "summary": "",
-     "stale": false,
-     "author": "Lauren Beitelspacher, Professor of Marketing, Babson College"
     },
     {
      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
@@ -429,9 +429,19 @@
    "stale": false,
    "items": [
     {
-     "title": "NZ companies have big climate ambitions. How many match what science demands?",
+     "title": "An accidental discovery 50 years ago showed we don’t just hear with our ears",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/an-accidental-discovery-50-years-ago-showed-we-dont-just-hear-with-our-ears-296818",
+     "published": "2026-12-16T23:26:11Z",
+     "summary": "",
+     "stale": false,
+     "author": "Rebecca Holt, Research Fellow, School of Linguistics and Human Communication, Macquarie University"
+    },
+    {
+     "title": "NZ companies have big climate ambitions. How many match what science demands?",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/nz-companies-have-big-climate-ambitions-how-many-match-what-science-demands-298965",
      "published": "2026-12-16T22:36:10Z",
      "summary": "",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Emma Ryan-Weber, Professor, Astrophysics, Swinburne University of Technology"
-    },
-    {
-     "title": "There’s no way to ‘de-extinct’ lost species – and it distracts from the urgency of saving living ones",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/theres-no-way-to-de-extinct-lost-species-and-it-distracts-from-the-urgency-of-saving-living-ones-298340",
-     "published": "2026-12-16T19:09:48Z",
-     "summary": "",
-     "stale": false,
-     "author": "Philip Seddon, Professor of Wildlife Management, University of Otago"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Free returns let online shoppers delay their final purchase decisions, changing how people make choices",
-   "published": "2026-12-16 19:37 UTC"
+   "title": "How the burning of Black churches shaped the laws meant to protect American mosques today",
+   "published": "2026-12-16 23:37 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "GLP-1 drugs are forcing retailers to overhaul return policies for clothes",
-   "published": "2026-12-16 13:43 UTC"
+   "title": "Free returns let online shoppers delay their final purchase decisions, changing how people make choices",
+   "published": "2026-12-16 19:37 UTC"
   },
   {
    "region": "Americas",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "An accidental discovery 50 years ago showed we don’t just hear with our ears",
+   "published": "2026-12-16 23:26 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "NZ companies have big climate ambitions. How many match what science demands?",
    "published": "2026-12-16 22:36 UTC"
   },
@@ -933,12 +939,6 @@
    "source": "The Conversation",
    "title": "We found a galaxy so primitive, it shows what the universe’s very first stars were like",
    "published": "2026-12-16 19:10 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "There’s no way to ‘de-extinct’ lost species – and it distracts from the urgency of saving living ones",
-   "published": "2026-12-16 19:09 UTC"
   },
   {
    "region": "Oceania",
