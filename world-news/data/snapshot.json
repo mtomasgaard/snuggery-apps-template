@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-17T19:01:45Z",
+ "generatedAt": "2026-12-17T20:02:09Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569",
+     "published": "2026-12-17T19:55:25Z",
+     "summary": "",
+     "stale": false,
+     "author": "Christopher Tounsel, Professor of History and Director of African Studies, University of Washington"
+    },
+    {
      "title": "By nixing ‘friendly fire’ in favor of ‘incorrect targeting,’ the Pentagon’s rhetorical whiplash is on full display",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Mohammed Albakry, Professor of English and Applied Linguistics, Middle Tennessee State University"
-    },
-    {
-     "title": "‘Exomoons’ found orbiting planets beyond the solar system could be places to look for alien life – but astronomers need to confidently detect them first",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/exomoons-found-orbiting-planets-beyond-the-solar-system-could-be-places-to-look-for-alien-life-but-astronomers-need-to-confidently-detect-them-first-299074",
-     "published": "2026-12-17T13:48:15Z",
-     "summary": "",
-     "stale": false,
-     "author": "Chris Impey, University Distinguished Professor of Astronomy, University of Arizona"
     },
     {
      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
@@ -266,7 +266,7 @@
      "feed": "un-middle-east",
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
      "published": "2026-12-17T12:00:00Z",
-     "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974…",
+     "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974…",
      "stale": false
     },
     {
@@ -429,24 +429,44 @@
    "stale": false,
    "items": [
     {
-     "title": "Parts of NZ saw record-low winter and spring rain. Now comes an El Niño summer",
+     "title": "Finding it hard to stay active because of a disability? Here are 5 things that can help",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/finding-it-hard-to-stay-active-because-of-a-disability-here-are-5-things-that-can-help-297747",
+     "published": "2026-12-17T19:09:51Z",
+     "summary": "",
+     "stale": false,
+     "author": "Anne Tiedemann, Professor of Physical Activity and Health, Sydney School of Public Health, University of Sydney"
+    },
+    {
+     "title": "What you need to know about Australia’s vast, overlooked rangelands",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/what-you-need-to-know-about-australias-vast-overlooked-rangelands-297140",
+     "published": "2026-12-17T19:09:38Z",
+     "summary": "",
+     "stale": false,
+     "author": "Beth Penrose, Associate Professor, Pastoral Systems and Sustainability, Charles Darwin University"
+    },
+    {
+     "title": "We excavated fireplaces deep in the Gulf of Carpentaria, and found evidence of Indonesian seafarers from 275 years ago",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/we-excavated-fireplaces-deep-in-the-gulf-of-carpentaria-and-found-evidence-of-indonesian-seafarers-from-275-years-ago-298733",
+     "published": "2026-12-17T19:09:25Z",
+     "summary": "",
+     "stale": false,
+     "author": "Chris Urwin, Australian Research Council DECRA Research Fellow in Archaeology, Monash University"
+    },
+    {
+     "title": "Parts of NZ saw record-low winter and spring rain. Now comes an El Niño summer",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/parts-of-nz-saw-record-low-winter-and-spring-rain-now-comes-an-el-nino-summer-299276",
      "published": "2026-12-17T17:09:53Z",
      "summary": "",
      "stale": false,
      "author": "Hamish Lewis, Lecturer of Climate Science, University of Waikato"
-    },
-    {
-     "title": "Can we power AI data centres without burning more fossil fuels?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/can-we-power-ai-data-centres-without-burning-more-fossil-fuels-299206",
-     "published": "2026-12-17T16:01:56Z",
-     "summary": "",
-     "stale": false,
-     "author": "Grace Jennings-Edquist, Executive Producer, Podcasts, The Conversation"
     },
     {
      "title": "UN secretary general: why the deadlock over the top job matters for the world",
@@ -457,26 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Jago Salmon, Principal Policy Fellow, Politics and Governance, ODI Global"
-    },
-    {
-     "title": "Why Christmas tree worms wear crowns and spiders give gifts all year round",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/why-christmas-tree-worms-wear-crowns-and-spiders-give-gifts-all-year-round-298415",
-     "published": "2026-12-17T13:50:41Z",
-     "summary": "",
-     "stale": false,
-     "author": "Alex Dittrich, Senior Lecturer in Zoology, Nottingham Trent University"
-    },
-    {
-     "title": "Victorian upper house result: 16 Coalition, nine One Nation, nine Greens, six Labor",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/victorian-upper-house-result-16-coalition-nine-one-nation-nine-greens-six-labor-299180",
-     "published": "2026-12-17T07:34:20Z",
-     "summary": "",
-     "stale": false,
-     "author": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -721,13 +721,13 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "By nixing ‘friendly fire’ in favor of ‘incorrect targeting,’ the Pentagon’s rhetorical whiplash is on full display",
-   "published": "2026-12-17 13:48 UTC"
+   "title": "Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away",
+   "published": "2026-12-17 19:55 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "‘Exomoons’ found orbiting planets beyond the solar system could be places to look for alien life – but astronomers need to confidently detect them first",
+   "title": "By nixing ‘friendly fire’ in favor of ‘incorrect targeting,’ the Pentagon’s rhetorical whiplash is on full display",
    "published": "2026-12-17 13:48 UTC"
   },
   {
@@ -913,32 +913,32 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Finding it hard to stay active because of a disability? Here are 5 things that can help",
+   "published": "2026-12-17 19:09 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "What you need to know about Australia’s vast, overlooked rangelands",
+   "published": "2026-12-17 19:09 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "We excavated fireplaces deep in the Gulf of Carpentaria, and found evidence of Indonesian seafarers from 275 years ago",
+   "published": "2026-12-17 19:09 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Parts of NZ saw record-low winter and spring rain. Now comes an El Niño summer",
    "published": "2026-12-17 17:09 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Can we power AI data centres without burning more fossil fuels?",
-   "published": "2026-12-17 16:01 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
    "title": "UN secretary general: why the deadlock over the top job matters for the world",
    "published": "2026-12-17 15:07 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Why Christmas tree worms wear crowns and spiders give gifts all year round",
-   "published": "2026-12-17 13:50 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Victorian upper house result: 16 Coalition, nine One Nation, nine Greens, six Labor",
-   "published": "2026-12-17 07:34 UTC"
   },
   {
    "region": "Oceania",
