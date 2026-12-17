@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-17T04:01:35Z",
+ "generatedAt": "2026-12-17T05:01:26Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Why are cats so revered in Islam?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/why-are-cats-so-revered-in-islam-298370",
+     "published": "2026-12-17T03:56:30Z",
+     "summary": "",
+     "stale": false,
+     "author": "Mehmet Ozalp, Professor of Islamic Studies, Head of School, The Centre for Islamic Studies and Civilisation, Charles Sturt University"
+    },
+    {
      "title": "In an experiment, an AI model produced 52 citations. Only two were real",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -457,16 +467,6 @@
      "summary": "",
      "stale": false,
      "author": "Hang Pham, Lecturer, School of Accounting and Commercial Law, Te Herenga Waka — Victoria University of Wellington"
-    },
-    {
-     "title": "14 writers collaborated on a new kind of climate story – here’s what they learned",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/14-writers-collaborated-on-a-new-kind-of-climate-story-heres-what-they-learned-298850",
-     "published": "2026-12-16T22:12:07Z",
-     "summary": "",
-     "stale": false,
-     "author": "Rachel Hennessy, Senior Lecturer in Creative Writing, The University of Melbourne"
     },
     {
      "title": "We found a galaxy so primitive, it shows what the universe’s very first stars were like",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Why are cats so revered in Islam?",
+   "published": "2026-12-17 03:56 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "In an experiment, an AI model produced 52 citations. Only two were real",
    "published": "2026-12-17 00:44 UTC"
   },
@@ -927,12 +933,6 @@
    "source": "The Conversation",
    "title": "NZ companies have big climate ambitions. How many match what science demands?",
    "published": "2026-12-16 22:36 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "14 writers collaborated on a new kind of climate story – here’s what they learned",
-   "published": "2026-12-16 22:12 UTC"
   },
   {
    "region": "Oceania",
