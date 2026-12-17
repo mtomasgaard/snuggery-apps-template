@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-17T01:01:42Z",
+ "generatedAt": "2026-12-17T02:01:46Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "In an experiment, an AI model produced 52 citations. Only two were real",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745",
+     "published": "2026-12-17T00:44:16Z",
+     "summary": "",
+     "stale": false,
+     "author": "Michael Borck, Lecturer, School of Marketing and Management, Curtin University"
+    },
+    {
      "title": "An accidental discovery 50 years ago showed we don’t just hear with our ears",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -457,16 +467,6 @@
      "summary": "",
      "stale": false,
      "author": "Rachel Hennessy, Senior Lecturer in Creative Writing, The University of Melbourne"
-    },
-    {
-     "title": "‘The tone of a robot’: what early childhood educators think about using AI",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/the-tone-of-a-robot-what-early-childhood-educators-think-about-using-ai-298861",
-     "published": "2026-12-16T19:10:53Z",
-     "summary": "",
-     "stale": false,
-     "author": "Holly Tootell, Senior Lecturer, STEM Education, University of Canberra"
     },
     {
      "title": "We found a galaxy so primitive, it shows what the universe’s very first stars were like",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "In an experiment, an AI model produced 52 citations. Only two were real",
+   "published": "2026-12-17 00:44 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "An accidental discovery 50 years ago showed we don’t just hear with our ears",
    "published": "2026-12-16 23:26 UTC"
   },
@@ -927,12 +933,6 @@
    "source": "The Conversation",
    "title": "14 writers collaborated on a new kind of climate story – here’s what they learned",
    "published": "2026-12-16 22:12 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "‘The tone of a robot’: what early childhood educators think about using AI",
-   "published": "2026-12-16 19:10 UTC"
   },
   {
    "region": "Oceania",
