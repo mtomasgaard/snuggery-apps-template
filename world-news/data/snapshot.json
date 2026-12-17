@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-17T21:01:45Z",
+ "generatedAt": "2026-12-17T22:01:24Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/thousands-of-new-potential-planets-outside-the-solar-system-announced-with-one-huge-data-drop-from-the-gaia-telescope-299042",
+     "published": "2026-12-17T21:56:26Z",
+     "summary": "",
+     "stale": false,
+     "author": "Asaf Kaya, Ph.D. Student in Physics, Washington University in St. Louis"
+    },
+    {
      "title": "Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Christopher Tounsel, Professor of History and Director of African Studies, University of Washington"
-    },
-    {
-     "title": "By nixing ‘friendly fire’ in favor of ‘incorrect targeting,’ the Pentagon’s rhetorical whiplash is on full display",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/by-nixing-friendly-fire-in-favor-of-incorrect-targeting-the-pentagons-rhetorical-whiplash-is-on-full-display-299160",
-     "published": "2026-12-17T13:48:38Z",
-     "summary": "",
-     "stale": false,
-     "author": "Mohammed Albakry, Professor of English and Applied Linguistics, Middle Tennessee State University"
     },
     {
      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Number games: why two statistics that mean the same thing can seem so different",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/number-games-why-two-statistics-that-mean-the-same-thing-can-seem-so-different-296597",
+     "published": "2026-12-17T20:45:06Z",
+     "summary": "",
+     "stale": false,
+     "author": "Nicola Morton, Lecturer in Psychology, University of Canterbury"
+    },
+    {
      "title": "Finding it hard to stay active because of a disability? Here are 5 things that can help",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Beth Penrose, Associate Professor, Pastoral Systems and Sustainability, Charles Darwin University"
-    },
-    {
-     "title": "We excavated fireplaces deep in the Gulf of Carpentaria, and found evidence of Indonesian seafarers from 275 years ago",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/we-excavated-fireplaces-deep-in-the-gulf-of-carpentaria-and-found-evidence-of-indonesian-seafarers-from-275-years-ago-298733",
-     "published": "2026-12-17T19:09:25Z",
-     "summary": "",
-     "stale": false,
-     "author": "Chris Urwin, Australian Research Council DECRA Research Fellow in Archaeology, Monash University"
     },
     {
      "title": "Parts of NZ saw record-low winter and spring rain. Now comes an El Niño summer",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away",
-   "published": "2026-12-17 19:55 UTC"
+   "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+   "published": "2026-12-17 21:56 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "By nixing ‘friendly fire’ in favor of ‘incorrect targeting,’ the Pentagon’s rhetorical whiplash is on full display",
-   "published": "2026-12-17 13:48 UTC"
+   "title": "Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away",
+   "published": "2026-12-17 19:55 UTC"
   },
   {
    "region": "Americas",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Number games: why two statistics that mean the same thing can seem so different",
+   "published": "2026-12-17 20:45 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Finding it hard to stay active because of a disability? Here are 5 things that can help",
    "published": "2026-12-17 19:09 UTC"
   },
@@ -920,12 +926,6 @@
    "region": "Oceania",
    "source": "The Conversation",
    "title": "What you need to know about Australia’s vast, overlooked rangelands",
-   "published": "2026-12-17 19:09 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "We excavated fireplaces deep in the Gulf of Carpentaria, and found evidence of Indonesian seafarers from 275 years ago",
    "published": "2026-12-17 19:09 UTC"
   },
   {
