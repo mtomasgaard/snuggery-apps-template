@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-17T16:01:32Z",
+ "generatedAt": "2026-12-17T17:01:29Z",
  "regions": [
   {
    "key": "europe",
@@ -261,6 +261,24 @@
    "stale": false,
    "items": [
     {
+     "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+     "published": "2026-12-17T12:00:00Z",
+     "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974…",
+     "stale": false
+    },
+    {
+     "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+     "published": "2026-12-17T12:00:00Z",
+     "summary": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.",
+     "stale": false
+    },
+    {
      "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
      "source": "UN News",
      "feed": "un-middle-east",
@@ -276,24 +294,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
      "published": "2026-12-14T12:00:00Z",
      "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday…",
-     "stale": false
-    },
-    {
-     "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168987",
-     "published": "2026-12-12T12:00:00Z",
-     "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
-     "stale": false
-    },
-    {
-     "title": "Security Council LIVE: Syria’s fragile progress",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168990",
-     "published": "2026-12-11T12:00:00Z",
-     "summary": "Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war. The Security Council heard the…",
      "stale": false
     },
     {
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Can we power AI data centres without burning more fossil fuels?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/can-we-power-ai-data-centres-without-burning-more-fossil-fuels-299206",
+     "published": "2026-12-17T16:01:56Z",
+     "summary": "",
+     "stale": false,
+     "author": "Grace Jennings-Edquist, Executive Producer, Podcasts, The Conversation"
+    },
+    {
      "title": "Victorian upper house result: 16 Coalition, nine One Nation, nine Greens, six Labor",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
-    },
-    {
-     "title": "Aboriginal mental health workers bridge a gap in a fragmented system. Here’s how",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/aboriginal-mental-health-workers-bridge-a-gap-in-a-fragmented-system-heres-how-294460",
-     "published": "2026-12-17T05:37:17Z",
-     "summary": "",
-     "stale": false,
-     "author": "Helen Milroy, Professor & Director, Centre for Aboriginal Medical and Dental Health (CAMDH), The University of Western Australia"
     },
     {
      "title": "NZ companies have big climate ambitions. How many match what science demands?",
@@ -817,6 +817,18 @@
   {
    "region": "Middle East",
    "source": "UN News",
+   "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+   "published": "2026-12-17 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
+   "source": "UN News",
+   "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+   "published": "2026-12-17 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
+   "source": "UN News",
    "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
    "published": "2026-12-16 12:00 UTC"
   },
@@ -825,18 +837,6 @@
    "source": "UN News",
    "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
    "published": "2026-12-14 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
-   "published": "2026-12-12 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Security Council LIVE: Syria’s fragile progress",
-   "published": "2026-12-11 12:00 UTC"
   },
   {
    "region": "Middle East",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Can we power AI data centres without burning more fossil fuels?",
+   "published": "2026-12-17 16:01 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Victorian upper house result: 16 Coalition, nine One Nation, nine Greens, six Labor",
    "published": "2026-12-17 07:34 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Grattan on Friday: Not even AI can tell us how fortunes will move for Albanese, Taylor and Hanson in 2027",
    "published": "2026-12-17 06:36 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Aboriginal mental health workers bridge a gap in a fragmented system. Here’s how",
-   "published": "2026-12-17 05:37 UTC"
   },
   {
    "region": "Oceania",
