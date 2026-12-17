@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-17T08:01:45Z",
+ "generatedAt": "2026-12-17T09:01:26Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Victorian upper house result: 16 Coalition, nine One Nation, nine Greens, six Labor",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/victorian-upper-house-result-16-coalition-nine-one-nation-nine-greens-six-labor-299180",
+     "published": "2026-12-17T07:34:20Z",
+     "summary": "",
+     "stale": false,
+     "author": "Adrian Beaumont, Election Analyst (Psephologist) at The Conversation; and Honorary Associate, School of Mathematics and Statistics, The University of Melbourne"
+    },
+    {
      "title": "Grattan on Friday: Not even AI can tell us how fortunes will move for Albanese, Taylor and Hanson in 2027",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Helen Milroy, Professor & Director, Centre for Aboriginal Medical and Dental Health (CAMDH), The University of Western Australia"
-    },
-    {
-     "title": "The UN can’t agree on a new secretary-general. What happens now?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/the-un-cant-agree-on-a-new-secretary-general-what-happens-now-299357",
-     "published": "2026-12-17T05:08:52Z",
-     "summary": "",
-     "stale": false,
-     "author": "Ramesh Thakur, Professor of International Relations, Australian National University"
     },
     {
      "title": "NZ companies have big climate ambitions. How many match what science demands?",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Victorian upper house result: 16 Coalition, nine One Nation, nine Greens, six Labor",
+   "published": "2026-12-17 07:34 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Grattan on Friday: Not even AI can tell us how fortunes will move for Albanese, Taylor and Hanson in 2027",
    "published": "2026-12-17 06:36 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Aboriginal mental health workers bridge a gap in a fragmented system. Here’s how",
    "published": "2026-12-17 05:37 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "The UN can’t agree on a new secretary-general. What happens now?",
-   "published": "2026-12-17 05:08 UTC"
   },
   {
    "region": "Oceania",
