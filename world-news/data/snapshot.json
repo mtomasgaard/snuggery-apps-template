@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-17T13:01:26Z",
+ "generatedAt": "2026-12-17T14:01:31Z",
  "regions": [
   {
    "key": "europe",
@@ -93,24 +93,24 @@
    "stale": false,
    "items": [
     {
-     "title": "‘Strict liability’: The legal standard several states are using to try to rein in AI",
+     "title": "By nixing ‘friendly fire’ in favor of ‘incorrect targeting,’ the Pentagon’s rhetorical whiplash is on full display",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
-     "published": "2026-12-17T01:56:11Z",
+     "link": "https://theconversation.com/by-nixing-friendly-fire-in-favor-of-incorrect-targeting-the-pentagons-rhetorical-whiplash-is-on-full-display-299160",
+     "published": "2026-12-17T13:48:38Z",
      "summary": "",
      "stale": false,
-     "author": "Deven Desai, Professor of Business Law and Ethics; Associate Director for Law, Policy, and Ethics at the Machine Learning Center, Georgia Institute of…"
+     "author": "Mohammed Albakry, Professor of English and Applied Linguistics, Middle Tennessee State University"
     },
     {
-     "title": "How the burning of Black churches shaped the laws meant to protect American mosques today",
+     "title": "‘Exomoons’ found orbiting planets beyond the solar system could be places to look for alien life – but astronomers need to confidently detect them first",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/how-the-burning-of-black-churches-shaped-the-laws-meant-to-protect-american-mosques-today-299227",
-     "published": "2026-12-16T23:37:16Z",
+     "link": "https://theconversation.com/exomoons-found-orbiting-planets-beyond-the-solar-system-could-be-places-to-look-for-alien-life-but-astronomers-need-to-confidently-detect-them-first-299074",
+     "published": "2026-12-17T13:48:15Z",
      "summary": "",
      "stale": false,
-     "author": "Asma Uddin, Assistant Professor of Law, Michigan State University; Institute for Humane Studies"
+     "author": "Chris Impey, University Distinguished Professor of Astronomy, University of Arizona"
     },
     {
      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "‘Strict liability’: The legal standard several states are using to try to rein in AI",
-   "published": "2026-12-17 01:56 UTC"
+   "title": "By nixing ‘friendly fire’ in favor of ‘incorrect targeting,’ the Pentagon’s rhetorical whiplash is on full display",
+   "published": "2026-12-17 13:48 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "How the burning of Black churches shaped the laws meant to protect American mosques today",
-   "published": "2026-12-16 23:37 UTC"
+   "title": "‘Exomoons’ found orbiting planets beyond the solar system could be places to look for alien life – but astronomers need to confidently detect them first",
+   "published": "2026-12-17 13:48 UTC"
   },
   {
    "region": "Americas",
