@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-18T20:43:36Z",
+ "generatedAt": "2026-12-18T23:01:21Z",
  "zone": "NO2",
  "zoneName": "Norway south-west",
  "timezone": "Europe/Oslo",
@@ -16,409 +16,23 @@
  },
  "days": [
   {
-   "date": "2026-12-18",
-   "label": "Today",
-   "source": "fetched",
-   "intervals": 96,
-   "min": 134.05,
-   "max": 182.6,
-   "mean": 164.69
-  },
-  {
    "date": "2026-12-19",
-   "label": "Tomorrow",
+   "label": "Today",
    "source": "fetched",
    "intervals": 96,
    "min": 123.29,
    "max": 174.4,
    "mean": 147.16
+  },
+  {
+   "date": "2026-12-20",
+   "label": "Tomorrow",
+   "source": "pending",
+   "intervals": 0,
+   "note": "no prices published for 2026-12-20"
   }
  ],
  "hours": [
-  {
-   "start": "2026-12-18T00:00:00+01:00",
-   "price": 164.93
-  },
-  {
-   "start": "2026-12-18T00:15:00+01:00",
-   "price": 161.76
-  },
-  {
-   "start": "2026-12-18T00:30:00+01:00",
-   "price": 161.23
-  },
-  {
-   "start": "2026-12-18T00:45:00+01:00",
-   "price": 157.69
-  },
-  {
-   "start": "2026-12-18T01:00:00+01:00",
-   "price": 160.78
-  },
-  {
-   "start": "2026-12-18T01:15:00+01:00",
-   "price": 154.3
-  },
-  {
-   "start": "2026-12-18T01:30:00+01:00",
-   "price": 153.16
-  },
-  {
-   "start": "2026-12-18T01:45:00+01:00",
-   "price": 144.7
-  },
-  {
-   "start": "2026-12-18T02:00:00+01:00",
-   "price": 151.58
-  },
-  {
-   "start": "2026-12-18T02:15:00+01:00",
-   "price": 144.96
-  },
-  {
-   "start": "2026-12-18T02:30:00+01:00",
-   "price": 143.92
-  },
-  {
-   "start": "2026-12-18T02:45:00+01:00",
-   "price": 141.27
-  },
-  {
-   "start": "2026-12-18T03:00:00+01:00",
-   "price": 138.17
-  },
-  {
-   "start": "2026-12-18T03:15:00+01:00",
-   "price": 134.05
-  },
-  {
-   "start": "2026-12-18T03:30:00+01:00",
-   "price": 136.24
-  },
-  {
-   "start": "2026-12-18T03:45:00+01:00",
-   "price": 136.27
-  },
-  {
-   "start": "2026-12-18T04:00:00+01:00",
-   "price": 135.27
-  },
-  {
-   "start": "2026-12-18T04:15:00+01:00",
-   "price": 136.45
-  },
-  {
-   "start": "2026-12-18T04:30:00+01:00",
-   "price": 137.23
-  },
-  {
-   "start": "2026-12-18T04:45:00+01:00",
-   "price": 139.12
-  },
-  {
-   "start": "2026-12-18T05:00:00+01:00",
-   "price": 136.09
-  },
-  {
-   "start": "2026-12-18T05:15:00+01:00",
-   "price": 137.83
-  },
-  {
-   "start": "2026-12-18T05:30:00+01:00",
-   "price": 136.81
-  },
-  {
-   "start": "2026-12-18T05:45:00+01:00",
-   "price": 138.97
-  },
-  {
-   "start": "2026-12-18T06:00:00+01:00",
-   "price": 139.92
-  },
-  {
-   "start": "2026-12-18T06:15:00+01:00",
-   "price": 151.62
-  },
-  {
-   "start": "2026-12-18T06:30:00+01:00",
-   "price": 159.63
-  },
-  {
-   "start": "2026-12-18T06:45:00+01:00",
-   "price": 164.12
-  },
-  {
-   "start": "2026-12-18T07:00:00+01:00",
-   "price": 166.3
-  },
-  {
-   "start": "2026-12-18T07:15:00+01:00",
-   "price": 171.58
-  },
-  {
-   "start": "2026-12-18T07:30:00+01:00",
-   "price": 174.14
-  },
-  {
-   "start": "2026-12-18T07:45:00+01:00",
-   "price": 177.4
-  },
-  {
-   "start": "2026-12-18T08:00:00+01:00",
-   "price": 179.41
-  },
-  {
-   "start": "2026-12-18T08:15:00+01:00",
-   "price": 179.69
-  },
-  {
-   "start": "2026-12-18T08:30:00+01:00",
-   "price": 179.45
-  },
-  {
-   "start": "2026-12-18T08:45:00+01:00",
-   "price": 180.0
-  },
-  {
-   "start": "2026-12-18T09:00:00+01:00",
-   "price": 180.01
-  },
-  {
-   "start": "2026-12-18T09:15:00+01:00",
-   "price": 179.2
-  },
-  {
-   "start": "2026-12-18T09:30:00+01:00",
-   "price": 177.98
-  },
-  {
-   "start": "2026-12-18T09:45:00+01:00",
-   "price": 173.8
-  },
-  {
-   "start": "2026-12-18T10:00:00+01:00",
-   "price": 178.65
-  },
-  {
-   "start": "2026-12-18T10:15:00+01:00",
-   "price": 177.54
-  },
-  {
-   "start": "2026-12-18T10:30:00+01:00",
-   "price": 175.93
-  },
-  {
-   "start": "2026-12-18T10:45:00+01:00",
-   "price": 174.04
-  },
-  {
-   "start": "2026-12-18T11:00:00+01:00",
-   "price": 172.79
-  },
-  {
-   "start": "2026-12-18T11:15:00+01:00",
-   "price": 170.36
-  },
-  {
-   "start": "2026-12-18T11:30:00+01:00",
-   "price": 171.09
-  },
-  {
-   "start": "2026-12-18T11:45:00+01:00",
-   "price": 170.58
-  },
-  {
-   "start": "2026-12-18T12:00:00+01:00",
-   "price": 173.6
-  },
-  {
-   "start": "2026-12-18T12:15:00+01:00",
-   "price": 170.9
-  },
-  {
-   "start": "2026-12-18T12:30:00+01:00",
-   "price": 170.93
-  },
-  {
-   "start": "2026-12-18T12:45:00+01:00",
-   "price": 170.09
-  },
-  {
-   "start": "2026-12-18T13:00:00+01:00",
-   "price": 169.27
-  },
-  {
-   "start": "2026-12-18T13:15:00+01:00",
-   "price": 168.89
-  },
-  {
-   "start": "2026-12-18T13:30:00+01:00",
-   "price": 167.94
-  },
-  {
-   "start": "2026-12-18T13:45:00+01:00",
-   "price": 169.49
-  },
-  {
-   "start": "2026-12-18T14:00:00+01:00",
-   "price": 169.21
-  },
-  {
-   "start": "2026-12-18T14:15:00+01:00",
-   "price": 171.51
-  },
-  {
-   "start": "2026-12-18T14:30:00+01:00",
-   "price": 174.09
-  },
-  {
-   "start": "2026-12-18T14:45:00+01:00",
-   "price": 176.21
-  },
-  {
-   "start": "2026-12-18T15:00:00+01:00",
-   "price": 171.79
-  },
-  {
-   "start": "2026-12-18T15:15:00+01:00",
-   "price": 175.4
-  },
-  {
-   "start": "2026-12-18T15:30:00+01:00",
-   "price": 178.32
-  },
-  {
-   "start": "2026-12-18T15:45:00+01:00",
-   "price": 179.83
-  },
-  {
-   "start": "2026-12-18T16:00:00+01:00",
-   "price": 179.91
-  },
-  {
-   "start": "2026-12-18T16:15:00+01:00",
-   "price": 180.74
-  },
-  {
-   "start": "2026-12-18T16:30:00+01:00",
-   "price": 176.88
-  },
-  {
-   "start": "2026-12-18T16:45:00+01:00",
-   "price": 176.9
-  },
-  {
-   "start": "2026-12-18T17:00:00+01:00",
-   "price": 179.44
-  },
-  {
-   "start": "2026-12-18T17:15:00+01:00",
-   "price": 179.99
-  },
-  {
-   "start": "2026-12-18T17:30:00+01:00",
-   "price": 181.95
-  },
-  {
-   "start": "2026-12-18T17:45:00+01:00",
-   "price": 182.6
-  },
-  {
-   "start": "2026-12-18T18:00:00+01:00",
-   "price": 180.34
-  },
-  {
-   "start": "2026-12-18T18:15:00+01:00",
-   "price": 179.57
-  },
-  {
-   "start": "2026-12-18T18:30:00+01:00",
-   "price": 178.99
-  },
-  {
-   "start": "2026-12-18T18:45:00+01:00",
-   "price": 180.38
-  },
-  {
-   "start": "2026-12-18T19:00:00+01:00",
-   "price": 179.66
-  },
-  {
-   "start": "2026-12-18T19:15:00+01:00",
-   "price": 178.73
-  },
-  {
-   "start": "2026-12-18T19:30:00+01:00",
-   "price": 176.59
-  },
-  {
-   "start": "2026-12-18T19:45:00+01:00",
-   "price": 172.29
-  },
-  {
-   "start": "2026-12-18T20:00:00+01:00",
-   "price": 177.97
-  },
-  {
-   "start": "2026-12-18T20:15:00+01:00",
-   "price": 172.08
-  },
-  {
-   "start": "2026-12-18T20:30:00+01:00",
-   "price": 168.02
-  },
-  {
-   "start": "2026-12-18T20:45:00+01:00",
-   "price": 162.94
-  },
-  {
-   "start": "2026-12-18T21:00:00+01:00",
-   "price": 171.12
-  },
-  {
-   "start": "2026-12-18T21:15:00+01:00",
-   "price": 169.97
-  },
-  {
-   "start": "2026-12-18T21:30:00+01:00",
-   "price": 167.31
-  },
-  {
-   "start": "2026-12-18T21:45:00+01:00",
-   "price": 163.26
-  },
-  {
-   "start": "2026-12-18T22:00:00+01:00",
-   "price": 164.78
-  },
-  {
-   "start": "2026-12-18T22:15:00+01:00",
-   "price": 162.49
-  },
-  {
-   "start": "2026-12-18T22:30:00+01:00",
-   "price": 160.67
-  },
-  {
-   "start": "2026-12-18T22:45:00+01:00",
-   "price": 156.07
-  },
-  {
-   "start": "2026-12-18T23:00:00+01:00",
-   "price": 154.36
-  },
-  {
-   "start": "2026-12-18T23:15:00+01:00",
-   "price": 148.17
-  },
-  {
-   "start": "2026-12-18T23:30:00+01:00",
-   "price": 144.87
-  },
-  {
-   "start": "2026-12-18T23:45:00+01:00",
-   "price": 136.05
-  },
   {
    "start": "2026-12-19T00:00:00+01:00",
    "price": 136.09
@@ -809,368 +423,6 @@
   {
    "row": "hour",
    "day": "Today",
-   "date": "2026-12-18",
-   "time": "00:00",
-   "price": 161.4,
-   "unit": "EUR/MWh",
-   "rank": 9,
-   "ofHours": 24,
-   "vsMeanPct": -2
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "01:00",
-   "price": 153.24,
-   "unit": "EUR/MWh",
-   "rank": 6,
-   "ofHours": 24,
-   "vsMeanPct": -7
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "02:00",
-   "price": 145.43,
-   "unit": "EUR/MWh",
-   "rank": 4,
-   "ofHours": 24,
-   "vsMeanPct": -12
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "03:00",
-   "price": 136.18,
-   "unit": "EUR/MWh",
-   "rank": 1,
-   "ofHours": 24,
-   "vsMeanPct": -17
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "04:00",
-   "price": 137.02,
-   "unit": "EUR/MWh",
-   "rank": 2,
-   "ofHours": 24,
-   "vsMeanPct": -17
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "05:00",
-   "price": 137.43,
-   "unit": "EUR/MWh",
-   "rank": 3,
-   "ofHours": 24,
-   "vsMeanPct": -17
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "06:00",
-   "price": 153.82,
-   "unit": "EUR/MWh",
-   "rank": 7,
-   "ofHours": 24,
-   "vsMeanPct": -7
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "07:00",
-   "price": 172.36,
-   "unit": "EUR/MWh",
-   "rank": 15,
-   "ofHours": 24,
-   "vsMeanPct": 5
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "08:00",
-   "price": 179.64,
-   "unit": "EUR/MWh",
-   "rank": 22,
-   "ofHours": 24,
-   "vsMeanPct": 9
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "09:00",
-   "price": 177.75,
-   "unit": "EUR/MWh",
-   "rank": 20,
-   "ofHours": 24,
-   "vsMeanPct": 8
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "10:00",
-   "price": 176.54,
-   "unit": "EUR/MWh",
-   "rank": 18,
-   "ofHours": 24,
-   "vsMeanPct": 7
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "11:00",
-   "price": 171.21,
-   "unit": "EUR/MWh",
-   "rank": 13,
-   "ofHours": 24,
-   "vsMeanPct": 4
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "12:00",
-   "price": 171.38,
-   "unit": "EUR/MWh",
-   "rank": 14,
-   "ofHours": 24,
-   "vsMeanPct": 4
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "13:00",
-   "price": 168.9,
-   "unit": "EUR/MWh",
-   "rank": 11,
-   "ofHours": 24,
-   "vsMeanPct": 3
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "14:00",
-   "price": 172.75,
-   "unit": "EUR/MWh",
-   "rank": 16,
-   "ofHours": 24,
-   "vsMeanPct": 5
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "15:00",
-   "price": 176.34,
-   "unit": "EUR/MWh",
-   "rank": 17,
-   "ofHours": 24,
-   "vsMeanPct": 7
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "16:00",
-   "price": 178.61,
-   "unit": "EUR/MWh",
-   "rank": 21,
-   "ofHours": 24,
-   "vsMeanPct": 8
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "17:00",
-   "price": 181.0,
-   "unit": "EUR/MWh",
-   "rank": 24,
-   "ofHours": 24,
-   "vsMeanPct": 10
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "18:00",
-   "price": 179.82,
-   "unit": "EUR/MWh",
-   "rank": 23,
-   "ofHours": 24,
-   "vsMeanPct": 9
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "price": 176.82,
-   "unit": "EUR/MWh",
-   "rank": 19,
-   "ofHours": 24,
-   "vsMeanPct": 7
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "20:00",
-   "price": 170.25,
-   "unit": "EUR/MWh",
-   "rank": 12,
-   "ofHours": 24,
-   "vsMeanPct": 3
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "21:00",
-   "price": 167.91,
-   "unit": "EUR/MWh",
-   "rank": 10,
-   "ofHours": 24,
-   "vsMeanPct": 2
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "22:00",
-   "price": 161.0,
-   "unit": "EUR/MWh",
-   "rank": 8,
-   "ofHours": 24,
-   "vsMeanPct": -2
-  },
-  {
-   "row": "hour",
-   "day": "Today",
-   "date": "2026-12-18",
-   "time": "23:00",
-   "price": 145.86,
-   "unit": "EUR/MWh",
-   "rank": 5,
-   "ofHours": 24,
-   "vsMeanPct": -11
-  },
-  {
-   "row": "appliance",
-   "day": "Today",
-   "date": "2026-12-18",
-   "appliance": "Dishwasher",
-   "runHours": 2.0,
-   "windowScope": "whole day",
-   "cheapestStart": "03:15",
-   "cheapestEnd": "05:15",
-   "avgPrice": 136.34,
-   "dayMean": 164.69,
-   "unit": "EUR/MWh",
-   "savingPct": 17
-  },
-  {
-   "row": "appliance",
-   "day": "Today",
-   "date": "2026-12-18",
-   "appliance": "Dishwasher",
-   "runHours": 2.0,
-   "windowScope": "from 21:30",
-   "cheapestStart": "22:00",
-   "cheapestEnd": "00:00",
-   "avgPrice": 153.43,
-   "dayMean": 164.69,
-   "unit": "EUR/MWh",
-   "savingPct": 7
-  },
-  {
-   "row": "appliance",
-   "day": "Today",
-   "date": "2026-12-18",
-   "appliance": "Washing machine",
-   "runHours": 1.5,
-   "windowScope": "whole day",
-   "cheapestStart": "03:15",
-   "cheapestEnd": "04:45",
-   "avgPrice": 135.92,
-   "dayMean": 164.69,
-   "unit": "EUR/MWh",
-   "savingPct": 17
-  },
-  {
-   "row": "appliance",
-   "day": "Today",
-   "date": "2026-12-18",
-   "appliance": "Washing machine",
-   "runHours": 1.5,
-   "windowScope": "from 21:30",
-   "cheapestStart": "22:30",
-   "cheapestEnd": "00:00",
-   "avgPrice": 150.03,
-   "dayMean": 164.69,
-   "unit": "EUR/MWh",
-   "savingPct": 9
-  },
-  {
-   "row": "appliance",
-   "day": "Today",
-   "date": "2026-12-18",
-   "appliance": "Car charging",
-   "runHours": 4.0,
-   "windowScope": "whole day",
-   "cheapestStart": "02:15",
-   "cheapestEnd": "06:15",
-   "avgPrice": 138.29,
-   "dayMean": 164.69,
-   "unit": "EUR/MWh",
-   "savingPct": 16
-  },
-  {
-   "row": "appliance",
-   "day": "Today",
-   "date": "2026-12-18",
-   "appliance": "Tumble dryer",
-   "runHours": 2.0,
-   "windowScope": "whole day",
-   "cheapestStart": "03:15",
-   "cheapestEnd": "05:15",
-   "avgPrice": 136.34,
-   "dayMean": 164.69,
-   "unit": "EUR/MWh",
-   "savingPct": 17
-  },
-  {
-   "row": "appliance",
-   "day": "Today",
-   "date": "2026-12-18",
-   "appliance": "Tumble dryer",
-   "runHours": 2.0,
-   "windowScope": "from 21:30",
-   "cheapestStart": "22:00",
-   "cheapestEnd": "00:00",
-   "avgPrice": 153.43,
-   "dayMean": 164.69,
-   "unit": "EUR/MWh",
-   "savingPct": 7
-  },
-  {
-   "row": "hour",
-   "day": "Tomorrow",
    "date": "2026-12-19",
    "time": "00:00",
    "price": 133.85,
@@ -1181,7 +433,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "01:00",
    "price": 132.54,
@@ -1192,7 +444,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "02:00",
    "price": 128.03,
@@ -1203,7 +455,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "03:00",
    "price": 127.41,
@@ -1214,7 +466,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "04:00",
    "price": 124.27,
@@ -1225,7 +477,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "05:00",
    "price": 124.55,
@@ -1236,7 +488,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "06:00",
    "price": 127.06,
@@ -1247,7 +499,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "07:00",
    "price": 131.51,
@@ -1258,7 +510,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "08:00",
    "price": 134.44,
@@ -1269,7 +521,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "09:00",
    "price": 144.37,
@@ -1280,7 +532,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "10:00",
    "price": 156.26,
@@ -1291,7 +543,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "11:00",
    "price": 151.07,
@@ -1302,7 +554,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "12:00",
    "price": 155.22,
@@ -1313,7 +565,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "13:00",
    "price": 158.58,
@@ -1324,7 +576,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "14:00",
    "price": 156.78,
@@ -1335,7 +587,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "15:00",
    "price": 156.72,
@@ -1346,7 +598,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "16:00",
    "price": 167.35,
@@ -1357,7 +609,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "17:00",
    "price": 171.39,
@@ -1368,7 +620,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "18:00",
    "price": 168.5,
@@ -1379,7 +631,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "19:00",
    "price": 161.97,
@@ -1390,7 +642,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "20:00",
    "price": 158.91,
@@ -1401,7 +653,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "21:00",
    "price": 158.29,
@@ -1412,7 +664,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "22:00",
    "price": 156.82,
@@ -1423,7 +675,7 @@
   },
   {
    "row": "hour",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "time": "23:00",
    "price": 145.9,
@@ -1434,7 +686,7 @@
   },
   {
    "row": "appliance",
-   "day": "Tomorrow",
+   "day": "Today",
    "date": "2026-12-19",
    "appliance": "Dishwasher",
    "runHours": 2.0,
@@ -1448,7 +700,21 @@
   },
   {
    "row": "appliance",
-   "day": "Tomorrow",
+   "day": "Today",
+   "date": "2026-12-19",
+   "appliance": "Dishwasher",
+   "runHours": 2.0,
+   "windowScope": "from 00:00",
+   "cheapestStart": "04:00",
+   "cheapestEnd": "06:00",
+   "avgPrice": 124.41,
+   "dayMean": 147.16,
+   "unit": "EUR/MWh",
+   "savingPct": 15
+  },
+  {
+   "row": "appliance",
+   "day": "Today",
    "date": "2026-12-19",
    "appliance": "Washing machine",
    "runHours": 1.5,
@@ -1462,7 +728,21 @@
   },
   {
    "row": "appliance",
-   "day": "Tomorrow",
+   "day": "Today",
+   "date": "2026-12-19",
+   "appliance": "Washing machine",
+   "runHours": 1.5,
+   "windowScope": "from 00:00",
+   "cheapestStart": "04:00",
+   "cheapestEnd": "05:30",
+   "avgPrice": 124.24,
+   "dayMean": 147.16,
+   "unit": "EUR/MWh",
+   "savingPct": 16
+  },
+  {
+   "row": "appliance",
+   "day": "Today",
    "date": "2026-12-19",
    "appliance": "Car charging",
    "runHours": 4.0,
@@ -1476,11 +756,39 @@
   },
   {
    "row": "appliance",
-   "day": "Tomorrow",
+   "day": "Today",
+   "date": "2026-12-19",
+   "appliance": "Car charging",
+   "runHours": 4.0,
+   "windowScope": "from 00:00",
+   "cheapestStart": "02:45",
+   "cheapestEnd": "06:45",
+   "avgPrice": 125.66,
+   "dayMean": 147.16,
+   "unit": "EUR/MWh",
+   "savingPct": 15
+  },
+  {
+   "row": "appliance",
+   "day": "Today",
    "date": "2026-12-19",
    "appliance": "Tumble dryer",
    "runHours": 2.0,
    "windowScope": "whole day",
+   "cheapestStart": "04:00",
+   "cheapestEnd": "06:00",
+   "avgPrice": 124.41,
+   "dayMean": 147.16,
+   "unit": "EUR/MWh",
+   "savingPct": 15
+  },
+  {
+   "row": "appliance",
+   "day": "Today",
+   "date": "2026-12-19",
+   "appliance": "Tumble dryer",
+   "runHours": 2.0,
+   "windowScope": "from 00:00",
    "cheapestStart": "04:00",
    "cheapestEnd": "06:00",
    "avgPrice": 124.41,
