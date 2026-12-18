@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-18T05:01:27Z",
+ "generatedAt": "2026-12-18T06:01:24Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Digital repression in Latin America: ‘You don’t need to arrest everyone to make a whole community afraid to speak’",
+     "source": "Global Voices",
+     "feed": "gv-latin-america",
+     "link": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak/",
+     "published": "2026-12-18T06:00:54Z",
+     "summary": "How do authoritarian governments manufacture online support and silence dissent? Mariví Marín explores digital propaganda, cross-border coordination and the fight to protect online communities in Latin America.",
+     "stale": false,
+     "author": "Gabriela Mesones Rojo"
+    },
+    {
      "title": "New heart disease guidelines change how doctors calculate risk – and how you can lower it",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -158,16 +168,6 @@
      "summary": "Millions of Paraguayans face financial ruin as Ueno Bank’s sudden collapse traps USD 358 million in retirement reserves, triggering mass protests and criminal investigations.",
      "stale": false,
      "author": "El Surti"
-    },
-    {
-     "title": "Is Latin America ready to grow old?",
-     "source": "Global Voices",
-     "feed": "gv-latin-america",
-     "link": "https://globalvoices.org/2026/12/02/is-latin-america-ready-to-grow-old/",
-     "published": "2026-12-02T16:30:05Z",
-     "summary": "In Latin America, the population is aging faster than its safety nets and institutions can adapt.",
-     "stale": false,
-     "author": "Connectas"
     }
    ]
   },
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "The success of the antisemitism royal commission won’t be how many recommendations are accepted. These 3 messages are key",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/the-success-of-the-antisemitism-royal-commission-wont-be-how-many-recommendations-are-accepted-these-3-messages-are-key-296249",
+     "published": "2026-12-18T04:07:47Z",
+     "summary": "",
+     "stale": false,
+     "author": "Matteo Vergani, Associate Professor and Co-Director of the Tackling Hate Lab, Deakin University"
+    },
+    {
      "title": "Community gardens, buy nothing groups and open-source software: the case for giving all year round",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -447,16 +457,6 @@
      "summary": "",
      "stale": false,
      "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
-    },
-    {
-     "title": "Starvation in a Russian-occupied part of Ukraine echoes a century-old Soviet famine",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/starvation-in-a-russian-occupied-part-of-ukraine-echoes-a-century-old-soviet-famine-298356",
-     "published": "2026-12-18T02:07:05Z",
-     "summary": "",
-     "stale": false,
-     "author": "Olga Boichak, Senior Lecturer in Digital Cultures, Australian Research Council DECRA fellow, University of Sydney"
     },
     {
      "title": "Number games: why two statistics that mean the same thing can seem so different",
@@ -720,6 +720,12 @@
   },
   {
    "region": "Americas",
+   "source": "Global Voices",
+   "title": "Digital repression in Latin America: ‘You don’t need to arrest everyone to make a whole community afraid to speak’",
+   "published": "2026-12-18 06:00 UTC"
+  },
+  {
+   "region": "Americas",
    "source": "The Conversation",
    "title": "New heart disease guidelines change how doctors calculate risk – and how you can lower it",
    "published": "2026-12-17 23:27 UTC"
@@ -759,12 +765,6 @@
    "source": "Global Voices",
    "title": "How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government",
    "published": "2026-12-10 16:30 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "Global Voices",
-   "title": "Is Latin America ready to grow old?",
-   "published": "2026-12-02 16:30 UTC"
   },
   {
    "region": "Africa",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "The success of the antisemitism royal commission won’t be how many recommendations are accepted. These 3 messages are key",
+   "published": "2026-12-18 04:07 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Community gardens, buy nothing groups and open-source software: the case for giving all year round",
    "published": "2026-12-18 03:07 UTC"
   },
@@ -921,12 +927,6 @@
    "source": "The Conversation",
    "title": "Royal Commission on antisemitism finds Bondi attack not preventable with better intelligence",
    "published": "2026-12-18 03:04 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Starvation in a Russian-occupied part of Ukraine echoes a century-old Soviet famine",
-   "published": "2026-12-18 02:07 UTC"
   },
   {
    "region": "Oceania",
