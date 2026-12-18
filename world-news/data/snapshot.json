@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-18T17:01:38Z",
+ "generatedAt": "2026-12-18T18:01:25Z",
  "regions": [
   {
    "key": "europe",
@@ -344,6 +344,15 @@
    "stale": false,
    "items": [
     {
+     "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+     "source": "UN News",
+     "feed": "un-asia-pacific",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+     "published": "2026-12-18T12:00:00Z",
+     "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
+     "stale": false
+    },
+    {
      "title": "Hong Kong press freedom index hits record low among public, journalist group finds",
      "source": "Global Voices",
      "feed": "gv-east-asia",
@@ -391,15 +400,6 @@
      "summary": "Sometimes doing something, for the environment or for anything else, isn’t as hard as we think. And we aren’t as small as we think either.",
      "stale": false,
      "author": "GV Contributor"
-    },
-    {
-     "title": "Security Council LIVE: Afghanistan in the spotlight",
-     "source": "UN News",
-     "feed": "un-asia-pacific",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168975",
-     "published": "2026-12-10T12:00:00Z",
-     "summary": "Amid sporadic deadly violence, soaring opium production, growing hunger and rising calls for the Taliban to end discriminatory restrictions against women and girls, the UN Security Council focused on Afghanistan on…",
-     "stale": false
     },
     {
      "title": "How Bangladesh’s women fishers are left unprotected by the state",
@@ -864,6 +864,12 @@
   },
   {
    "region": "Asia",
+   "source": "UN News",
+   "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+   "published": "2026-12-18 12:00 UTC"
+  },
+  {
+   "region": "Asia",
    "source": "Global Voices",
    "title": "Hong Kong press freedom index hits record low among public, journalist group finds",
    "published": "2026-12-16 20:11 UTC"
@@ -891,12 +897,6 @@
    "source": "Global Voices",
    "title": "Conservation and justice in an Indian jungle: The pipes outside Bahubali’s forest",
    "published": "2026-12-11 18:29 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "UN News",
-   "title": "Security Council LIVE: Afghanistan in the spotlight",
-   "published": "2026-12-10 12:00 UTC"
   },
   {
    "region": "Asia",
