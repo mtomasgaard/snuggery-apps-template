@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-18T15:01:32Z",
+ "generatedAt": "2026-12-18T16:01:28Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "2026 was a landmark year for NASA’s return to the Moon – 5 essential reads on why",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/2026-was-a-landmark-year-for-nasas-return-to-the-moon-5-essential-reads-on-why-297016",
+     "published": "2026-12-18T14:33:46Z",
+     "summary": "",
+     "stale": false,
+     "author": "Mary Magnuson, Associate Science Editor, The Conversation"
+    },
+    {
      "title": "When a loved one has misophonia, holiday gatherings around the table can leave the whole family feeling on edge",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Rebecca Schneider, Asssistant Professor of Psychiatry and Behavioral Sciences, Emory University"
-    },
-    {
-     "title": "A dizzying year for space – 8 essential reads on space exploration in 2026",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/a-dizzying-year-for-space-8-essential-reads-on-space-exploration-in-2026-297027",
-     "published": "2026-12-18T13:32:45Z",
-     "summary": "",
-     "stale": false,
-     "author": "Mary Magnuson, Associate Science Editor, The Conversation"
     },
     {
      "title": "Digital repression in Latin America: ‘You don’t need to arrest everyone to make a whole community afraid to speak’",
@@ -721,13 +721,13 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "When a loved one has misophonia, holiday gatherings around the table can leave the whole family feeling on edge",
-   "published": "2026-12-18 13:32 UTC"
+   "title": "2026 was a landmark year for NASA’s return to the Moon – 5 essential reads on why",
+   "published": "2026-12-18 14:33 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "A dizzying year for space – 8 essential reads on space exploration in 2026",
+   "title": "When a loved one has misophonia, holiday gatherings around the table can leave the whole family feeling on edge",
    "published": "2026-12-18 13:32 UTC"
   },
   {
