@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-17T23:01:46Z",
+ "generatedAt": "2026-12-18T00:01:50Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "New heart disease guidelines change how doctors calculate risk – and how you can lower it",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it-299315",
+     "published": "2026-12-17T23:27:42Z",
+     "summary": "",
+     "stale": false,
+     "author": "Sumeet Khetarpal, Assistant Professor of Medicine, University of Virginia"
+    },
+    {
      "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Asaf Kaya, Ph.D. Student in Physics, Washington University in St. Louis"
-    },
-    {
-     "title": "Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/impasse-over-un-chief-candidate-centers-on-questions-over-uaes-role-in-sudan-that-wont-go-away-298569",
-     "published": "2026-12-17T19:55:25Z",
-     "summary": "",
-     "stale": false,
-     "author": "Christopher Tounsel, Professor of History and Director of African Studies, University of Washington"
     },
     {
      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
-   "published": "2026-12-17 21:56 UTC"
+   "title": "New heart disease guidelines change how doctors calculate risk – and how you can lower it",
+   "published": "2026-12-17 23:27 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away",
-   "published": "2026-12-17 19:55 UTC"
+   "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+   "published": "2026-12-17 21:56 UTC"
   },
   {
    "region": "Americas",
