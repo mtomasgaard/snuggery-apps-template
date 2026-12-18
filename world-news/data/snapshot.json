@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-18T04:01:34Z",
+ "generatedAt": "2026-12-18T05:01:27Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,26 @@
    "stale": false,
    "items": [
     {
+     "title": "Community gardens, buy nothing groups and open-source software: the case for giving all year round",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/community-gardens-buy-nothing-groups-and-open-source-software-the-case-for-giving-all-year-round-297398",
+     "published": "2026-12-18T03:07:58Z",
+     "summary": "",
+     "stale": false,
+     "author": "Wendy Scaife, Adjunct Associate Professor and Director, Australian Centre for Philanthropy and Nonprofit Studies, Queensland University of Technology"
+    },
+    {
+     "title": "Royal Commission on antisemitism finds Bondi attack not preventable with better intelligence",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/royal-commission-on-antisemitism-finds-bondi-attack-not-preventable-with-better-intelligence-298499",
+     "published": "2026-12-18T03:04:37Z",
+     "summary": "",
+     "stale": false,
+     "author": "Michelle Grattan, Professorial Fellow, University of Canberra"
+    },
+    {
      "title": "Starvation in a Russian-occupied part of Ukraine echoes a century-old Soviet famine",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -439,16 +459,6 @@
      "author": "Olga Boichak, Senior Lecturer in Digital Cultures, Australian Research Council DECRA fellow, University of Sydney"
     },
     {
-     "title": "Two Australian novels excavate historical traumas to shed light on our difficult present",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/two-australian-novels-excavate-historical-traumas-to-shed-light-on-our-difficult-present-296933",
-     "published": "2026-12-17T22:59:32Z",
-     "summary": "",
-     "stale": false,
-     "author": "Lucy Neave, Associate Professor, English, School of Literature, Languages and Linguistics, Australian National University"
-    },
-    {
      "title": "Number games: why two statistics that mean the same thing can seem so different",
      "source": "The Conversation",
      "feed": "tc-nz",
@@ -457,16 +467,6 @@
      "summary": "",
      "stale": false,
      "author": "Nicola Morton, Lecturer in Psychology, University of Canterbury"
-    },
-    {
-     "title": "Finding it hard to stay active because of a disability? Here are 5 things that can help",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/finding-it-hard-to-stay-active-because-of-a-disability-here-are-5-things-that-can-help-297747",
-     "published": "2026-12-17T19:09:51Z",
-     "summary": "",
-     "stale": false,
-     "author": "Anne Tiedemann, Professor of Physical Activity and Health, Sydney School of Public Health, University of Sydney"
     },
     {
      "title": "Parts of NZ saw record-low winter and spring rain. Now comes an El Niño summer",
@@ -913,26 +913,26 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Community gardens, buy nothing groups and open-source software: the case for giving all year round",
+   "published": "2026-12-18 03:07 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Royal Commission on antisemitism finds Bondi attack not preventable with better intelligence",
+   "published": "2026-12-18 03:04 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Starvation in a Russian-occupied part of Ukraine echoes a century-old Soviet famine",
    "published": "2026-12-18 02:07 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Two Australian novels excavate historical traumas to shed light on our difficult present",
-   "published": "2026-12-17 22:59 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
    "title": "Number games: why two statistics that mean the same thing can seem so different",
    "published": "2026-12-17 20:45 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Finding it hard to stay active because of a disability? Here are 5 things that can help",
-   "published": "2026-12-17 19:09 UTC"
   },
   {
    "region": "Oceania",
