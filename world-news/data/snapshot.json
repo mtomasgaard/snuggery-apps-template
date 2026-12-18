@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-18T10:01:35Z",
+ "generatedAt": "2026-12-18T11:01:27Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,15 @@
    "stale": false,
    "items": [
     {
+     "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+     "published": "2026-12-17T12:00:00Z",
+     "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp…",
+     "stale": false
+    },
+    {
      "title": "Ebola survey in DRC reveals what people know and who they trust with their lives",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -243,15 +252,6 @@
      "summary": "Kambai A̱ka̱u is a minoritized language activist dedicated to the preservation, promotion, and intergenerational transmission of Tyap and other Nenzit (Platoid) languages in Nigeria’s Middle Belt.",
      "stale": false,
      "author": "Franca Umasoye Igwe"
-    },
-    {
-     "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168991",
-     "published": "2026-12-11T12:00:00Z",
-     "summary": "Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.",
-     "stale": false
     }
    ]
   },
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "UN News",
+   "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+   "published": "2026-12-17 12:00 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "The Conversation",
    "title": "Ebola survey in DRC reveals what people know and who they trust with their lives",
    "published": "2026-12-17 05:31 UTC"
@@ -807,12 +813,6 @@
    "source": "Global Voices",
    "title": "Q&A: Meet Kambai Akau, Tyap Language Activist",
    "published": "2026-12-12 01:37 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
-   "published": "2026-12-11 12:00 UTC"
   },
   {
    "region": "Middle East",
