@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-19T05:01:24Z",
+ "generatedAt": "2026-12-19T06:01:18Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "‘Butchered like an Easter chicken’: how Igbo football headlines in Nigeria serve up defeat",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/butchered-like-an-easter-chicken-how-igbo-football-headlines-in-nigeria-serve-up-defeat-297442",
+     "published": "2026-12-19T05:30:24Z",
+     "summary": "",
+     "stale": false,
+     "author": "Chinedu Chidiebere Ezebube, Lecturer in Linguistics, University of Nigeria"
+    },
+    {
      "title": "Resisting data centers: A shared narrative among community organizers",
      "source": "Global Voices",
      "feed": "gv-africa",
@@ -204,16 +214,6 @@
      "summary": "",
      "stale": false,
      "author": "John Quattrochi, Associate Professor of Global Health, Georgetown University"
-    },
-    {
-     "title": "What makes a blind date successful? What I learned from couples on a reality TV show",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/what-makes-a-blind-date-successful-what-i-learned-from-couples-on-a-reality-tv-show-292926",
-     "published": "2026-12-16T07:17:29Z",
-     "summary": "",
-     "stale": false,
-     "author": "Mthobeli Ngcongo, Associate professor, University of Johannesburg"
     },
     {
      "title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "The Conversation",
+   "title": "‘Butchered like an Easter chicken’: how Igbo football headlines in Nigeria serve up defeat",
+   "published": "2026-12-19 05:30 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "Global Voices",
    "title": "Resisting data centers: A shared narrative among community organizers",
    "published": "2026-12-18 18:37 UTC"
@@ -783,12 +789,6 @@
    "source": "The Conversation",
    "title": "Ebola survey in DRC reveals what people know and who they trust with their lives",
    "published": "2026-12-17 05:31 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "What makes a blind date successful? What I learned from couples on a reality TV show",
-   "published": "2026-12-16 07:17 UTC"
   },
   {
    "region": "Africa",
