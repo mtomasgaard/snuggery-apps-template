@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-19T20:01:21Z",
+ "generatedAt": "2026-12-19T21:01:27Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "A community project trains women to become grassroots paralegals in Brazil",
+     "source": "Global Voices",
+     "feed": "gv-latin-america",
+     "link": "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/",
+     "published": "2026-12-19T20:12:25Z",
+     "summary": "Inspired by community paralegal projects in other Latin American countries, Brazilians created a program to train women on legal empowerment and how to ensure access to justice",
+     "stale": false,
+     "author": "Fernanda Canofre"
+    },
+    {
      "title": "Resisting data centers: A shared narrative among community organizers",
      "source": "Global Voices",
      "feed": "gv-latin-america",
@@ -158,16 +168,6 @@
      "published": "2026-12-15T12:00:00Z",
      "summary": "Homicide rates among children and adolescents in Latin America and the Caribbean are over three times the global average as armed violence shatters young lives across the region, the UN Children’s Fund (UNICEF) said in…",
      "stale": false
-    },
-    {
-     "title": "How corporate control of seeds threatens farmers’ autonomy in Bolivia",
-     "source": "Global Voices",
-     "feed": "gv-latin-america",
-     "link": "https://globalvoices.org/2026/12/14/how-corporate-control-of-seeds-threatens-farmers-autonomy-in-bolivia/",
-     "published": "2026-12-14T06:00:48Z",
-     "summary": "Highlighting the difficulties rural and Indigenous communities face in preserving their crops, researcher Georgina Catacora Vargas challenges the power of the seed industry and the promises of industrial agriculture.",
-     "stale": false,
-     "author": "Carlos E. Flores"
     }
    ]
   },
@@ -721,6 +721,12 @@
   {
    "region": "Americas",
    "source": "Global Voices",
+   "title": "A community project trains women to become grassroots paralegals in Brazil",
+   "published": "2026-12-19 20:12 UTC"
+  },
+  {
+   "region": "Americas",
+   "source": "Global Voices",
    "title": "Resisting data centers: A shared narrative among community organizers",
    "published": "2026-12-18 18:37 UTC"
   },
@@ -759,12 +765,6 @@
    "source": "UN News",
    "title": "Child homicide rates in Latin America and Caribbean triple global average",
    "published": "2026-12-15 12:00 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "Global Voices",
-   "title": "How corporate control of seeds threatens farmers’ autonomy in Bolivia",
-   "published": "2026-12-14 06:00 UTC"
   },
   {
    "region": "Africa",
