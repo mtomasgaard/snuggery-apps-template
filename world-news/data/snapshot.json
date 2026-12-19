@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-19T00:01:37Z",
+ "generatedAt": "2026-12-19T01:01:34Z",
  "regions": [
   {
    "key": "europe",
@@ -439,6 +439,16 @@
      "author": "Civic Media Observatory"
     },
     {
+     "title": "The ten best films of 2026, from The Odyssey to La Bola Negra",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/the-ten-best-films-of-2026-from-the-odyssey-to-la-bola-negra-299314",
+     "published": "2026-12-18T09:59:02Z",
+     "summary": "",
+     "stale": false,
+     "author": "Daniel O'Brien, Lecturer, Department of Literature Film and Theatre Studies, University of Essex"
+    },
+    {
      "title": "The antisemitism royal commission needed to answer 6 key questions. Did it?",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -477,16 +487,6 @@
      "summary": "",
      "stale": false,
      "author": "Nicola Morton, Lecturer in Psychology, University of Canterbury"
-    },
-    {
-     "title": "Parts of NZ saw record-low winter and spring rain. Now comes an El Niño summer",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/parts-of-nz-saw-record-low-winter-and-spring-rain-now-comes-an-el-nino-summer-299276",
-     "published": "2026-12-17T17:09:53Z",
-     "summary": "",
-     "stale": false,
-     "author": "Hamish Lewis, Lecturer of Climate Science, University of Waikato"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -919,6 +919,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "The ten best films of 2026, from The Odyssey to La Bola Negra",
+   "published": "2026-12-18 09:59 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "The antisemitism royal commission needed to answer 6 key questions. Did it?",
    "published": "2026-12-18 07:33 UTC"
   },
@@ -939,12 +945,6 @@
    "source": "The Conversation",
    "title": "Number games: why two statistics that mean the same thing can seem so different",
    "published": "2026-12-17 20:45 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Parts of NZ saw record-low winter and spring rain. Now comes an El Niño summer",
-   "published": "2026-12-17 17:09 UTC"
   },
   {
    "region": "Oceania",
