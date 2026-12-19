@@ -1,12 +1,22 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-19T08:01:17Z",
+ "generatedAt": "2026-12-19T09:01:20Z",
  "regions": [
   {
    "key": "europe",
    "name": "Europe",
    "stale": false,
    "items": [
+    {
+     "title": "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
+     "source": "Global Voices",
+     "feed": "gv-western-europe",
+     "link": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide/",
+     "published": "2026-12-19T08:46:08Z",
+     "summary": "A lesser-known nonprofit working to limit queer rights has been building an international footprint and making inroads with influential global organizations: Christian Council International (CCI).",
+     "stale": false,
+     "author": "Uncloseted Media"
+    },
     {
      "title": "Resisting data centers: A shared narrative among community organizers",
      "source": "Global Voices",
@@ -74,16 +84,6 @@
      "summary": "“If you live outside a city or the Gaeltacht, it can be difficult to find opportunities to use your Irish in person, so it’s good to have that online community.”",
      "stale": false,
      "author": "Eduardo Avila"
-    },
-    {
-     "title": "Ex-lawmaker sentenced to 12.5 years in prison in closed-door trial in Macau",
-     "source": "Global Voices",
-     "feed": "gv-western-europe",
-     "link": "https://globalvoices.org/2026/11/10/ex-lawmaker-sentenced-to-12-5-years-in-prison-in-closed-door-trial-in-macau/",
-     "published": "2026-11-10T05:36:17Z",
-     "summary": "Macau recorded its first conviction under the city’s national security law on November 6, 2026, sentencing 69-year-old former lawmaker Au Kam San to 12.5 years in prison. Observers call it an “unfair” “sham trial”",
-     "stale": false,
-     "author": "Global Voices East Asia"
     }
    ]
   },
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
+     "source": "Global Voices",
+     "feed": "gv-africa",
+     "link": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide/",
+     "published": "2026-12-19T08:46:08Z",
+     "summary": "A lesser-known nonprofit working to limit queer rights has been building an international footprint and making inroads with influential global organizations: Christian Council International (CCI).",
+     "stale": false,
+     "author": "Uncloseted Media"
+    },
+    {
      "title": "‘Butchered like an Easter chicken’: how Igbo football headlines in Nigeria serve up defeat",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -224,16 +234,6 @@
      "summary": "Juliana Kageni Loshiro, popularly known as the Bee Whisperer, is working to revitalise Yaakunte, the endangered language of Kenya's Yaaku community. Inspired by the knowledge passed down by her grandfather.",
      "stale": false,
      "author": "Franca Umasoye Igwe"
-    },
-    {
-     "title": "Building resilient digital communities: Angela Minayo on the fight for online freedom in Kenya",
-     "source": "Global Voices",
-     "feed": "gv-africa",
-     "link": "https://globalvoices.org/2026/12/15/building-resilient-digital-communities-angela-minayo-on-the-fight-for-online-freedom-in-kenya/",
-     "published": "2026-12-15T20:48:47Z",
-     "summary": "From legal battles against restrictive cybercrime laws to disputes over content moderation, Kenya’s online activists are finding new ways to hold authorities accountable and protect digital participation.",
-     "stale": false,
-     "author": "Jean Sovon"
     },
     {
      "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
@@ -673,6 +673,12 @@
   {
    "region": "Europe",
    "source": "Global Voices",
+   "title": "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
+   "published": "2026-12-19 08:46 UTC"
+  },
+  {
+   "region": "Europe",
+   "source": "Global Voices",
    "title": "Resisting data centers: A shared narrative among community organizers",
    "published": "2026-12-18 18:37 UTC"
   },
@@ -711,12 +717,6 @@
    "source": "Global Voices",
    "title": "From techno dance parties to podcasting: Multitalented Cúán de Búrca’s efforts to revitalize the Irish language",
    "published": "2026-12-03 08:55 UTC"
-  },
-  {
-   "region": "Europe",
-   "source": "Global Voices",
-   "title": "Ex-lawmaker sentenced to 12.5 years in prison in closed-door trial in Macau",
-   "published": "2026-11-10 05:36 UTC"
   },
   {
    "region": "Americas",
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "Global Voices",
+   "title": "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
+   "published": "2026-12-19 08:46 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "The Conversation",
    "title": "‘Butchered like an Easter chicken’: how Igbo football headlines in Nigeria serve up defeat",
    "published": "2026-12-19 05:30 UTC"
@@ -795,12 +801,6 @@
    "source": "Global Voices",
    "title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
    "published": "2026-12-16 06:29 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "Global Voices",
-   "title": "Building resilient digital communities: Angela Minayo on the fight for online freedom in Kenya",
-   "published": "2026-12-15 20:48 UTC"
   },
   {
    "region": "Africa",
