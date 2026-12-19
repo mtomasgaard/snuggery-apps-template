@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-19T13:01:26Z",
+ "generatedAt": "2026-12-19T14:01:31Z",
  "regions": [
   {
    "key": "europe",
@@ -261,6 +261,24 @@
    "stale": false,
    "items": [
     {
+     "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+     "published": "2026-12-18T12:00:00Z",
+     "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
+     "stale": false
+    },
+    {
+     "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+     "published": "2026-12-18T12:00:00Z",
+     "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a…",
+     "stale": false
+    },
+    {
      "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
      "source": "UN News",
      "feed": "un-middle-east",
@@ -276,24 +294,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169020",
      "published": "2026-12-17T12:00:00Z",
      "summary": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.",
-     "stale": false
-    },
-    {
-     "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-     "published": "2026-12-16T12:00:00Z",
-     "summary": "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
-     "stale": false
-    },
-    {
-     "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
-     "published": "2026-12-14T12:00:00Z",
-     "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday…",
      "stale": false
     },
     {
@@ -817,6 +817,18 @@
   {
    "region": "Middle East",
    "source": "UN News",
+   "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+   "published": "2026-12-18 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
+   "source": "UN News",
+   "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+   "published": "2026-12-18 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
+   "source": "UN News",
    "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
    "published": "2026-12-17 12:00 UTC"
   },
@@ -825,18 +837,6 @@
    "source": "UN News",
    "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
    "published": "2026-12-17 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-   "published": "2026-12-16 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
-   "published": "2026-12-14 12:00 UTC"
   },
   {
    "region": "Middle East",
