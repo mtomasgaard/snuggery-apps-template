@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-20T12:01:30Z",
+ "generatedAt": "2026-12-20T13:01:19Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "A thank you to our readers",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/a-thank-you-to-our-readers-299367",
+     "published": "2026-12-20T12:00:13Z",
+     "summary": "",
+     "stale": false,
+     "author": "Misha Ketchell, Editor-in-chief & Executive Director, The Conversation"
+    },
+    {
      "title": "Resisting data centers: A shared narrative among community organizers",
      "source": "Global Voices",
      "feed": "gv-oceania",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Matteo Vergani, Associate Professor and Co-Director of the Tackling Hate Lab, Deakin University"
-    },
-    {
-     "title": "Community gardens, buy nothing groups and open-source software: the case for giving all year round",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/community-gardens-buy-nothing-groups-and-open-source-software-the-case-for-giving-all-year-round-297398",
-     "published": "2026-12-18T03:07:58Z",
-     "summary": "",
-     "stale": false,
-     "author": "Wendy Scaife, Adjunct Associate Professor and Director, Australian Centre for Philanthropy and Nonprofit Studies, Queensland University of Technology"
     },
     {
      "title": "Number games: why two statistics that mean the same thing can seem so different",
@@ -912,6 +912,12 @@
   },
   {
    "region": "Oceania",
+   "source": "The Conversation",
+   "title": "A thank you to our readers",
+   "published": "2026-12-20 12:00 UTC"
+  },
+  {
+   "region": "Oceania",
    "source": "Global Voices",
    "title": "Resisting data centers: A shared narrative among community organizers",
    "published": "2026-12-18 18:37 UTC"
@@ -933,12 +939,6 @@
    "source": "The Conversation",
    "title": "The success of the antisemitism royal commission won’t be how many recommendations are accepted. These 3 messages are key",
    "published": "2026-12-18 04:07 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Community gardens, buy nothing groups and open-source software: the case for giving all year round",
-   "published": "2026-12-18 03:07 UTC"
   },
   {
    "region": "Oceania",
