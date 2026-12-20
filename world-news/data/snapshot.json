@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-20T04:01:25Z",
+ "generatedAt": "2026-12-20T05:01:37Z",
  "regions": [
   {
    "key": "europe",
@@ -14,7 +14,7 @@
      "link": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide/",
      "published": "2026-12-19T08:46:08Z",
      "summary": "A lesser-known nonprofit working to limit queer rights has been building an international footprint and making inroads with influential global organizations: Christian Council International (CCI).",
-     "stale": false,
+     "stale": true,
      "author": "Uncloseted Media"
     },
     {
@@ -24,7 +24,7 @@
      "link": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers/",
      "published": "2026-12-18T18:37:30Z",
      "summary": "In this month's Undertones, we delve into a narrative shared by organizers who are activating local communities to defend their interests amid the data-center boom.",
-     "stale": false,
+     "stale": true,
      "author": "Civic Media Observatory"
     },
     {
@@ -82,7 +82,7 @@
      "link": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language/",
      "published": "2026-12-03T08:55:13Z",
      "summary": "“If you live outside a city or the Gaeltacht, it can be difficult to find opportunities to use your Irish in person, so it’s good to have that online community.”",
-     "stale": false,
+     "stale": true,
      "author": "Eduardo Avila"
     }
    ]
@@ -92,6 +92,16 @@
    "name": "Americas",
    "stale": false,
    "items": [
+    {
+     "title": "Ecuador led Latin America on food labels; now it's time for the next step",
+     "source": "Global Voices",
+     "feed": "gv-latin-america",
+     "link": "https://globalvoices.org/2026/12/20/ecuador-led-latin-america-on-food-labels-now-its-time-for-the-next-step/",
+     "published": "2026-12-20T04:45:53Z",
+     "summary": "In an interview with Global Voices, PAHO adviser Fabio da Silva Gomes explains why food warnings need to evolve, and how political and economic decisions shape what we eat.",
+     "stale": false,
+     "author": "Carlos E. Flores"
+    },
     {
      "title": "A community project trains women to become grassroots paralegals in Brazil",
      "source": "Global Voices",
@@ -131,16 +141,6 @@
      "summary": "",
      "stale": false,
      "author": "Mary Magnuson, Associate Science Editor, The Conversation"
-    },
-    {
-     "title": "Digital repression in Latin America: ‘You don’t need to arrest everyone to make a whole community afraid to speak’",
-     "source": "Global Voices",
-     "feed": "gv-latin-america",
-     "link": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak/",
-     "published": "2026-12-18T06:00:54Z",
-     "summary": "How do authoritarian governments manufacture online support and silence dissent? Mariví Marín explores digital propaganda, cross-border coordination and the fight to protect online communities in Latin America.",
-     "stale": false,
-     "author": "Gabriela Mesones Rojo"
     },
     {
      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
@@ -536,9 +536,9 @@
    "id": "gv-western-europe",
    "source": "Global Voices",
    "region": "Europe",
-   "ok": true,
-   "items": 15,
-   "note": null
+   "ok": false,
+   "items": 3,
+   "note": "URLError: <urlopen error timed out>; kept 3 cached"
   },
   {
    "id": "gv-eastern-europe",
@@ -721,6 +721,12 @@
   {
    "region": "Americas",
    "source": "Global Voices",
+   "title": "Ecuador led Latin America on food labels; now it's time for the next step",
+   "published": "2026-12-20 04:45 UTC"
+  },
+  {
+   "region": "Americas",
+   "source": "Global Voices",
    "title": "A community project trains women to become grassroots paralegals in Brazil",
    "published": "2026-12-19 20:12 UTC"
   },
@@ -741,12 +747,6 @@
    "source": "The Conversation",
    "title": "2026 was a landmark year for NASA’s return to the Moon – 5 essential reads on why",
    "published": "2026-12-18 14:33 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "Global Voices",
-   "title": "Digital repression in Latin America: ‘You don’t need to arrest everyone to make a whole community afraid to speak’",
-   "published": "2026-12-18 06:00 UTC"
   },
   {
    "region": "Americas",
