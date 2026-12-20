@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-20T19:01:40Z",
+ "generatedAt": "2026-12-20T20:01:46Z",
  "regions": [
   {
    "key": "europe",
@@ -429,14 +429,34 @@
    "stale": false,
    "items": [
     {
-     "title": "A thank you to our readers",
+     "title": "‘Dumping carcasses of raw meat onto our table’: what happened to mathematics in 2026",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/a-thank-you-to-our-readers-299367",
-     "published": "2026-12-20T12:00:13Z",
+     "link": "https://theconversation.com/dumping-carcasses-of-raw-meat-onto-our-table-what-happened-to-mathematics-in-2026-299094",
+     "published": "2026-12-20T19:08:52Z",
      "summary": "",
      "stale": false,
-     "author": "Misha Ketchell, Editor-in-chief & Executive Director, The Conversation"
+     "author": "Melissa Lee, Senior Lecturer, School of Mathematics, Monash University"
+    },
+    {
+     "title": "Ever wondered, ‘am I a good parent?’ Here are 3 questions to ask instead",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/ever-wondered-am-i-a-good-parent-here-are-3-questions-to-ask-instead-298115",
+     "published": "2026-12-20T19:08:32Z",
+     "summary": "",
+     "stale": false,
+     "author": "Trevor Mazzucchelli, Associate Professor of Clinical Psychology, Curtin University"
+    },
+    {
+     "title": "Influencer Nara Smith says she’s not a tradwife. Does her cookbook, Homemade, prove her case?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/influencer-nara-smith-says-shes-not-a-tradwife-does-her-cookbook-homemade-prove-her-case-296513",
+     "published": "2026-12-20T19:08:14Z",
+     "summary": "",
+     "stale": false,
+     "author": "Lauren Samuelsson, Associate Lecturer in History, University of Wollongong"
     },
     {
      "title": "Resisting data centers: A shared narrative among community organizers",
@@ -461,32 +481,12 @@
     {
      "title": "The antisemitism royal commission needed to answer 6 key questions. Did it?",
      "source": "The Conversation",
-     "feed": "tc-au",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/the-antisemitism-royal-commission-needed-to-answer-6-key-questions-did-it-298348",
      "published": "2026-12-18T07:33:44Z",
      "summary": "",
      "stale": false,
      "author": "Josh Roose, Associate Professor of Politics at Deakin University, Deakin University"
-    },
-    {
-     "title": "The success of the antisemitism royal commission won’t be how many recommendations are accepted. These 3 messages are key",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/the-success-of-the-antisemitism-royal-commission-wont-be-how-many-recommendations-are-accepted-these-3-messages-are-key-296249",
-     "published": "2026-12-18T04:07:47Z",
-     "summary": "",
-     "stale": false,
-     "author": "Matteo Vergani, Associate Professor and Co-Director of the Tackling Hate Lab, Deakin University"
-    },
-    {
-     "title": "Number games: why two statistics that mean the same thing can seem so different",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/number-games-why-two-statistics-that-mean-the-same-thing-can-seem-so-different-296597",
-     "published": "2026-12-17T20:45:06Z",
-     "summary": "",
-     "stale": false,
-     "author": "Nicola Morton, Lecturer in Psychology, University of Canterbury"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -913,8 +913,20 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "A thank you to our readers",
-   "published": "2026-12-20 12:00 UTC"
+   "title": "‘Dumping carcasses of raw meat onto our table’: what happened to mathematics in 2026",
+   "published": "2026-12-20 19:08 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Ever wondered, ‘am I a good parent?’ Here are 3 questions to ask instead",
+   "published": "2026-12-20 19:08 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Influencer Nara Smith says she’s not a tradwife. Does her cookbook, Homemade, prove her case?",
+   "published": "2026-12-20 19:08 UTC"
   },
   {
    "region": "Oceania",
@@ -933,18 +945,6 @@
    "source": "The Conversation",
    "title": "The antisemitism royal commission needed to answer 6 key questions. Did it?",
    "published": "2026-12-18 07:33 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "The success of the antisemitism royal commission won’t be how many recommendations are accepted. These 3 messages are key",
-   "published": "2026-12-18 04:07 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Number games: why two statistics that mean the same thing can seem so different",
-   "published": "2026-12-17 20:45 UTC"
   },
   {
    "region": "Oceania",
