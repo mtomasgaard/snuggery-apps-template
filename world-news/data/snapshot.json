@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-21T09:01:32Z",
+ "generatedAt": "2026-12-21T10:01:48Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Protection de la nature : un nouvel indice des Nations unies place le Bénin en deuxième position mondiale",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/protection-de-la-nature-un-nouvel-indice-des-nations-unies-place-le-benin-en-deuxieme-position-mondiale-299193",
+     "published": "2026-12-21T08:31:19Z",
+     "summary": "",
+     "stale": false,
+     "author": "Andrew Thatcher, Professor, University of the Witwatersrand"
+    },
+    {
      "title": "Benin’s 12 native palms have 246 uses. First-ever inventory shows some face threat of extinction",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -187,6 +197,15 @@
      "author": "Fred Stauffer, Curator, Jardin Botanique de Genève (JBG)"
     },
     {
+     "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+     "published": "2026-12-20T12:00:00Z",
+     "summary": "Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday…",
+     "stale": false
+    },
+    {
      "title": "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
      "source": "Global Voices",
      "feed": "gv-africa",
@@ -195,16 +214,6 @@
      "summary": "A lesser-known nonprofit working to limit queer rights has been building an international footprint and making inroads with influential global organizations: Christian Council International (CCI).",
      "stale": false,
      "author": "Uncloseted Media"
-    },
-    {
-     "title": "‘Butchered like an Easter chicken’: how Igbo football headlines in Nigeria serve up defeat",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/butchered-like-an-easter-chicken-how-igbo-football-headlines-in-nigeria-serve-up-defeat-297442",
-     "published": "2026-12-19T05:30:24Z",
-     "summary": "",
-     "stale": false,
-     "author": "Chinedu Chidiebere Ezebube, Lecturer in Linguistics, University of Nigeria"
     },
     {
      "title": "Resisting data centers: A shared narrative among community organizers",
@@ -242,15 +251,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168997",
      "published": "2026-12-14T12:00:00Z",
      "summary": "Insecurity in Sudan’s Blue Nile state has displaced more than 257,000 people this year, roughly half of them children, the UN Children’s Fund, UNICEF, said on Monday in an update.",
-     "stale": false
-    },
-    {
-     "title": "El Niño threatens more than 2 million children in Burundi",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168996",
-     "published": "2026-12-14T12:00:00Z",
-     "summary": "In Burundi, more than two million children face growing threats from El Niño-driven flooding, displacement and disease.",
      "stale": false
     }
    ]
@@ -769,20 +769,26 @@
   {
    "region": "Africa",
    "source": "The Conversation",
+   "title": "Protection de la nature : un nouvel indice des Nations unies place le Bénin en deuxième position mondiale",
+   "published": "2026-12-21 08:31 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "The Conversation",
    "title": "Benin’s 12 native palms have 246 uses. First-ever inventory shows some face threat of extinction",
    "published": "2026-12-21 07:00 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "UN News",
+   "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+   "published": "2026-12-20 12:00 UTC"
   },
   {
    "region": "Africa",
    "source": "Global Voices",
    "title": "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
    "published": "2026-12-19 08:46 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "‘Butchered like an Easter chicken’: how Igbo football headlines in Nigeria serve up defeat",
-   "published": "2026-12-19 05:30 UTC"
   },
   {
    "region": "Africa",
@@ -806,12 +812,6 @@
    "region": "Africa",
    "source": "UN News",
    "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
-   "published": "2026-12-14 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "El Niño threatens more than 2 million children in Burundi",
    "published": "2026-12-14 12:00 UTC"
   },
   {
