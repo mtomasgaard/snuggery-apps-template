@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-21T08:01:28Z",
+ "generatedAt": "2026-12-21T09:01:32Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Ultra-processed food industry turns to the courts to delay public health policies in Brazil",
+     "source": "Global Voices",
+     "feed": "gv-latin-america",
+     "link": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
+     "published": "2026-12-21T08:45:32Z",
+     "summary": "A transnational project identified 239 legal challenges in six countries. In Brazil, a regulation for health warnings on food advertising has been blocked for 16 years.",
+     "stale": false,
+     "author": "O Joio E O Trigo"
+    },
+    {
      "title": "The courage to speak out and defend human rights",
      "source": "UN News",
      "feed": "un-americas",
@@ -120,16 +130,6 @@
      "summary": "Inspired by community paralegal projects in other Latin American countries, Brazilians created a program to train women on legal empowerment and how to ensure access to justice",
      "stale": false,
      "author": "Fernanda Canofre"
-    },
-    {
-     "title": "Resisting data centers: A shared narrative among community organizers",
-     "source": "Global Voices",
-     "feed": "gv-latin-america",
-     "link": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers/",
-     "published": "2026-12-18T18:37:30Z",
-     "summary": "In this month's Undertones, we delve into a narrative shared by organizers who are activating local communities to defend their interests amid the data-center boom.",
-     "stale": false,
-     "author": "Civic Media Observatory"
     },
     {
      "title": "Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI-generated tracks",
@@ -720,6 +720,12 @@
   },
   {
    "region": "Americas",
+   "source": "Global Voices",
+   "title": "Ultra-processed food industry turns to the courts to delay public health policies in Brazil",
+   "published": "2026-12-21 08:45 UTC"
+  },
+  {
+   "region": "Americas",
    "source": "UN News",
    "title": "The courage to speak out and defend human rights",
    "published": "2026-12-20 12:00 UTC"
@@ -735,12 +741,6 @@
    "source": "Global Voices",
    "title": "A community project trains women to become grassroots paralegals in Brazil",
    "published": "2026-12-19 20:12 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "Global Voices",
-   "title": "Resisting data centers: A shared narrative among community organizers",
-   "published": "2026-12-18 18:37 UTC"
   },
   {
    "region": "Americas",
