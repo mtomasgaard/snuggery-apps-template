@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-21T19:01:27Z",
+ "generatedAt": "2026-12-21T20:01:36Z",
  "regions": [
   {
    "key": "europe",
@@ -429,34 +429,54 @@
    "stale": false,
    "items": [
     {
-     "title": "‘Dumping carcasses of raw meat onto our table’: what happened to mathematics in 2026",
+     "title": "Kiwis in space: is it time New Zealand had its own astronauts?",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/dumping-carcasses-of-raw-meat-onto-our-table-what-happened-to-mathematics-in-2026-299094",
-     "published": "2026-12-20T19:08:52Z",
+     "link": "https://theconversation.com/kiwis-in-space-is-it-time-new-zealand-had-its-own-astronauts-297388",
+     "published": "2026-12-21T19:12:04Z",
      "summary": "",
      "stale": false,
-     "author": "Melissa Lee, Senior Lecturer, School of Mathematics, Monash University"
+     "author": "Anna Marie Brennan, Senior Lecturer in Law, University of Waikato"
     },
     {
-     "title": "Ever wondered, ‘am I a good parent?’ Here are 3 questions to ask instead",
+     "title": "The little known story of how germ warfare against rabbits in Australia backfired in Europe",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/ever-wondered-am-i-a-good-parent-here-are-3-questions-to-ask-instead-298115",
-     "published": "2026-12-20T19:08:32Z",
+     "link": "https://theconversation.com/the-little-known-story-of-how-germ-warfare-against-rabbits-in-australia-backfired-in-europe-295980",
+     "published": "2026-12-21T19:11:53Z",
      "summary": "",
      "stale": false,
-     "author": "Trevor Mazzucchelli, Associate Professor of Clinical Psychology, Curtin University"
+     "author": "Justine M. Philip, Honorary Research Fellow in History, University of Birmingham"
     },
     {
-     "title": "Influencer Nara Smith says she’s not a tradwife. Does her cookbook, Homemade, prove her case?",
+     "title": "Six apps for the school holidays that encourage family bonding",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/influencer-nara-smith-says-shes-not-a-tradwife-does-her-cookbook-homemade-prove-her-case-296513",
-     "published": "2026-12-20T19:08:14Z",
+     "link": "https://theconversation.com/six-apps-for-the-school-holidays-that-encourage-family-bonding-297153",
+     "published": "2026-12-21T19:11:41Z",
      "summary": "",
      "stale": false,
-     "author": "Lauren Samuelsson, Associate Lecturer in History, University of Wollongong"
+     "author": "Patricia Collins, Lecturer in Early Childhood Studies, Edith Cowan University"
+    },
+    {
+     "title": "Do white clothes actually keep us cooler in summer? Not always",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/do-white-clothes-actually-keep-us-cooler-in-summer-not-always-280804",
+     "published": "2026-12-21T19:10:42Z",
+     "summary": "",
+     "stale": false,
+     "author": "Nisa Salim, Director, Swinburne-CSIRO National Testlab for Composite Additive Manufacturing, Swinburne University of Technology"
+    },
+    {
+     "title": "How are diseases like measles making a comeback?",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/how-are-diseases-like-measles-making-a-comeback-296693",
+     "published": "2026-12-21T19:09:11Z",
+     "summary": "",
+     "stale": false,
+     "author": "Brendan Crabb, Director and CEO, Burnet Institute"
     },
     {
      "title": "Resisting data centers: A shared narrative among community organizers",
@@ -467,26 +487,6 @@
      "summary": "In this month's Undertones, we delve into a narrative shared by organizers who are activating local communities to defend their interests amid the data-center boom.",
      "stale": false,
      "author": "Civic Media Observatory"
-    },
-    {
-     "title": "The ten best films of 2026, from The Odyssey to La Bola Negra",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/the-ten-best-films-of-2026-from-the-odyssey-to-la-bola-negra-299314",
-     "published": "2026-12-18T09:59:02Z",
-     "summary": "",
-     "stale": false,
-     "author": "Daniel O'Brien, Lecturer, Department of Literature Film and Theatre Studies, University of Essex"
-    },
-    {
-     "title": "The antisemitism royal commission needed to answer 6 key questions. Did it?",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/the-antisemitism-royal-commission-needed-to-answer-6-key-questions-did-it-298348",
-     "published": "2026-12-18T07:33:44Z",
-     "summary": "",
-     "stale": false,
-     "author": "Josh Roose, Associate Professor of Politics at Deakin University, Deakin University"
     },
     {
      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
@@ -913,38 +913,38 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "‘Dumping carcasses of raw meat onto our table’: what happened to mathematics in 2026",
-   "published": "2026-12-20 19:08 UTC"
+   "title": "Kiwis in space: is it time New Zealand had its own astronauts?",
+   "published": "2026-12-21 19:12 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Ever wondered, ‘am I a good parent?’ Here are 3 questions to ask instead",
-   "published": "2026-12-20 19:08 UTC"
+   "title": "The little known story of how germ warfare against rabbits in Australia backfired in Europe",
+   "published": "2026-12-21 19:11 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Influencer Nara Smith says she’s not a tradwife. Does her cookbook, Homemade, prove her case?",
-   "published": "2026-12-20 19:08 UTC"
+   "title": "Six apps for the school holidays that encourage family bonding",
+   "published": "2026-12-21 19:11 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Do white clothes actually keep us cooler in summer? Not always",
+   "published": "2026-12-21 19:10 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "How are diseases like measles making a comeback?",
+   "published": "2026-12-21 19:09 UTC"
   },
   {
    "region": "Oceania",
    "source": "Global Voices",
    "title": "Resisting data centers: A shared narrative among community organizers",
    "published": "2026-12-18 18:37 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "The ten best films of 2026, from The Odyssey to La Bola Negra",
-   "published": "2026-12-18 09:59 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "The antisemitism royal commission needed to answer 6 key questions. Did it?",
-   "published": "2026-12-18 07:33 UTC"
   },
   {
    "region": "Oceania",
