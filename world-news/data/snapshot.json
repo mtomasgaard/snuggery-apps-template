@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-21T15:01:33Z",
+ "generatedAt": "2026-12-21T16:01:24Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "A year ago, protests rocked Iran – despite a turbulent 12 months, Islamic Republic exudes control",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067",
+     "published": "2026-12-21T14:53:48Z",
+     "summary": "",
+     "stale": false,
+     "author": "Shirvin Zeinalzadeh, Graduate Teaching Associate, School of Politics and Global Studies, Arizona State University"
+    },
+    {
      "title": "The next private US Moon mission will study lunar dust and bring a historical archive to the Moon",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Jud Ready, Principal Research Engineer in Materials Science and Engineering, Georgia Institute of Technology"
-    },
-    {
-     "title": "11 must-read books of 2026, curated by experts",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/11-must-read-books-of-2026-curated-by-experts-281103",
-     "published": "2026-12-21T14:25:52Z",
-     "summary": "",
-     "stale": false,
-     "author": "Adrienne Lavidor-Berman, Audience Development Manager, The Conversation"
     },
     {
      "title": "Ultra-processed food industry turns to the courts to delay public health policies in Brazil",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "The next private US Moon mission will study lunar dust and bring a historical archive to the Moon",
-   "published": "2026-12-21 14:32 UTC"
+   "title": "A year ago, protests rocked Iran – despite a turbulent 12 months, Islamic Republic exudes control",
+   "published": "2026-12-21 14:53 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "11 must-read books of 2026, curated by experts",
-   "published": "2026-12-21 14:25 UTC"
+   "title": "The next private US Moon mission will study lunar dust and bring a historical archive to the Moon",
+   "published": "2026-12-21 14:32 UTC"
   },
   {
    "region": "Americas",
