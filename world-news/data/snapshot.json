@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-21T07:01:21Z",
+ "generatedAt": "2026-12-21T08:01:28Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Benin’s 12 native palms have 246 uses. First-ever inventory shows some face threat of extinction",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/benins-12-native-palms-have-246-uses-first-ever-inventory-shows-some-face-threat-of-extinction-296300",
+     "published": "2026-12-21T07:00:44Z",
+     "summary": "",
+     "stale": false,
+     "author": "Fred Stauffer, Curator, Jardin Botanique de Genève (JBG)"
+    },
+    {
      "title": "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
      "source": "Global Voices",
      "feed": "gv-africa",
@@ -214,16 +224,6 @@
      "published": "2026-12-17T12:00:00Z",
      "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp…",
      "stale": false
-    },
-    {
-     "title": "Ebola survey in DRC reveals what people know and who they trust with their lives",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/ebola-survey-in-drc-reveals-what-people-know-and-who-they-trust-with-their-lives-298639",
-     "published": "2026-12-17T05:31:42Z",
-     "summary": "",
-     "stale": false,
-     "author": "John Quattrochi, Associate Professor of Global Health, Georgetown University"
     },
     {
      "title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "The Conversation",
+   "title": "Benin’s 12 native palms have 246 uses. First-ever inventory shows some face threat of extinction",
+   "published": "2026-12-21 07:00 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "Global Voices",
    "title": "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
    "published": "2026-12-19 08:46 UTC"
@@ -789,12 +795,6 @@
    "source": "UN News",
    "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
    "published": "2026-12-17 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "Ebola survey in DRC reveals what people know and who they trust with their lives",
-   "published": "2026-12-17 05:31 UTC"
   },
   {
    "region": "Africa",
