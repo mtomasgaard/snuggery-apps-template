@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-22T21:01:24Z",
+ "generatedAt": "2026-12-22T22:01:27Z",
  "regions": [
   {
    "key": "europe",
@@ -441,7 +441,7 @@
     {
      "title": "NZ report card 2026: how the country fared in 30 key global and domestic rankings",
      "source": "The Conversation",
-     "feed": "tc-au",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/nz-report-card-2026-how-the-country-fared-in-30-key-global-and-domestic-rankings-297045",
      "published": "2026-12-22T18:47:01Z",
      "summary": "",
@@ -459,24 +459,24 @@
      "author": "David Simes, Researcher, Te Whare Ngangahau – Theatre and Performance Studies, Te Herenga Waka — Victoria University of Wellington"
     },
     {
-     "title": "Kiwis in space: is it time New Zealand had its own astronauts?",
+     "title": "Guide to the classics: James Joyce’s The Dead summons all the anxiety-inducing possibilities of the holiday season",
      "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/kiwis-in-space-is-it-time-new-zealand-had-its-own-astronauts-297388",
-     "published": "2026-12-21T19:12:04Z",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/guide-to-the-classics-james-joyces-the-dead-summons-all-the-anxiety-inducing-possibilities-of-the-holiday-season-296147",
+     "published": "2026-12-22T18:32:41Z",
      "summary": "",
      "stale": false,
-     "author": "Anna Marie Brennan, Senior Lecturer in Law, University of Waikato"
+     "author": "Matthew Ryan, Senior Lecturer in Literature, Australian Catholic University"
     },
     {
-     "title": "Do white clothes actually keep us cooler in summer? Not always",
+     "title": "While the world watches Ukraine and Iran, these three border conflicts could erupt in 2027",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/do-white-clothes-actually-keep-us-cooler-in-summer-not-always-280804",
-     "published": "2026-12-21T19:10:42Z",
+     "link": "https://theconversation.com/while-the-world-watches-ukraine-and-iran-these-three-border-conflicts-could-erupt-in-2027-298469",
+     "published": "2026-12-22T18:32:10Z",
      "summary": "",
      "stale": false,
-     "author": "Nisa Salim, Director, Swinburne-CSIRO National Testlab for Composite Additive Manufacturing, Swinburne University of Technology"
+     "author": "Jessica Genauer, Associate Professor in International Relations, UNSW"
     },
     {
      "title": "Resisting data centers: A shared narrative among community organizers",
@@ -931,14 +931,14 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Kiwis in space: is it time New Zealand had its own astronauts?",
-   "published": "2026-12-21 19:12 UTC"
+   "title": "Guide to the classics: James Joyce’s The Dead summons all the anxiety-inducing possibilities of the holiday season",
+   "published": "2026-12-22 18:32 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Do white clothes actually keep us cooler in summer? Not always",
-   "published": "2026-12-21 19:10 UTC"
+   "title": "While the world watches Ukraine and Iran, these three border conflicts could erupt in 2027",
+   "published": "2026-12-22 18:32 UTC"
   },
   {
    "region": "Oceania",
