@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-22T22:01:27Z",
+ "generatedAt": "2026-12-22T23:01:37Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "British PM Andy Burnham wants to abolish the House of Lords — but what exactly is the 700-year-old body, and can his plan work?",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/british-pm-andy-burnham-wants-to-abolish-the-house-of-lords-but-what-exactly-is-the-700-year-old-body-and-can-his-plan-work-299402",
+     "published": "2026-12-22T21:18:57Z",
+     "summary": "",
+     "stale": false,
+     "author": "Garret Martin, Hurst Senior Professorial Lecturer, American University School of International Service"
+    },
+    {
      "title": "What Congress can – and can’t – do to investigate the Trump administration",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Jessica Roth, Professor of Law, Cardozo School of Law, Yeshiva University"
-    },
-    {
-     "title": "Is the UN still fit for purpose, and how do we fix it?",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/is-the-un-still-fit-for-purpose-and-how-do-we-fix-it-297220",
-     "published": "2026-12-22T16:15:43Z",
-     "summary": "",
-     "stale": false,
-     "author": "Anjali Dayal, Associate Professor of International Relations, Fordham University"
     },
     {
      "title": "Ultra-processed food industry turns to the courts to delay public health policies in Brazil",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "What Congress can – and can’t – do to investigate the Trump administration",
-   "published": "2026-12-22 16:31 UTC"
+   "title": "British PM Andy Burnham wants to abolish the House of Lords — but what exactly is the 700-year-old body, and can his plan work?",
+   "published": "2026-12-22 21:18 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Is the UN still fit for purpose, and how do we fix it?",
-   "published": "2026-12-22 16:15 UTC"
+   "title": "What Congress can – and can’t – do to investigate the Trump administration",
+   "published": "2026-12-22 16:31 UTC"
   },
   {
    "region": "Americas",
