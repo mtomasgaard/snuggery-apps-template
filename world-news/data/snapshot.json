@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-22T14:01:28Z",
+ "generatedAt": "2026-12-22T15:01:34Z",
  "regions": [
   {
    "key": "europe",
@@ -261,6 +261,15 @@
    "stale": false,
    "items": [
     {
+     "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+     "published": "2026-12-22T12:00:00Z",
+     "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a…",
+     "stale": false
+    },
+    {
      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
      "source": "UN News",
      "feed": "un-middle-east",
@@ -285,15 +294,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
      "published": "2026-12-17T12:00:00Z",
      "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974…",
-     "stale": false
-    },
-    {
-     "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169020",
-     "published": "2026-12-17T12:00:00Z",
-     "summary": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.",
      "stale": false
     },
     {
@@ -817,6 +817,12 @@
   {
    "region": "Middle East",
    "source": "UN News",
+   "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+   "published": "2026-12-22 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
+   "source": "UN News",
    "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
    "published": "2026-12-18 12:00 UTC"
   },
@@ -830,12 +836,6 @@
    "region": "Middle East",
    "source": "UN News",
    "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-   "published": "2026-12-17 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
    "published": "2026-12-17 12:00 UTC"
   },
   {
