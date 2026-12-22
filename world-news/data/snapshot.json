@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-22T19:01:49Z",
+ "generatedAt": "2026-12-22T20:01:42Z",
  "regions": [
   {
    "key": "europe",
@@ -429,14 +429,34 @@
    "stale": false,
    "items": [
     {
-     "title": "Americans can freeze credit files indefinitely to ward off hackers. Why can’t Australians?",
+     "title": "NZ neighbourhoods are getting hotter. Planners must make room for trees and wildlife",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/americans-can-freeze-credit-files-indefinitely-to-ward-off-hackers-why-cant-australians-299190",
-     "published": "2026-12-22T05:28:52Z",
+     "link": "https://theconversation.com/nz-neighbourhoods-are-getting-hotter-planners-must-make-room-for-trees-and-wildlife-298344",
+     "published": "2026-12-22T18:52:53Z",
      "summary": "",
      "stale": false,
-     "author": "Ushi Ghoorah, Senior Lecturer, School of Business, Western Sydney University"
+     "author": "Wenjing Zhang, Senior Lecturer in Environmental Planning, University of Waikato"
+    },
+    {
+     "title": "NZ report card 2026: how the country fared in 30 key global and domestic rankings",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/nz-report-card-2026-how-the-country-fared-in-30-key-global-and-domestic-rankings-297045",
+     "published": "2026-12-22T18:47:01Z",
+     "summary": "",
+     "stale": false,
+     "author": "Alexander Gillespie, Professor of Law, University of Waikato"
+    },
+    {
+     "title": "Sam Neill and Taika Waititi cut their teeth in theatre. Without volunteer archivists, we’d never know",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/sam-neill-and-taika-waititi-cut-their-teeth-in-theatre-without-volunteer-archivists-wed-never-know-298346",
+     "published": "2026-12-22T18:45:18Z",
+     "summary": "",
+     "stale": false,
+     "author": "David Simes, Researcher, Te Whare Ngangahau – Theatre and Performance Studies, Te Herenga Waka — Victoria University of Wellington"
     },
     {
      "title": "Kiwis in space: is it time New Zealand had its own astronauts?",
@@ -447,26 +467,6 @@
      "summary": "",
      "stale": false,
      "author": "Anna Marie Brennan, Senior Lecturer in Law, University of Waikato"
-    },
-    {
-     "title": "The little known story of how germ warfare against rabbits in Australia backfired in Europe",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/the-little-known-story-of-how-germ-warfare-against-rabbits-in-australia-backfired-in-europe-295980",
-     "published": "2026-12-21T19:11:53Z",
-     "summary": "",
-     "stale": false,
-     "author": "Justine M. Philip, Honorary Research Fellow in History, University of Birmingham"
-    },
-    {
-     "title": "Six apps for the school holidays that encourage family bonding",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/six-apps-for-the-school-holidays-that-encourage-family-bonding-297153",
-     "published": "2026-12-21T19:11:41Z",
-     "summary": "",
-     "stale": false,
-     "author": "Patricia Collins, Lecturer in Early Childhood Studies, Edith Cowan University"
     },
     {
      "title": "Do white clothes actually keep us cooler in summer? Not always",
@@ -913,26 +913,26 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Americans can freeze credit files indefinitely to ward off hackers. Why can’t Australians?",
-   "published": "2026-12-22 05:28 UTC"
+   "title": "NZ neighbourhoods are getting hotter. Planners must make room for trees and wildlife",
+   "published": "2026-12-22 18:52 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "NZ report card 2026: how the country fared in 30 key global and domestic rankings",
+   "published": "2026-12-22 18:47 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Sam Neill and Taika Waititi cut their teeth in theatre. Without volunteer archivists, we’d never know",
+   "published": "2026-12-22 18:45 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
    "title": "Kiwis in space: is it time New Zealand had its own astronauts?",
    "published": "2026-12-21 19:12 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "The little known story of how germ warfare against rabbits in Australia backfired in Europe",
-   "published": "2026-12-21 19:11 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Six apps for the school holidays that encourage family bonding",
-   "published": "2026-12-21 19:11 UTC"
   },
   {
    "region": "Oceania",
