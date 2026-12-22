@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-22T08:01:26Z",
+ "generatedAt": "2026-12-22T09:01:27Z",
  "regions": [
   {
    "key": "europe",
@@ -344,6 +344,16 @@
    "stale": false,
    "items": [
     {
+     "title": "A human resource specialist in China admits men are prioritized in hiring decisions",
+     "source": "Global Voices",
+     "feed": "gv-east-asia",
+     "link": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/",
+     "published": "2026-12-22T08:19:18Z",
+     "summary": "China wants families to have more children. A conversation with a human resources employee showed me why that push can make employers less willing to hire women.",
+     "stale": false,
+     "author": "Lina Ma"
+    },
+    {
      "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
      "source": "UN News",
      "feed": "un-asia-pacific",
@@ -380,16 +390,6 @@
      "summary": "\"This reactive approach must stop before it normalizes increasingly draconian restrictions on digital platforms.\"",
      "stale": false,
      "author": "Mong Palatino"
-    },
-    {
-     "title": "How remembering Hong Kong’s deadly Tai Po fire became a ‘national security matter’",
-     "source": "Global Voices",
-     "feed": "gv-east-asia",
-     "link": "https://globalvoices.org/2026/12/13/how-remembering-hong-kongs-deadly-tai-po-fire-became-a-national-security-matter/",
-     "published": "2026-12-13T00:00:00Z",
-     "summary": "From arrests to media censorship, HKFP looks back at moments that the narrative around Wang Fuk Court fire was contested and controlled by Hong Kong authorities over the past year.",
-     "stale": false,
-     "author": "Hong Kong Free Press"
     },
     {
      "title": "Conservation and justice in an Indian jungle: The pipes outside Bahubali’s forest",
@@ -864,6 +864,12 @@
   },
   {
    "region": "Asia",
+   "source": "Global Voices",
+   "title": "A human resource specialist in China admits men are prioritized in hiring decisions",
+   "published": "2026-12-22 08:19 UTC"
+  },
+  {
+   "region": "Asia",
    "source": "UN News",
    "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
    "published": "2026-12-18 12:00 UTC"
@@ -885,12 +891,6 @@
    "source": "Global Voices",
    "title": "How Filipino internet users pushed back against the Discord platform ban",
    "published": "2026-12-15 08:27 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "Global Voices",
-   "title": "How remembering Hong Kong’s deadly Tai Po fire became a ‘national security matter’",
-   "published": "2026-12-13 00:00 UTC"
   },
   {
    "region": "Asia",
