@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-22T06:01:24Z",
+ "generatedAt": "2026-12-22T07:01:21Z",
  "regions": [
   {
    "key": "europe",
@@ -429,9 +429,19 @@
    "stale": false,
    "items": [
     {
-     "title": "Kiwis in space: is it time New Zealand had its own astronauts?",
+     "title": "Americans can freeze credit files indefinitely to ward off hackers. Why can’t Australians?",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/americans-can-freeze-credit-files-indefinitely-to-ward-off-hackers-why-cant-australians-299190",
+     "published": "2026-12-22T05:28:52Z",
+     "summary": "",
+     "stale": false,
+     "author": "Ushi Ghoorah, Senior Lecturer, School of Business, Western Sydney University"
+    },
+    {
+     "title": "Kiwis in space: is it time New Zealand had its own astronauts?",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/kiwis-in-space-is-it-time-new-zealand-had-its-own-astronauts-297388",
      "published": "2026-12-21T19:12:04Z",
      "summary": "",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Nisa Salim, Director, Swinburne-CSIRO National Testlab for Composite Additive Manufacturing, Swinburne University of Technology"
-    },
-    {
-     "title": "How are diseases like measles making a comeback?",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/how-are-diseases-like-measles-making-a-comeback-296693",
-     "published": "2026-12-21T19:09:11Z",
-     "summary": "",
-     "stale": false,
-     "author": "Brendan Crabb, Director and CEO, Burnet Institute"
     },
     {
      "title": "Resisting data centers: A shared narrative among community organizers",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Americans can freeze credit files indefinitely to ward off hackers. Why can’t Australians?",
+   "published": "2026-12-22 05:28 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Kiwis in space: is it time New Zealand had its own astronauts?",
    "published": "2026-12-21 19:12 UTC"
   },
@@ -933,12 +939,6 @@
    "source": "The Conversation",
    "title": "Do white clothes actually keep us cooler in summer? Not always",
    "published": "2026-12-21 19:10 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "How are diseases like measles making a comeback?",
-   "published": "2026-12-21 19:09 UTC"
   },
   {
    "region": "Oceania",
