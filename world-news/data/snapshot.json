@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-21T23:01:26Z",
+ "generatedAt": "2026-12-22T00:02:30Z",
  "regions": [
   {
    "key": "europe",
@@ -14,7 +14,7 @@
      "link": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide/",
      "published": "2026-12-19T08:46:08Z",
      "summary": "A lesser-known nonprofit working to limit queer rights has been building an international footprint and making inroads with influential global organizations: Christian Council International (CCI).",
-     "stale": false,
+     "stale": true,
      "author": "Uncloseted Media"
     },
     {
@@ -24,7 +24,7 @@
      "link": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers/",
      "published": "2026-12-18T18:37:30Z",
      "summary": "In this month's Undertones, we delve into a narrative shared by organizers who are activating local communities to defend their interests amid the data-center boom.",
-     "stale": false,
+     "stale": true,
      "author": "Civic Media Observatory"
     },
     {
@@ -52,7 +52,7 @@
      "link": "https://globalvoices.org/2026/12/09/despite-progress-recognition-for-survivors-of-wartime-sexual-violence-in-bosnia-remains-uneven/",
      "published": "2026-12-09T06:11:18Z",
      "summary": "In Bosnia and Herzegovina, the enduring need for full recognition of wartime sexual violence survivors remains, including legal rights for children born of wartime sexual violence and inclusive, permanent memorials.",
-     "stale": false,
+     "stale": true,
      "author": "Balkan Diskurs"
     },
     {
@@ -62,7 +62,7 @@
      "link": "https://globalvoices.org/2026/12/05/serbia-has-changed-now-democracy-must-take-root/",
      "published": "2026-12-05T08:16:47Z",
      "summary": "“We need an independent judiciary, effective oversight bodies, genuinely free media, a parliament that holds the government accountable, and electoral institutions that guarantee fair competition.”",
-     "stale": false,
+     "stale": true,
      "author": "Istinomer"
     },
     {
@@ -72,7 +72,7 @@
      "link": "https://globalvoices.org/2026/12/03/albanias-recent-protests-sparked-misleading-claims-cross-borders-and-screens/",
      "published": "2026-12-03T17:00:23Z",
      "summary": "As youth-led protests sparked street clashes in Albania, a parallel battle unfolded online. Recycled foreign footage, AI-generated images, and unverified claims attempted to distort the perceptions of the demonstrations.",
-     "stale": false,
+     "stale": true,
      "author": "Faktoje Center"
     },
     {
@@ -82,7 +82,7 @@
      "link": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language/",
      "published": "2026-12-03T08:55:13Z",
      "summary": "“If you live outside a city or the Gaeltacht, it can be difficult to find opportunities to use your Irish in person, so it’s good to have that online community.”",
-     "stale": false,
+     "stale": true,
      "author": "Eduardo Avila"
     }
    ]
@@ -119,7 +119,7 @@
      "link": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
      "published": "2026-12-21T08:45:32Z",
      "summary": "A transnational project identified 239 legal challenges in six countries. In Brazil, a regulation for health warnings on food advertising has been blocked for 16 years.",
-     "stale": false,
+     "stale": true,
      "author": "O Joio E O Trigo"
     },
     {
@@ -138,7 +138,7 @@
      "link": "https://globalvoices.org/2026/12/20/ecuador-led-latin-america-on-food-labels-now-its-time-for-the-next-step/",
      "published": "2026-12-20T04:45:53Z",
      "summary": "In an interview with Global Voices, PAHO adviser Fabio da Silva Gomes explains why food warnings need to evolve, and how political and economic decisions shape what we eat.",
-     "stale": false,
+     "stale": true,
      "author": "Carlos E. Flores"
     },
     {
@@ -148,7 +148,7 @@
      "link": "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/",
      "published": "2026-12-19T20:12:25Z",
      "summary": "Inspired by community paralegal projects in other Latin American countries, Brazilians created a program to train women on legal empowerment and how to ensure access to justice",
-     "stale": false,
+     "stale": true,
      "author": "Fernanda Canofre"
     },
     {
@@ -197,6 +197,15 @@
      "author": "Ezenwa E. Olumba, Leverhulme Early Career Fellow, Aston University"
     },
     {
+     "title": "Famine projected in three areas of South Sudan by March",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+     "published": "2026-12-21T12:00:00Z",
+     "summary": "Famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027, UN agencies warned on Monday, calling for an immediate increase in funding and unhindered humanitarian access.",
+     "stale": false
+    },
+    {
      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
      "source": "UN News",
      "feed": "un-africa",
@@ -233,15 +242,6 @@
      "summary": "In this month's Undertones, we delve into a narrative shared by organizers who are activating local communities to defend their interests amid the data-center boom.",
      "stale": false,
      "author": "Civic Media Observatory"
-    },
-    {
-     "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169023",
-     "published": "2026-12-17T12:00:00Z",
-     "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp…",
-     "stale": false
     },
     {
      "title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
@@ -536,17 +536,17 @@
    "id": "gv-western-europe",
    "source": "Global Voices",
    "region": "Europe",
-   "ok": true,
-   "items": 15,
-   "note": null
+   "ok": false,
+   "items": 3,
+   "note": "URLError: <urlopen error timed out>; kept 3 cached"
   },
   {
    "id": "gv-eastern-europe",
    "source": "Global Voices",
    "region": "Europe",
-   "ok": true,
-   "items": 15,
-   "note": null
+   "ok": false,
+   "items": 3,
+   "note": "URLError: <urlopen error timed out>; kept 3 cached"
   },
   {
    "id": "un-europe",
@@ -560,9 +560,9 @@
    "id": "gv-latin-america",
    "source": "Global Voices",
    "region": "Americas",
-   "ok": true,
-   "items": 15,
-   "note": null
+   "ok": false,
+   "items": 3,
+   "note": "URLError: <urlopen error timed out>; kept 3 cached"
   },
   {
    "id": "un-americas",
@@ -781,6 +781,12 @@
   {
    "region": "Africa",
    "source": "UN News",
+   "title": "Famine projected in three areas of South Sudan by March",
+   "published": "2026-12-21 12:00 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "UN News",
    "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
    "published": "2026-12-21 12:00 UTC"
   },
@@ -801,12 +807,6 @@
    "source": "Global Voices",
    "title": "Resisting data centers: A shared narrative among community organizers",
    "published": "2026-12-18 18:37 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-   "published": "2026-12-17 12:00 UTC"
   },
   {
    "region": "Africa",
