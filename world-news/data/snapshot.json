@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-23T16:01:30Z",
+ "generatedAt": "2026-12-23T17:01:46Z",
  "regions": [
   {
    "key": "europe",
@@ -429,9 +429,19 @@
    "stale": false,
    "items": [
     {
-     "title": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
+     "title": "Why we can’t get enough of dystopian stories",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/why-we-cant-get-enough-of-dystopian-stories-299351",
+     "published": "2026-12-23T16:05:31Z",
+     "summary": "",
+     "stale": false,
+     "author": "Gemma Ware, Head of Audio, The Conversation UK, The Conversation"
+    },
+    {
+     "title": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/clint-eastwood-the-hollywood-legend-who-was-never-afraid-to-take-risks-227448",
      "published": "2026-12-23T02:19:34Z",
      "summary": "",
@@ -441,7 +451,7 @@
     {
      "title": "NZ neighbourhoods are getting hotter. Planners must make room for trees and wildlife",
      "source": "The Conversation",
-     "feed": "tc-nz",
+     "feed": "tc-au",
      "link": "https://theconversation.com/nz-neighbourhoods-are-getting-hotter-planners-must-make-room-for-trees-and-wildlife-298344",
      "published": "2026-12-22T18:52:53Z",
      "summary": "",
@@ -451,7 +461,7 @@
     {
      "title": "NZ report card 2026: how the country fared in 30 key global and domestic rankings",
      "source": "The Conversation",
-     "feed": "tc-au",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/nz-report-card-2026-how-the-country-fared-in-30-key-global-and-domestic-rankings-297045",
      "published": "2026-12-22T18:47:01Z",
      "summary": "",
@@ -461,22 +471,12 @@
     {
      "title": "Sam Neill and Taika Waititi cut their teeth in theatre. Without volunteer archivists, we’d never know",
      "source": "The Conversation",
-     "feed": "tc-nz",
+     "feed": "tc-au",
      "link": "https://theconversation.com/sam-neill-and-taika-waititi-cut-their-teeth-in-theatre-without-volunteer-archivists-wed-never-know-298346",
      "published": "2026-12-22T18:45:18Z",
      "summary": "",
      "stale": false,
      "author": "David Simes, Researcher, Te Whare Ngangahau – Theatre and Performance Studies, Te Herenga Waka — Victoria University of Wellington"
-    },
-    {
-     "title": "Guide to the classics: James Joyce’s The Dead summons all the anxiety-inducing possibilities of the holiday season",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/guide-to-the-classics-james-joyces-the-dead-summons-all-the-anxiety-inducing-possibilities-of-the-holiday-season-296147",
-     "published": "2026-12-22T18:32:41Z",
-     "summary": "",
-     "stale": false,
-     "author": "Matthew Ryan, Senior Lecturer in Literature, Australian Catholic University"
     },
     {
      "title": "Resisting data centers: A shared narrative among community organizers",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Why we can’t get enough of dystopian stories",
+   "published": "2026-12-23 16:05 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
    "published": "2026-12-23 02:19 UTC"
   },
@@ -933,12 +939,6 @@
    "source": "The Conversation",
    "title": "Sam Neill and Taika Waititi cut their teeth in theatre. Without volunteer archivists, we’d never know",
    "published": "2026-12-22 18:45 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Guide to the classics: James Joyce’s The Dead summons all the anxiety-inducing possibilities of the holiday season",
-   "published": "2026-12-22 18:32 UTC"
   },
   {
    "region": "Oceania",
