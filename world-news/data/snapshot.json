@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-23T19:01:47Z",
+ "generatedAt": "2026-12-23T20:01:19Z",
  "regions": [
   {
    "key": "europe",
@@ -14,7 +14,7 @@
      "link": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide/",
      "published": "2026-12-19T08:46:08Z",
      "summary": "A lesser-known nonprofit working to limit queer rights has been building an international footprint and making inroads with influential global organizations: Christian Council International (CCI).",
-     "stale": true,
+     "stale": false,
      "author": "Uncloseted Media"
     },
     {
@@ -24,7 +24,7 @@
      "link": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers/",
      "published": "2026-12-18T18:37:30Z",
      "summary": "In this month's Undertones, we delve into a narrative shared by organizers who are activating local communities to defend their interests amid the data-center boom.",
-     "stale": true,
+     "stale": false,
      "author": "Civic Media Observatory"
     },
     {
@@ -82,7 +82,7 @@
      "link": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language/",
      "published": "2026-12-03T08:55:13Z",
      "summary": "“If you live outside a city or the Gaeltacht, it can be difficult to find opportunities to use your Irish in person, so it’s good to have that online community.”",
-     "stale": true,
+     "stale": false,
      "author": "Eduardo Avila"
     }
    ]
@@ -429,14 +429,34 @@
    "stale": false,
    "items": [
     {
-     "title": "Why we can’t get enough of dystopian stories",
+     "title": "A bloody beheading and an awkward bedroom encounter: the festive tale of Sir Gawain and the Green Knight",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/why-we-cant-get-enough-of-dystopian-stories-299351",
-     "published": "2026-12-23T16:05:31Z",
+     "link": "https://theconversation.com/a-bloody-beheading-and-an-awkward-bedroom-encounter-the-festive-tale-of-sir-gawain-and-the-green-knight-297383",
+     "published": "2026-12-23T19:12:39Z",
      "summary": "",
      "stale": false,
-     "author": "Gemma Ware, Head of Audio, The Conversation UK, The Conversation"
+     "author": "Emma Knowles, Lecturer, Western Civilisation Program, Australian Catholic University"
+    },
+    {
+     "title": "Think you know your fave beach? Survey finds many NZ swimmers are overconfident",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/think-you-know-your-fave-beach-survey-finds-many-nz-swimmers-are-overconfident-297043",
+     "published": "2026-12-23T19:12:20Z",
+     "summary": "",
+     "stale": false,
+     "author": "Xuxiong Cheng, PhD Candidate, School of Product Design, University of Canterbury"
+    },
+    {
+     "title": "How long should sex last? And another thing – what is sex?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/how-long-should-sex-last-and-another-thing-what-is-sex-289037",
+     "published": "2026-12-23T19:11:59Z",
+     "summary": "",
+     "stale": false,
+     "author": "Jennifer Power, Principal Research Fellow, Australian Research Centre in Sex, Health and Society, La Trobe University"
     },
     {
      "title": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
@@ -451,32 +471,12 @@
     {
      "title": "NZ neighbourhoods are getting hotter. Planners must make room for trees and wildlife",
      "source": "The Conversation",
-     "feed": "tc-au",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/nz-neighbourhoods-are-getting-hotter-planners-must-make-room-for-trees-and-wildlife-298344",
      "published": "2026-12-22T18:52:53Z",
      "summary": "",
      "stale": false,
      "author": "Wenjing Zhang, Senior Lecturer in Environmental Planning, University of Waikato"
-    },
-    {
-     "title": "NZ report card 2026: how the country fared in 30 key global and domestic rankings",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/nz-report-card-2026-how-the-country-fared-in-30-key-global-and-domestic-rankings-297045",
-     "published": "2026-12-22T18:47:01Z",
-     "summary": "",
-     "stale": false,
-     "author": "Alexander Gillespie, Professor of Law, University of Waikato"
-    },
-    {
-     "title": "Sam Neill and Taika Waititi cut their teeth in theatre. Without volunteer archivists, we’d never know",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/sam-neill-and-taika-waititi-cut-their-teeth-in-theatre-without-volunteer-archivists-wed-never-know-298346",
-     "published": "2026-12-22T18:45:18Z",
-     "summary": "",
-     "stale": false,
-     "author": "David Simes, Researcher, Te Whare Ngangahau – Theatre and Performance Studies, Te Herenga Waka — Victoria University of Wellington"
     },
     {
      "title": "Resisting data centers: A shared narrative among community organizers",
@@ -536,9 +536,9 @@
    "id": "gv-western-europe",
    "source": "Global Voices",
    "region": "Europe",
-   "ok": false,
-   "items": 3,
-   "note": "URLError: <urlopen error timed out>; kept 3 cached"
+   "ok": true,
+   "items": 15,
+   "note": null
   },
   {
    "id": "gv-eastern-europe",
@@ -913,8 +913,20 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Why we can’t get enough of dystopian stories",
-   "published": "2026-12-23 16:05 UTC"
+   "title": "A bloody beheading and an awkward bedroom encounter: the festive tale of Sir Gawain and the Green Knight",
+   "published": "2026-12-23 19:12 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Think you know your fave beach? Survey finds many NZ swimmers are overconfident",
+   "published": "2026-12-23 19:12 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "How long should sex last? And another thing – what is sex?",
+   "published": "2026-12-23 19:11 UTC"
   },
   {
    "region": "Oceania",
@@ -927,18 +939,6 @@
    "source": "The Conversation",
    "title": "NZ neighbourhoods are getting hotter. Planners must make room for trees and wildlife",
    "published": "2026-12-22 18:52 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "NZ report card 2026: how the country fared in 30 key global and domestic rankings",
-   "published": "2026-12-22 18:47 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Sam Neill and Taika Waititi cut their teeth in theatre. Without volunteer archivists, we’d never know",
-   "published": "2026-12-22 18:45 UTC"
   },
   {
    "region": "Oceania",
