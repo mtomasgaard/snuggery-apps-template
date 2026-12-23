@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-23T03:01:33Z",
+ "generatedAt": "2026-12-23T04:01:17Z",
  "regions": [
   {
    "key": "europe",
@@ -431,7 +431,7 @@
     {
      "title": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
      "source": "The Conversation",
-     "feed": "tc-nz",
+     "feed": "tc-au",
      "link": "https://theconversation.com/clint-eastwood-the-hollywood-legend-who-was-never-afraid-to-take-risks-227448",
      "published": "2026-12-23T02:19:34Z",
      "summary": "",
@@ -441,7 +441,7 @@
     {
      "title": "NZ neighbourhoods are getting hotter. Planners must make room for trees and wildlife",
      "source": "The Conversation",
-     "feed": "tc-au",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/nz-neighbourhoods-are-getting-hotter-planners-must-make-room-for-trees-and-wildlife-298344",
      "published": "2026-12-22T18:52:53Z",
      "summary": "",
