@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-23T10:01:22Z",
+ "generatedAt": "2026-12-23T11:01:28Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,15 @@
    "stale": false,
    "items": [
     {
+     "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+     "published": "2026-12-23T12:00:00Z",
+     "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert.",
+     "stale": false
+    },
+    {
      "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online",
      "source": "Global Voices",
      "feed": "gv-africa",
@@ -222,15 +231,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
      "published": "2026-12-21T12:00:00Z",
      "summary": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a…",
-     "stale": false
-    },
-    {
-     "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169037",
-     "published": "2026-12-20T12:00:00Z",
-     "summary": "Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday…",
      "stale": false
     },
     {
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "UN News",
+   "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+   "published": "2026-12-23 12:00 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "Global Voices",
    "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online",
    "published": "2026-12-23 08:06 UTC"
@@ -795,12 +801,6 @@
    "source": "UN News",
    "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
    "published": "2026-12-21 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
-   "published": "2026-12-20 12:00 UTC"
   },
   {
    "region": "Africa",
