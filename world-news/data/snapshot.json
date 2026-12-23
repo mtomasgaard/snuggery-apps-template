@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-23T08:01:23Z",
+ "generatedAt": "2026-12-23T09:01:26Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online",
+     "source": "Global Voices",
+     "feed": "gv-africa",
+     "link": "https://globalvoices.org/2026/12/23/from-lagos-to-abuja-wikipedia-volunteers-are-making-nigeria-visible-online/",
+     "published": "2026-12-23T08:06:07Z",
+     "summary": "When Nigerians do not upload their own pictures or content, someone else may end up telling the story, or nobody will. The internet does not wait.",
+     "stale": false,
+     "author": "Guest Contributor"
+    },
+    {
      "title": "Amapiano: the struggle hasn’t ended – but neither has the music",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -242,16 +252,6 @@
      "summary": "In this month's Undertones, we delve into a narrative shared by organizers who are activating local communities to defend their interests amid the data-center boom.",
      "stale": false,
      "author": "Civic Media Observatory"
-    },
-    {
-     "title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
-     "source": "Global Voices",
-     "feed": "gv-africa",
-     "link": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
-     "published": "2026-12-16T06:29:37Z",
-     "summary": "Juliana Kageni Loshiro, popularly known as the Bee Whisperer, is working to revitalise Yaakunte, the endangered language of Kenya's Yaaku community. Inspired by the knowledge passed down by her grandfather.",
-     "stale": false,
-     "author": "Franca Umasoye Igwe"
     }
    ]
   },
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "Global Voices",
+   "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online",
+   "published": "2026-12-23 08:06 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "The Conversation",
    "title": "Amapiano: the struggle hasn’t ended – but neither has the music",
    "published": "2026-12-23 05:22 UTC"
@@ -807,12 +813,6 @@
    "source": "Global Voices",
    "title": "Resisting data centers: A shared narrative among community organizers",
    "published": "2026-12-18 18:37 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "Global Voices",
-   "title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
-   "published": "2026-12-16 06:29 UTC"
   },
   {
    "region": "Middle East",
