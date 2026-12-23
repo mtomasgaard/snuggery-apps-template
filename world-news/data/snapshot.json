@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-23T22:01:23Z",
+ "generatedAt": "2026-12-23T23:01:19Z",
  "regions": [
   {
    "key": "europe",
@@ -441,7 +441,7 @@
     {
      "title": "Think you know your fave beach? Survey finds many NZ swimmers are overconfident",
      "source": "The Conversation",
-     "feed": "tc-au",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/think-you-know-your-fave-beach-survey-finds-many-nz-swimmers-are-overconfident-297043",
      "published": "2026-12-23T19:12:20Z",
      "summary": "",
@@ -459,24 +459,24 @@
      "author": "Jennifer Power, Principal Research Fellow, Australian Research Centre in Sex, Health and Society, La Trobe University"
     },
     {
-     "title": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
+     "title": "Building design affects our mood and energy – what architecture can learn from brain science",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/clint-eastwood-the-hollywood-legend-who-was-never-afraid-to-take-risks-227448",
-     "published": "2026-12-23T02:19:34Z",
+     "link": "https://theconversation.com/building-design-affects-our-mood-and-energy-what-architecture-can-learn-from-brain-science-297384",
+     "published": "2026-12-23T19:11:42Z",
      "summary": "",
      "stale": false,
-     "author": "Peter C. Pugsley, Associate Professor, College of Creative Arts, Design and Humanities, Adelaide University"
+     "author": "Amir Ghaffarian Hoseini, Professor of Architecture and Urban Microclimate, Auckland University of Technology"
     },
     {
-     "title": "NZ neighbourhoods are getting hotter. Planners must make room for trees and wildlife",
+     "title": "Vet bills can take a bite out of your budget – but is pet insurance worth it?",
      "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/nz-neighbourhoods-are-getting-hotter-planners-must-make-room-for-trees-and-wildlife-298344",
-     "published": "2026-12-22T18:52:53Z",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/vet-bills-can-take-a-bite-out-of-your-budget-but-is-pet-insurance-worth-it-290817",
+     "published": "2026-12-23T19:11:26Z",
      "summary": "",
      "stale": false,
-     "author": "Wenjing Zhang, Senior Lecturer in Environmental Planning, University of Waikato"
+     "author": "Christopher Whitehead, Lecturer in Law, Auckland University of Technology"
     },
     {
      "title": "Resisting data centers: A shared narrative among community organizers",
@@ -931,14 +931,14 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
-   "published": "2026-12-23 02:19 UTC"
+   "title": "Building design affects our mood and energy – what architecture can learn from brain science",
+   "published": "2026-12-23 19:11 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "NZ neighbourhoods are getting hotter. Planners must make room for trees and wildlife",
-   "published": "2026-12-22 18:52 UTC"
+   "title": "Vet bills can take a bite out of your budget – but is pet insurance worth it?",
+   "published": "2026-12-23 19:11 UTC"
   },
   {
    "region": "Oceania",
