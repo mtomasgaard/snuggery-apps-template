@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-23T20:01:19Z",
+ "generatedAt": "2026-12-23T21:01:24Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Brazil bids farewell to the leader who showed Indigenous peoples’ struggle to the world",
+     "source": "Global Voices",
+     "feed": "gv-latin-america",
+     "link": "https://globalvoices.org/2026/12/23/brazil-bids-farewell-to-the-leader-who-showed-indigenous-peoples-struggle-to-the-world/",
+     "published": "2026-12-23T20:51:26Z",
+     "summary": "Raoni was on the front line of the Indigenous struggle for over 70 years, debating with Brazilian and foreign presidents, touring with Sting, and engaging with other Indigenous peoples",
+     "stale": false,
+     "author": "Liam Anderson"
+    },
+    {
      "title": "British PM Andy Burnham wants to abolish the House of Lords — but what exactly is the 700-year-old body, and can his plan work?",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -140,16 +150,6 @@
      "summary": "In an interview with Global Voices, PAHO adviser Fabio da Silva Gomes explains why food warnings need to evolve, and how political and economic decisions shape what we eat.",
      "stale": false,
      "author": "Carlos E. Flores"
-    },
-    {
-     "title": "A community project trains women to become grassroots paralegals in Brazil",
-     "source": "Global Voices",
-     "feed": "gv-latin-america",
-     "link": "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/",
-     "published": "2026-12-19T20:12:25Z",
-     "summary": "Inspired by community paralegal projects in other Latin American countries, Brazilians created a program to train women on legal empowerment and how to ensure access to justice",
-     "stale": false,
-     "author": "Fernanda Canofre"
     },
     {
      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
@@ -720,6 +720,12 @@
   },
   {
    "region": "Americas",
+   "source": "Global Voices",
+   "title": "Brazil bids farewell to the leader who showed Indigenous peoples’ struggle to the world",
+   "published": "2026-12-23 20:51 UTC"
+  },
+  {
+   "region": "Americas",
    "source": "The Conversation",
    "title": "British PM Andy Burnham wants to abolish the House of Lords — but what exactly is the 700-year-old body, and can his plan work?",
    "published": "2026-12-22 21:18 UTC"
@@ -747,12 +753,6 @@
    "source": "Global Voices",
    "title": "Ecuador led Latin America on food labels; now it's time for the next step",
    "published": "2026-12-20 04:45 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "Global Voices",
-   "title": "A community project trains women to become grassroots paralegals in Brazil",
-   "published": "2026-12-19 20:12 UTC"
   },
   {
    "region": "Americas",
