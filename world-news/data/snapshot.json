@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-23T13:01:26Z",
+ "generatedAt": "2026-12-23T14:01:26Z",
  "regions": [
   {
    "key": "europe",
@@ -177,12 +177,21 @@
    "stale": false,
    "items": [
     {
+     "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+     "published": "2026-12-23T12:00:00Z",
+     "summary": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
+     "stale": false
+    },
+    {
      "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
      "source": "UN News",
      "feed": "un-africa",
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169060",
      "published": "2026-12-23T12:00:00Z",
-     "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert.",
+     "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the…",
      "stale": false
     },
     {
@@ -225,15 +234,6 @@
      "stale": false
     },
     {
-     "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-     "published": "2026-12-21T12:00:00Z",
-     "summary": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a…",
-     "stale": false
-    },
-    {
      "title": "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
      "source": "Global Voices",
      "feed": "gv-africa",
@@ -261,6 +261,15 @@
    "stale": false,
    "items": [
     {
+     "title": "Iran: Repression intensifies a year after protest crackdown",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+     "published": "2026-12-23T12:00:00Z",
+     "summary": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and…",
+     "stale": false
+    },
+    {
      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
      "source": "UN News",
      "feed": "un-middle-east",
@@ -285,15 +294,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169034",
      "published": "2026-12-18T12:00:00Z",
      "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a…",
-     "stale": false
-    },
-    {
-     "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-     "published": "2026-12-17T12:00:00Z",
-     "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974…",
      "stale": false
     },
     {
@@ -769,6 +769,12 @@
   {
    "region": "Africa",
    "source": "UN News",
+   "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+   "published": "2026-12-23 12:00 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "UN News",
    "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
    "published": "2026-12-23 12:00 UTC"
   },
@@ -798,12 +804,6 @@
   },
   {
    "region": "Africa",
-   "source": "UN News",
-   "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-   "published": "2026-12-21 12:00 UTC"
-  },
-  {
-   "region": "Africa",
    "source": "Global Voices",
    "title": "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
    "published": "2026-12-19 08:46 UTC"
@@ -813,6 +813,12 @@
    "source": "Global Voices",
    "title": "Resisting data centers: A shared narrative among community organizers",
    "published": "2026-12-18 18:37 UTC"
+  },
+  {
+   "region": "Middle East",
+   "source": "UN News",
+   "title": "Iran: Repression intensifies a year after protest crackdown",
+   "published": "2026-12-23 12:00 UTC"
   },
   {
    "region": "Middle East",
@@ -831,12 +837,6 @@
    "source": "UN News",
    "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
    "published": "2026-12-18 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-   "published": "2026-12-17 12:00 UTC"
   },
   {
    "region": "Middle East",
