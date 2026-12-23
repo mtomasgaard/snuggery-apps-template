@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-23T02:01:25Z",
+ "generatedAt": "2026-12-23T03:01:33Z",
  "regions": [
   {
    "key": "europe",
@@ -429,6 +429,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/clint-eastwood-the-hollywood-legend-who-was-never-afraid-to-take-risks-227448",
+     "published": "2026-12-23T02:19:34Z",
+     "summary": "",
+     "stale": false,
+     "author": "Peter C. Pugsley, Associate Professor, College of Creative Arts, Design and Humanities, Adelaide University"
+    },
+    {
      "title": "NZ neighbourhoods are getting hotter. Planners must make room for trees and wildlife",
      "source": "The Conversation",
      "feed": "tc-au",
@@ -441,7 +451,7 @@
     {
      "title": "NZ report card 2026: how the country fared in 30 key global and domestic rankings",
      "source": "The Conversation",
-     "feed": "tc-nz",
+     "feed": "tc-au",
      "link": "https://theconversation.com/nz-report-card-2026-how-the-country-fared-in-30-key-global-and-domestic-rankings-297045",
      "published": "2026-12-22T18:47:01Z",
      "summary": "",
@@ -451,7 +461,7 @@
     {
      "title": "Sam Neill and Taika Waititi cut their teeth in theatre. Without volunteer archivists, we’d never know",
      "source": "The Conversation",
-     "feed": "tc-au",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/sam-neill-and-taika-waititi-cut-their-teeth-in-theatre-without-volunteer-archivists-wed-never-know-298346",
      "published": "2026-12-22T18:45:18Z",
      "summary": "",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Matthew Ryan, Senior Lecturer in Literature, Australian Catholic University"
-    },
-    {
-     "title": "While the world watches Ukraine and Iran, these three border conflicts could erupt in 2027",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/while-the-world-watches-ukraine-and-iran-these-three-border-conflicts-could-erupt-in-2027-298469",
-     "published": "2026-12-22T18:32:10Z",
-     "summary": "",
-     "stale": false,
-     "author": "Jessica Genauer, Associate Professor in International Relations, UNSW"
     },
     {
      "title": "Resisting data centers: A shared narrative among community organizers",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
+   "published": "2026-12-23 02:19 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "NZ neighbourhoods are getting hotter. Planners must make room for trees and wildlife",
    "published": "2026-12-22 18:52 UTC"
   },
@@ -932,12 +938,6 @@
    "region": "Oceania",
    "source": "The Conversation",
    "title": "Guide to the classics: James Joyce’s The Dead summons all the anxiety-inducing possibilities of the holiday season",
-   "published": "2026-12-22 18:32 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "While the world watches Ukraine and Iran, these three border conflicts could erupt in 2027",
    "published": "2026-12-22 18:32 UTC"
   },
   {
