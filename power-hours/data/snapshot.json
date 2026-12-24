@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-24T05:05:52Z",
+ "generatedAt": "2026-12-24T11:01:48Z",
  "zone": "NO2",
  "zoneName": "Norway south-west",
  "timezone": "Europe/Oslo",
@@ -29,12 +29,12 @@
    "label": "Tomorrow",
    "source": "failed",
    "intervals": 0,
-   "note": "TimeoutError: The read operation timed out"
+   "note": "HTTP 503 Service Unavailable"
   }
  ],
  "hours": [],
  "lastGood": {
-  "generatedAt": "2026-12-23T23:01:40Z",
+  "generatedAt": "2026-12-24T05:05:52Z",
   "days": [
    {
     "date": "2026-12-24",
@@ -719,13 +719,13 @@
    "date": "2026-12-24",
    "appliance": "Dishwasher",
    "runHours": 2.0,
-   "windowScope": "from 06:00",
-   "cheapestStart": "06:00",
-   "cheapestEnd": "08:00",
-   "avgPrice": 121.63,
+   "windowScope": "from 12:00",
+   "cheapestStart": "12:00",
+   "cheapestEnd": "14:00",
+   "avgPrice": 132.07,
    "dayMean": 130.29,
    "unit": "EUR/MWh",
-   "savingPct": 7
+   "savingPct": -1
   },
   {
    "row": "appliance",
@@ -747,13 +747,13 @@
    "date": "2026-12-24",
    "appliance": "Washing machine",
    "runHours": 1.5,
-   "windowScope": "from 06:00",
-   "cheapestStart": "06:00",
-   "cheapestEnd": "07:30",
-   "avgPrice": 113.57,
+   "windowScope": "from 12:00",
+   "cheapestStart": "12:00",
+   "cheapestEnd": "13:30",
+   "avgPrice": 129.33,
    "dayMean": 130.29,
    "unit": "EUR/MWh",
-   "savingPct": 13
+   "savingPct": 1
   },
   {
    "row": "appliance",
@@ -775,13 +775,13 @@
    "date": "2026-12-24",
    "appliance": "Car charging",
    "runHours": 4.0,
-   "windowScope": "from 06:00",
-   "cheapestStart": "10:45",
-   "cheapestEnd": "14:45",
-   "avgPrice": 133.32,
+   "windowScope": "from 12:00",
+   "cheapestStart": "12:00",
+   "cheapestEnd": "16:00",
+   "avgPrice": 137.48,
    "dayMean": 130.29,
    "unit": "EUR/MWh",
-   "savingPct": -2
+   "savingPct": -6
   },
   {
    "row": "appliance",
@@ -803,13 +803,13 @@
    "date": "2026-12-24",
    "appliance": "Tumble dryer",
    "runHours": 2.0,
-   "windowScope": "from 06:00",
-   "cheapestStart": "06:00",
-   "cheapestEnd": "08:00",
-   "avgPrice": 121.63,
+   "windowScope": "from 12:00",
+   "cheapestStart": "12:00",
+   "cheapestEnd": "14:00",
+   "avgPrice": 132.07,
    "dayMean": 130.29,
    "unit": "EUR/MWh",
-   "savingPct": 7
+   "savingPct": -1
   }
  ]
 }
