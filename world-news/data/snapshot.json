@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-24T11:01:24Z",
+ "generatedAt": "2026-12-24T12:01:28Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,15 @@
    "stale": false,
    "items": [
     {
+     "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+     "published": "2026-12-24T12:00:00Z",
+     "summary": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support…",
+     "stale": false
+    },
+    {
      "title": "Constitutions africaines : une étude dans huit pays montre que les quotas de genre comptent davantage que les pronoms",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -223,15 +232,6 @@
      "summary": "",
      "stale": false,
      "author": "Sithembiso Mdlalose, Lecturer in Sociology, Sol Plaatje University"
-    },
-    {
-     "title": "Famine projected in three areas of South Sudan by March",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169040",
-     "published": "2026-12-21T12:00:00Z",
-     "summary": "Famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027, UN agencies warned on Monday, calling for an immediate increase in funding and unhindered humanitarian access.",
-     "stale": false
     },
     {
      "title": "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "UN News",
+   "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+   "published": "2026-12-24 12:00 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "The Conversation",
    "title": "Constitutions africaines : une étude dans huit pays montre que les quotas de genre comptent davantage que les pronoms",
    "published": "2026-12-24 08:57 UTC"
@@ -795,12 +801,6 @@
    "source": "The Conversation",
    "title": "Amapiano: the struggle hasn’t ended – but neither has the music",
    "published": "2026-12-23 05:22 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "Famine projected in three areas of South Sudan by March",
-   "published": "2026-12-21 12:00 UTC"
   },
   {
    "region": "Africa",
