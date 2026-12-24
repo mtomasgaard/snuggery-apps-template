@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-24T20:01:28Z",
+ "generatedAt": "2026-12-24T21:01:19Z",
  "regions": [
   {
    "key": "europe",
@@ -429,14 +429,34 @@
    "stale": false,
    "items": [
     {
-     "title": "A bloody beheading and an awkward bedroom encounter: the festive tale of Sir Gawain and the Green Knight",
+     "title": "Why is it pink, and why does it smell like that? The chemistry of Christmas ham",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/a-bloody-beheading-and-an-awkward-bedroom-encounter-the-festive-tale-of-sir-gawain-and-the-green-knight-297383",
-     "published": "2026-12-23T19:12:39Z",
+     "link": "https://theconversation.com/why-is-it-pink-and-why-does-it-smell-like-that-the-chemistry-of-christmas-ham-298875",
+     "published": "2026-12-24T20:02:31Z",
      "summary": "",
      "stale": false,
-     "author": "Emma Knowles, Lecturer, Western Civilisation Program, Australian Catholic University"
+     "author": "Nathan Kilah, Associate Professor in Chemistry and Associate Head Learning and Teaching, University of Tasmania"
+    },
+    {
+     "title": "How mysterious Persian astrologers became the ‘three kings’ of Christmas",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/how-mysterious-persian-astrologers-became-the-three-kings-of-christmas-298008",
+     "published": "2026-12-24T20:02:17Z",
+     "summary": "",
+     "stale": false,
+     "author": "Philip C. Almond, Emeritus Professor in the History of Religious Thought, The University of Queensland"
+    },
+    {
+     "title": "Why do we say ‘Merry Christmas’ but ‘Happy New Year’?",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/why-do-we-say-merry-christmas-but-happy-new-year-297831",
+     "published": "2026-12-24T20:02:05Z",
+     "summary": "",
+     "stale": false,
+     "author": "Sharon Harvey, Associate Professor, School of Education, Auckland University of Technology"
     },
     {
      "title": "Think you know your fave beach? Survey finds many NZ swimmers are overconfident",
@@ -449,16 +469,6 @@
      "author": "Xuxiong Cheng, PhD Candidate, School of Product Design, University of Canterbury"
     },
     {
-     "title": "How long should sex last? And another thing – what is sex?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/how-long-should-sex-last-and-another-thing-what-is-sex-289037",
-     "published": "2026-12-23T19:11:59Z",
-     "summary": "",
-     "stale": false,
-     "author": "Jennifer Power, Principal Research Fellow, Australian Research Centre in Sex, Health and Society, La Trobe University"
-    },
-    {
      "title": "Building design affects our mood and energy – what architecture can learn from brain science",
      "source": "The Conversation",
      "feed": "tc-nz",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Amir Ghaffarian Hoseini, Professor of Architecture and Urban Microclimate, Auckland University of Technology"
-    },
-    {
-     "title": "Vet bills can take a bite out of your budget – but is pet insurance worth it?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/vet-bills-can-take-a-bite-out-of-your-budget-but-is-pet-insurance-worth-it-290817",
-     "published": "2026-12-23T19:11:26Z",
-     "summary": "",
-     "stale": false,
-     "author": "Christopher Whitehead, Lecturer in Law, Auckland University of Technology"
     },
     {
      "title": "Resisting data centers: A shared narrative among community organizers",
@@ -913,8 +913,20 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "A bloody beheading and an awkward bedroom encounter: the festive tale of Sir Gawain and the Green Knight",
-   "published": "2026-12-23 19:12 UTC"
+   "title": "Why is it pink, and why does it smell like that? The chemistry of Christmas ham",
+   "published": "2026-12-24 20:02 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "How mysterious Persian astrologers became the ‘three kings’ of Christmas",
+   "published": "2026-12-24 20:02 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Why do we say ‘Merry Christmas’ but ‘Happy New Year’?",
+   "published": "2026-12-24 20:02 UTC"
   },
   {
    "region": "Oceania",
@@ -925,19 +937,7 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "How long should sex last? And another thing – what is sex?",
-   "published": "2026-12-23 19:11 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
    "title": "Building design affects our mood and energy – what architecture can learn from brain science",
-   "published": "2026-12-23 19:11 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Vet bills can take a bite out of your budget – but is pet insurance worth it?",
    "published": "2026-12-23 19:11 UTC"
   },
   {
