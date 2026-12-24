@@ -1,12 +1,21 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-24T19:01:20Z",
+ "generatedAt": "2026-12-24T20:01:28Z",
  "regions": [
   {
    "key": "europe",
    "name": "Europe",
    "stale": false,
    "items": [
+    {
+     "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+     "source": "UN News",
+     "feed": "un-europe",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+     "published": "2026-12-24T12:00:00Z",
+     "summary": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can…",
+     "stale": false
+    },
     {
      "title": "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
      "source": "Global Voices",
@@ -34,16 +43,7 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169012",
      "published": "2026-12-16T12:00:00Z",
      "summary": "Nearly four million people in Ukraine were forced from their homes over the past year, and without urgent action millions more could be displaced as cold and power cuts take hold, Amy Pope, head of the International…",
-     "stale": true
-    },
-    {
-     "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
-     "source": "UN News",
-     "feed": "un-europe",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169007",
-     "published": "2026-12-15T12:00:00Z",
-     "summary": "Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry…",
-     "stale": true
+     "stale": false
     },
     {
      "title": "Despite progress, recognition for survivors of wartime sexual violence in Bosnia remains uneven",
@@ -177,6 +177,15 @@
    "stale": false,
    "items": [
     {
+     "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+     "published": "2026-12-24T12:00:00Z",
+     "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
+     "stale": false
+    },
+    {
      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
      "source": "UN News",
      "feed": "un-africa",
@@ -203,15 +212,6 @@
      "summary": "",
      "stale": false,
      "author": "Amartey Laryea, PhD Candidate in African Studies, Howard University"
-    },
-    {
-     "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
-     "published": "2026-12-23T12:00:00Z",
-     "summary": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
-     "stale": false
     },
     {
      "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online",
@@ -360,7 +360,7 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169027",
      "published": "2026-12-18T12:00:00Z",
      "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
-     "stale": true
+     "stale": false
     },
     {
      "title": "Hong Kong press freedom index hits record low among public, journalist group finds",
@@ -379,7 +379,7 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169011",
      "published": "2026-12-16T12:00:00Z",
      "summary": "Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country's decades-long commitment to tackling the potentially deadly disease.",
-     "stale": true
+     "stale": false
     },
     {
      "title": "How Filipino internet users pushed back against the Discord platform ban",
@@ -552,9 +552,9 @@
    "id": "un-europe",
    "source": "UN News",
    "region": "Europe",
-   "ok": false,
-   "items": 2,
-   "note": "answered, but held no usable items; kept 2 cached"
+   "ok": true,
+   "items": 30,
+   "note": null
   },
   {
    "id": "gv-latin-america",
@@ -640,9 +640,9 @@
    "id": "un-asia-pacific",
    "source": "UN News",
    "region": "Asia",
-   "ok": false,
-   "items": 2,
-   "note": "answered, but held no usable items; kept 2 cached"
+   "ok": true,
+   "items": 30,
+   "note": null
   },
   {
    "id": "gv-oceania",
@@ -672,6 +672,12 @@
  "ask": [
   {
    "region": "Europe",
+   "source": "UN News",
+   "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+   "published": "2026-12-24 12:00 UTC"
+  },
+  {
+   "region": "Europe",
    "source": "Global Voices",
    "title": "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
    "published": "2026-12-19 08:46 UTC"
@@ -687,12 +693,6 @@
    "source": "UN News",
    "title": "Ukraine: War and cold forced nearly 4 million to flee",
    "published": "2026-12-16 12:00 UTC"
-  },
-  {
-   "region": "Europe",
-   "source": "UN News",
-   "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
-   "published": "2026-12-15 12:00 UTC"
   },
   {
    "region": "Europe",
@@ -769,6 +769,12 @@
   {
    "region": "Africa",
    "source": "UN News",
+   "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+   "published": "2026-12-24 12:00 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "UN News",
    "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
    "published": "2026-12-24 12:00 UTC"
   },
@@ -783,12 +789,6 @@
    "source": "The Conversation",
    "title": "Constitutions africaines : une étude dans huit pays montre que les quotas de genre comptent davantage que les pronoms",
    "published": "2026-12-24 08:57 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-   "published": "2026-12-23 12:00 UTC"
   },
   {
    "region": "Africa",
