@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-24T09:01:30Z",
+ "generatedAt": "2026-12-24T10:01:24Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Constitutions africaines : une étude dans huit pays montre que les quotas de genre comptent davantage que les pronoms",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/constitutions-africaines-une-etude-dans-huit-pays-montre-que-les-quotas-de-genre-comptent-davantage-que-les-pronoms-299002",
+     "published": "2026-12-24T08:57:10Z",
+     "summary": "",
+     "stale": false,
+     "author": "Amartey Laryea, PhD Candidate in African Studies, Howard University"
+    },
+    {
      "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
      "source": "UN News",
      "feed": "un-africa",
@@ -213,16 +223,6 @@
      "summary": "",
      "stale": false,
      "author": "Sithembiso Mdlalose, Lecturer in Sociology, Sol Plaatje University"
-    },
-    {
-     "title": "Ambazonia’s independence dreams may be fading, but Cameroon’s Anglophone conflict is far from over",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/ambazonias-independence-dreams-may-be-fading-but-cameroons-anglophone-conflict-is-far-from-over-297708",
-     "published": "2026-12-21T13:58:31Z",
-     "summary": "",
-     "stale": false,
-     "author": "Maurice Beseng, Teaching Fellow, University of Warwick"
     },
     {
      "title": "Famine projected in three areas of South Sudan by March",
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "The Conversation",
+   "title": "Constitutions africaines : une étude dans huit pays montre que les quotas de genre comptent davantage que les pronoms",
+   "published": "2026-12-24 08:57 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "UN News",
    "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
    "published": "2026-12-23 12:00 UTC"
@@ -789,12 +795,6 @@
    "source": "The Conversation",
    "title": "Amapiano: the struggle hasn’t ended – but neither has the music",
    "published": "2026-12-23 05:22 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "Ambazonia’s independence dreams may be fading, but Cameroon’s Anglophone conflict is far from over",
-   "published": "2026-12-21 13:58 UTC"
   },
   {
    "region": "Africa",
