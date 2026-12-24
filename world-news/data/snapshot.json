@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-24T15:01:20Z",
+ "generatedAt": "2026-12-24T16:01:30Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,15 @@
    "stale": false,
    "items": [
     {
+     "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+     "published": "2026-12-24T12:00:00Z",
+     "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency…",
+     "stale": false
+    },
+    {
      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
      "source": "UN News",
      "feed": "un-africa",
@@ -202,15 +211,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
      "published": "2026-12-23T12:00:00Z",
      "summary": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
-     "stale": false
-    },
-    {
-     "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-     "published": "2026-12-23T12:00:00Z",
-     "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the…",
      "stale": false
     },
     {
@@ -769,6 +769,12 @@
   {
    "region": "Africa",
    "source": "UN News",
+   "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+   "published": "2026-12-24 12:00 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "UN News",
    "title": "War-torn Sudan launches polio vaccine drive in 12 states",
    "published": "2026-12-24 12:00 UTC"
   },
@@ -782,12 +788,6 @@
    "region": "Africa",
    "source": "UN News",
    "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-   "published": "2026-12-23 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
    "published": "2026-12-23 12:00 UTC"
   },
   {
