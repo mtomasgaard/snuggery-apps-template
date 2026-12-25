@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-25T15:01:20Z",
+ "generatedAt": "2026-12-25T16:01:27Z",
  "regions": [
   {
    "key": "europe",
@@ -261,6 +261,15 @@
    "stale": false,
    "items": [
     {
+     "title": "Yemen: Women forced into roadside births amid funding cuts",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+     "published": "2026-12-25T12:00:00Z",
+     "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for…",
+     "stale": false
+    },
+    {
      "title": "Iran: Repression intensifies a year after protest crackdown",
      "source": "UN News",
      "feed": "un-middle-east",
@@ -285,15 +294,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169035",
      "published": "2026-12-18T12:00:00Z",
      "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
-     "stale": false
-    },
-    {
-     "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169034",
-     "published": "2026-12-18T12:00:00Z",
-     "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a…",
      "stale": false
     },
     {
@@ -817,6 +817,12 @@
   {
    "region": "Middle East",
    "source": "UN News",
+   "title": "Yemen: Women forced into roadside births amid funding cuts",
+   "published": "2026-12-25 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
+   "source": "UN News",
    "title": "Iran: Repression intensifies a year after protest crackdown",
    "published": "2026-12-23 12:00 UTC"
   },
@@ -830,12 +836,6 @@
    "region": "Middle East",
    "source": "UN News",
    "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-   "published": "2026-12-18 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
    "published": "2026-12-18 12:00 UTC"
   },
   {
