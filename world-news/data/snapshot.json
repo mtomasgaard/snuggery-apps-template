@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-25T04:01:21Z",
+ "generatedAt": "2026-12-25T05:01:38Z",
  "regions": [
   {
    "key": "europe",
@@ -23,7 +23,7 @@
      "link": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide/",
      "published": "2026-12-19T08:46:08Z",
      "summary": "A lesser-known nonprofit working to limit queer rights has been building an international footprint and making inroads with influential global organizations: Christian Council International (CCI).",
-     "stale": false,
+     "stale": true,
      "author": "Uncloseted Media"
     },
     {
@@ -33,7 +33,7 @@
      "link": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers/",
      "published": "2026-12-18T18:37:30Z",
      "summary": "In this month's Undertones, we delve into a narrative shared by organizers who are activating local communities to defend their interests amid the data-center boom.",
-     "stale": false,
+     "stale": true,
      "author": "Civic Media Observatory"
     },
     {
@@ -82,7 +82,7 @@
      "link": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language/",
      "published": "2026-12-03T08:55:13Z",
      "summary": "“If you live outside a city or the Gaeltacht, it can be difficult to find opportunities to use your Irish in person, so it’s good to have that online community.”",
-     "stale": false,
+     "stale": true,
      "author": "Eduardo Avila"
     }
    ]
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Carnival Calabar: the history, bands and politics of Nigeria’s Christmas festival",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/carnival-calabar-the-history-bands-and-politics-of-nigerias-christmas-festival-298512",
+     "published": "2026-12-25T04:45:04Z",
+     "summary": "",
+     "stale": false,
+     "author": "Bassey Ekpenyong Bassey, Lecturer, Department of Performing Arts, Akwa Ibom State University"
+    },
+    {
      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
      "source": "UN News",
      "feed": "un-africa",
@@ -222,16 +232,6 @@
      "summary": "When Nigerians do not upload their own pictures or content, someone else may end up telling the story, or nobody will. The internet does not wait.",
      "stale": false,
      "author": "Guest Contributor"
-    },
-    {
-     "title": "Amapiano: the struggle hasn’t ended – but neither has the music",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/amapiano-the-struggle-hasnt-ended-but-neither-has-the-music-296524",
-     "published": "2026-12-23T05:22:54Z",
-     "summary": "",
-     "stale": false,
-     "author": "Sithembiso Mdlalose, Lecturer in Sociology, Sol Plaatje University"
     },
     {
      "title": "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
@@ -536,9 +536,9 @@
    "id": "gv-western-europe",
    "source": "Global Voices",
    "region": "Europe",
-   "ok": true,
-   "items": 15,
-   "note": null
+   "ok": false,
+   "items": 3,
+   "note": "URLError: <urlopen error timed out>; kept 3 cached"
   },
   {
    "id": "gv-eastern-europe",
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "The Conversation",
+   "title": "Carnival Calabar: the history, bands and politics of Nigeria’s Christmas festival",
+   "published": "2026-12-25 04:45 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "UN News",
    "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
    "published": "2026-12-24 12:00 UTC"
@@ -795,12 +801,6 @@
    "source": "Global Voices",
    "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online",
    "published": "2026-12-23 08:06 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "Amapiano: the struggle hasn’t ended – but neither has the music",
-   "published": "2026-12-23 05:22 UTC"
   },
   {
    "region": "Africa",
