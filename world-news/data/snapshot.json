@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-25T10:01:24Z",
+ "generatedAt": "2026-12-25T11:01:18Z",
  "regions": [
   {
    "key": "europe",
@@ -344,6 +344,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Tirudui ped: A bamboo voice that carries a community in India",
+     "source": "Global Voices",
+     "feed": "gv-south-asia",
+     "link": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/",
+     "published": "2026-12-25T00:00:00Z",
+     "summary": "The Tirudui ped is a small bamboo wind instrument of the Sora people in southern Odisha. It calls farmers to the fields besides playing music, as documented by Wikimedia Commons.",
+     "stale": false,
+     "author": "Guest Contributor"
+    },
+    {
      "title": "A human resource specialist in China admits men are prioritized in hiring decisions",
      "source": "Global Voices",
      "feed": "gv-east-asia",
@@ -410,16 +420,6 @@
      "summary": "Despite women's vital roles in fishing, only 2.5 percent of Bangladesh's 1.7 million registered fishers are women. Without these crucial ID cards they miss out on government benefits and support.",
      "stale": false,
      "author": "Maksuda Akter"
-    },
-    {
-     "title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
-     "source": "Global Voices",
-     "feed": "gv-south-asia",
-     "link": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh/",
-     "published": "2026-12-04T08:06:13Z",
-     "summary": "AI-generated deepfakes are being used to impersonate doctors and public figures in fake medicine advertisements. Despite arrests, weak platform enforcement and limited digital literacy leave consumers vulnerable.",
-     "stale": false,
-     "author": "Masudul Zarif"
     }
    ]
   },
@@ -865,6 +865,12 @@
   {
    "region": "Asia",
    "source": "Global Voices",
+   "title": "Tirudui ped: A bamboo voice that carries a community in India",
+   "published": "2026-12-25 00:00 UTC"
+  },
+  {
+   "region": "Asia",
+   "source": "Global Voices",
    "title": "A human resource specialist in China admits men are prioritized in hiring decisions",
    "published": "2026-12-22 08:19 UTC"
   },
@@ -903,12 +909,6 @@
    "source": "Global Voices",
    "title": "How Bangladesh’s women fishers are left unprotected by the state",
    "published": "2026-12-06 08:42 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "Global Voices",
-   "title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
-   "published": "2026-12-04 08:06 UTC"
   },
   {
    "region": "Oceania",
