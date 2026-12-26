@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-26T03:01:43Z",
+ "generatedAt": "2026-12-26T04:01:24Z",
  "regions": [
   {
    "key": "europe",
@@ -23,7 +23,7 @@
      "link": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide/",
      "published": "2026-12-19T08:46:08Z",
      "summary": "A lesser-known nonprofit working to limit queer rights has been building an international footprint and making inroads with influential global organizations: Christian Council International (CCI).",
-     "stale": true,
+     "stale": false,
      "author": "Uncloseted Media"
     },
     {
@@ -33,7 +33,7 @@
      "link": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers/",
      "published": "2026-12-18T18:37:30Z",
      "summary": "In this month's Undertones, we delve into a narrative shared by organizers who are activating local communities to defend their interests amid the data-center boom.",
-     "stale": true,
+     "stale": false,
      "author": "Civic Media Observatory"
     },
     {
@@ -82,7 +82,7 @@
      "link": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language/",
      "published": "2026-12-03T08:55:13Z",
      "summary": "“If you live outside a city or the Gaeltacht, it can be difficult to find opportunities to use your Irish in person, so it’s good to have that online community.”",
-     "stale": true,
+     "stale": false,
      "author": "Eduardo Avila"
     }
    ]
@@ -536,9 +536,9 @@
    "id": "gv-western-europe",
    "source": "Global Voices",
    "region": "Europe",
-   "ok": false,
-   "items": 3,
-   "note": "URLError: <urlopen error timed out>; kept 3 cached"
+   "ok": true,
+   "items": 15,
+   "note": null
   },
   {
    "id": "gv-eastern-europe",
