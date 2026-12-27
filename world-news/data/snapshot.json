@@ -1,12 +1,22 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-27T07:01:43Z",
+ "generatedAt": "2026-12-27T08:01:16Z",
  "regions": [
   {
    "key": "europe",
    "name": "Europe",
    "stale": false,
    "items": [
+    {
+     "title": "AI race and a new alternative for democracy: A Serbian story",
+     "source": "Global Voices",
+     "feed": "gv-eastern-europe",
+     "link": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/",
+     "published": "2026-12-27T07:21:26Z",
+     "summary": "From archiving 3,519 Belgrade protest testimonies to tracking propaganda and building election tools, Serbian citizens used accessible AI alongside street protests to challenge power and demand accountability.",
+     "stale": false,
+     "author": "Guest Contributor"
+    },
     {
      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
      "source": "UN News",
@@ -23,7 +33,7 @@
      "link": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide/",
      "published": "2026-12-19T08:46:08Z",
      "summary": "A lesser-known nonprofit working to limit queer rights has been building an international footprint and making inroads with influential global organizations: Christian Council International (CCI).",
-     "stale": true,
+     "stale": false,
      "author": "Uncloseted Media"
     },
     {
@@ -33,7 +43,7 @@
      "link": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers/",
      "published": "2026-12-18T18:37:30Z",
      "summary": "In this month's Undertones, we delve into a narrative shared by organizers who are activating local communities to defend their interests amid the data-center boom.",
-     "stale": true,
+     "stale": false,
      "author": "Civic Media Observatory"
     },
     {
@@ -66,23 +76,13 @@
      "author": "Istinomer"
     },
     {
-     "title": "Albania’s recent protests sparked misleading claims cross borders and screens",
-     "source": "Global Voices",
-     "feed": "gv-eastern-europe",
-     "link": "https://globalvoices.org/2026/12/03/albanias-recent-protests-sparked-misleading-claims-cross-borders-and-screens/",
-     "published": "2026-12-03T17:00:23Z",
-     "summary": "As youth-led protests sparked street clashes in Albania, a parallel battle unfolded online. Recycled foreign footage, AI-generated images, and unverified claims attempted to distort the perceptions of the demonstrations.",
-     "stale": false,
-     "author": "Faktoje Center"
-    },
-    {
      "title": "From techno dance parties to podcasting: Multitalented Cúán de Búrca’s efforts to revitalize the Irish language",
      "source": "Global Voices",
      "feed": "gv-western-europe",
      "link": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language/",
      "published": "2026-12-03T08:55:13Z",
      "summary": "“If you live outside a city or the Gaeltacht, it can be difficult to find opportunities to use your Irish in person, so it’s good to have that online community.”",
-     "stale": true,
+     "stale": false,
      "author": "Eduardo Avila"
     }
    ]
@@ -536,9 +536,9 @@
    "id": "gv-western-europe",
    "source": "Global Voices",
    "region": "Europe",
-   "ok": false,
-   "items": 3,
-   "note": "URLError: <urlopen error timed out>; kept 3 cached"
+   "ok": true,
+   "items": 15,
+   "note": null
   },
   {
    "id": "gv-eastern-europe",
@@ -672,6 +672,12 @@
  "ask": [
   {
    "region": "Europe",
+   "source": "Global Voices",
+   "title": "AI race and a new alternative for democracy: A Serbian story",
+   "published": "2026-12-27 07:21 UTC"
+  },
+  {
+   "region": "Europe",
    "source": "UN News",
    "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
    "published": "2026-12-24 12:00 UTC"
@@ -705,12 +711,6 @@
    "source": "Global Voices",
    "title": "Serbia has changed; now democracy must take root",
    "published": "2026-12-05 08:16 UTC"
-  },
-  {
-   "region": "Europe",
-   "source": "Global Voices",
-   "title": "Albania’s recent protests sparked misleading claims cross borders and screens",
-   "published": "2026-12-03 17:00 UTC"
   },
   {
    "region": "Europe",
