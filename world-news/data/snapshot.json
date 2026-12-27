@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-27T18:01:23Z",
+ "generatedAt": "2026-12-27T19:01:19Z",
  "regions": [
   {
    "key": "europe",
@@ -429,34 +429,34 @@
    "stale": false,
    "items": [
     {
-     "title": "Why is it pink, and why does it smell like that? The chemistry of Christmas ham",
+     "title": "Negging, peacocking and the pickup artists who helped build the manosphere",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/why-is-it-pink-and-why-does-it-smell-like-that-the-chemistry-of-christmas-ham-298875",
-     "published": "2026-12-24T20:02:31Z",
+     "link": "https://theconversation.com/negging-peacocking-and-the-pickup-artists-who-helped-build-the-manosphere-297877",
+     "published": "2026-12-27T18:43:28Z",
      "summary": "",
      "stale": false,
-     "author": "Nathan Kilah, Associate Professor in Chemistry and Associate Head Learning and Teaching, University of Tasmania"
+     "author": "Erin Cooper-Douglas, Public Policy Editor, The Conversation"
     },
     {
-     "title": "How mysterious Persian astrologers became the ‘three kings’ of Christmas",
+     "title": "China is leading the way on electric trucks, reducing its reliance on diesel. What can we learn?",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/how-mysterious-persian-astrologers-became-the-three-kings-of-christmas-298008",
-     "published": "2026-12-24T20:02:17Z",
+     "link": "https://theconversation.com/china-is-leading-the-way-on-electric-trucks-reducing-its-reliance-on-diesel-what-can-we-learn-293940",
+     "published": "2026-12-27T18:43:11Z",
      "summary": "",
      "stale": false,
-     "author": "Philip C. Almond, Emeritus Professor in the History of Religious Thought, The University of Queensland"
+     "author": "Milad Haghani, Associate Professor and Principal Fellow in Urban Risk and Resilience, The University of Melbourne"
     },
     {
-     "title": "Why do we say ‘Merry Christmas’ but ‘Happy New Year’?",
+     "title": "Women aren’t ‘small men’ and people come in all sizes. So why does medicine use a 70kg male ‘reference body’?",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/why-do-we-say-merry-christmas-but-happy-new-year-297831",
-     "published": "2026-12-24T20:02:05Z",
+     "link": "https://theconversation.com/women-arent-small-men-and-people-come-in-all-sizes-so-why-does-medicine-use-a-70kg-male-reference-body-291368",
+     "published": "2026-12-27T18:42:52Z",
      "summary": "",
      "stale": false,
-     "author": "Sharon Harvey, Associate Professor, School of Education, Auckland University of Technology"
+     "author": "Lily O'Hara, Senior Lecturer in Public Health, Griffith University"
     },
     {
      "title": "Think you know your fave beach? Survey finds many NZ swimmers are overconfident",
@@ -913,20 +913,20 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Why is it pink, and why does it smell like that? The chemistry of Christmas ham",
-   "published": "2026-12-24 20:02 UTC"
+   "title": "Negging, peacocking and the pickup artists who helped build the manosphere",
+   "published": "2026-12-27 18:43 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "How mysterious Persian astrologers became the ‘three kings’ of Christmas",
-   "published": "2026-12-24 20:02 UTC"
+   "title": "China is leading the way on electric trucks, reducing its reliance on diesel. What can we learn?",
+   "published": "2026-12-27 18:43 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Why do we say ‘Merry Christmas’ but ‘Happy New Year’?",
-   "published": "2026-12-24 20:02 UTC"
+   "title": "Women aren’t ‘small men’ and people come in all sizes. So why does medicine use a 70kg male ‘reference body’?",
+   "published": "2026-12-27 18:42 UTC"
   },
   {
    "region": "Oceania",
