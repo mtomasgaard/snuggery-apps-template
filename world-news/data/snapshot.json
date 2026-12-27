@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-27T22:23:53Z",
+ "generatedAt": "2026-12-27T23:01:29Z",
  "regions": [
   {
    "key": "europe",
@@ -451,7 +451,7 @@
     {
      "title": "Women aren’t ‘small men’ and people come in all sizes. So why does medicine use a 70kg male ‘reference body’?",
      "source": "The Conversation",
-     "feed": "tc-au",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/women-arent-small-men-and-people-come-in-all-sizes-so-why-does-medicine-use-a-70kg-male-reference-body-291368",
      "published": "2026-12-27T18:42:52Z",
      "summary": "",
@@ -459,24 +459,24 @@
      "author": "Lily O'Hara, Senior Lecturer in Public Health, Griffith University"
     },
     {
-     "title": "Think you know your fave beach? Survey finds many NZ swimmers are overconfident",
+     "title": "Swimming with kids this summer? Five myths around water safety",
      "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/think-you-know-your-fave-beach-survey-finds-many-nz-swimmers-are-overconfident-297043",
-     "published": "2026-12-23T19:12:20Z",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/swimming-with-kids-this-summer-five-myths-around-water-safety-298717",
+     "published": "2026-12-27T18:42:31Z",
      "summary": "",
      "stale": false,
-     "author": "Xuxiong Cheng, PhD Candidate, School of Product Design, University of Canterbury"
+     "author": "Amy Peden, NHMRC Research Fellow, School of Population Health and Co-founder UNSW Beach Safety Research Group, UNSW"
     },
     {
-     "title": "Building design affects our mood and energy – what architecture can learn from brain science",
+     "title": "Feeling sick at 3am? What AI can and can’t tell you",
      "source": "The Conversation",
      "feed": "tc-nz",
-     "link": "https://theconversation.com/building-design-affects-our-mood-and-energy-what-architecture-can-learn-from-brain-science-297384",
-     "published": "2026-12-23T19:11:42Z",
+     "link": "https://theconversation.com/feeling-sick-at-3am-what-ai-can-and-cant-tell-you-292783",
+     "published": "2026-12-24T20:00:57Z",
      "summary": "",
      "stale": false,
-     "author": "Amir Ghaffarian Hoseini, Professor of Architecture and Urban Microclimate, Auckland University of Technology"
+     "author": "Bevan Koopman, Team Leader, Health Search, Australian e-Health Research Centre, CSIRO"
     },
     {
      "title": "Resisting data centers: A shared narrative among community organizers",
@@ -931,14 +931,14 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Think you know your fave beach? Survey finds many NZ swimmers are overconfident",
-   "published": "2026-12-23 19:12 UTC"
+   "title": "Swimming with kids this summer? Five myths around water safety",
+   "published": "2026-12-27 18:42 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Building design affects our mood and energy – what architecture can learn from brain science",
-   "published": "2026-12-23 19:11 UTC"
+   "title": "Feeling sick at 3am? What AI can and can’t tell you",
+   "published": "2026-12-24 20:00 UTC"
   },
   {
    "region": "Oceania",
