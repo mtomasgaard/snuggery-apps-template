@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-28T13:01:45Z",
+ "generatedAt": "2026-12-28T14:01:31Z",
  "regions": [
   {
    "key": "europe",
@@ -429,9 +429,19 @@
    "stale": false,
    "items": [
     {
-     "title": "Negging, peacocking and the pickup artists who helped build the manosphere",
+     "title": "Trump has attacked Cuba – what does this mean for the US and its neighbour?",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/trump-has-attacked-cuba-what-does-this-mean-for-the-us-and-its-neighbour-299639",
+     "published": "2026-12-28T12:47:10Z",
+     "summary": "",
+     "stale": false,
+     "author": "James Trapani, Associate Lecturer of History and International Relations, Western Sydney University"
+    },
+    {
+     "title": "Negging, peacocking and the pickup artists who helped build the manosphere",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/negging-peacocking-and-the-pickup-artists-who-helped-build-the-manosphere-297877",
      "published": "2026-12-27T18:43:28Z",
      "summary": "",
@@ -467,16 +477,6 @@
      "summary": "",
      "stale": false,
      "author": "Amy Peden, NHMRC Research Fellow, School of Population Health and Co-founder UNSW Beach Safety Research Group, UNSW"
-    },
-    {
-     "title": "Feeling sick at 3am? What AI can and can’t tell you",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/feeling-sick-at-3am-what-ai-can-and-cant-tell-you-292783",
-     "published": "2026-12-24T20:00:57Z",
-     "summary": "",
-     "stale": false,
-     "author": "Bevan Koopman, Team Leader, Health Search, Australian e-Health Research Centre, CSIRO"
     },
     {
      "title": "Resisting data centers: A shared narrative among community organizers",
@@ -913,6 +913,12 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "Trump has attacked Cuba – what does this mean for the US and its neighbour?",
+   "published": "2026-12-28 12:47 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Negging, peacocking and the pickup artists who helped build the manosphere",
    "published": "2026-12-27 18:43 UTC"
   },
@@ -933,12 +939,6 @@
    "source": "The Conversation",
    "title": "Swimming with kids this summer? Five myths around water safety",
    "published": "2026-12-27 18:42 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Feeling sick at 3am? What AI can and can’t tell you",
-   "published": "2026-12-24 20:00 UTC"
   },
   {
    "region": "Oceania",
