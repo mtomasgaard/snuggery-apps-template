@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-28T09:01:34Z",
+ "generatedAt": "2026-12-28T10:01:27Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Déclin ou réinvention ? Les défis d'adaptation du Makossa aux nouvelles tendances culturelles au Cameroun",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/declin-ou-reinvention-les-defis-dadaptation-du-makossa-aux-nouvelles-tendances-culturelles-au-cameroun-297756",
+     "published": "2026-12-28T08:20:41Z",
+     "summary": "",
+     "stale": false,
+     "author": "Floribert Patrick C. Endong, enseignant chercheur, Université de Dschang"
+    },
+    {
      "title": "Corncob waste can produce valuable industrial chemicals: how we turned trash to treasure",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -203,16 +213,6 @@
      "published": "2026-12-27T12:00:00Z",
      "summary": "As conflict, extreme weather, shrinking humanitarian assistance and challenges reaching people, deepen hunger across South Sudan, three women reveal the human cost of a crisis pushing families towards catastrophe.",
      "stale": false
-    },
-    {
-     "title": "Carnival Calabar: the history, bands and politics of Nigeria’s Christmas festival",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/carnival-calabar-the-history-bands-and-politics-of-nigerias-christmas-festival-298512",
-     "published": "2026-12-25T04:45:04Z",
-     "summary": "",
-     "stale": false,
-     "author": "Bassey Ekpenyong Bassey, Lecturer, Department of Performing Arts, Akwa Ibom State University"
     },
     {
      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
@@ -769,6 +769,12 @@
   {
    "region": "Africa",
    "source": "The Conversation",
+   "title": "Déclin ou réinvention ? Les défis d'adaptation du Makossa aux nouvelles tendances culturelles au Cameroun",
+   "published": "2026-12-28 08:20 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "The Conversation",
    "title": "Corncob waste can produce valuable industrial chemicals: how we turned trash to treasure",
    "published": "2026-12-28 06:34 UTC"
   },
@@ -783,12 +789,6 @@
    "source": "UN News",
    "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
    "published": "2026-12-27 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "Carnival Calabar: the history, bands and politics of Nigeria’s Christmas festival",
-   "published": "2026-12-25 04:45 UTC"
   },
   {
    "region": "Africa",
