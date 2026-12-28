@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-28T08:01:37Z",
+ "generatedAt": "2026-12-28T09:01:34Z",
  "regions": [
   {
    "key": "europe",
@@ -344,6 +344,16 @@
    "stale": false,
    "items": [
     {
+     "title": "The urgent need for legal reform, equal protection, and justice for marital rape survivors in Nepal",
+     "source": "Global Voices",
+     "feed": "gv-south-asia",
+     "link": "https://globalvoices.org/2026/12/28/the-urgent-need-for-legal-reform-equal-protection-and-justice-for-marital-rape-survivors-in-nepal/",
+     "published": "2026-12-28T08:21:20Z",
+     "summary": "The article argues that Nepal should lift the lower sentencing caps on marital rape and give married survivors the same legal protection as other rape survivors.",
+     "stale": false,
+     "author": "Susmita Aryal"
+    },
+    {
      "title": "Tirudui ped: A bamboo voice that carries a community in India",
      "source": "Global Voices",
      "feed": "gv-south-asia",
@@ -410,16 +420,6 @@
      "summary": "Sometimes doing something, for the environment or for anything else, isn’t as hard as we think. And we aren’t as small as we think either.",
      "stale": false,
      "author": "GV Contributor"
-    },
-    {
-     "title": "How Bangladesh’s women fishers are left unprotected by the state",
-     "source": "Global Voices",
-     "feed": "gv-south-asia",
-     "link": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state/",
-     "published": "2026-12-06T08:42:41Z",
-     "summary": "Despite women's vital roles in fishing, only 2.5 percent of Bangladesh's 1.7 million registered fishers are women. Without these crucial ID cards they miss out on government benefits and support.",
-     "stale": false,
-     "author": "Maksuda Akter"
     }
    ]
   },
@@ -865,6 +865,12 @@
   {
    "region": "Asia",
    "source": "Global Voices",
+   "title": "The urgent need for legal reform, equal protection, and justice for marital rape survivors in Nepal",
+   "published": "2026-12-28 08:21 UTC"
+  },
+  {
+   "region": "Asia",
+   "source": "Global Voices",
    "title": "Tirudui ped: A bamboo voice that carries a community in India",
    "published": "2026-12-25 00:00 UTC"
   },
@@ -903,12 +909,6 @@
    "source": "Global Voices",
    "title": "Conservation and justice in an Indian jungle: The pipes outside Bahubali’s forest",
    "published": "2026-12-11 18:29 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "Global Voices",
-   "title": "How Bangladesh’s women fishers are left unprotected by the state",
-   "published": "2026-12-06 08:42 UTC"
   },
   {
    "region": "Oceania",
