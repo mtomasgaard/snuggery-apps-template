@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-28T18:01:26Z",
+ "generatedAt": "2026-12-28T19:01:33Z",
  "regions": [
   {
    "key": "europe",
@@ -93,24 +93,24 @@
    "stale": false,
    "items": [
     {
-     "title": "Is it possible to slow or reverse aging? When it comes to your heart, the answer is yes",
+     "title": "In 2027, space agencies are preparing for space exploration that prioritizes people",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/is-it-possible-to-slow-or-reverse-aging-when-it-comes-to-your-heart-the-answer-is-yes-296117",
-     "published": "2026-12-28T15:14:18Z",
+     "link": "https://theconversation.com/in-2027-space-agencies-are-preparing-for-space-exploration-that-prioritizes-people-299178",
+     "published": "2026-12-28T17:07:50Z",
      "summary": "",
      "stale": false,
-     "author": "Paul D. Chantler, Professor of Exercise Physiology, West Virginia University"
+     "author": "Keith Crisman, Associate Professor of Space Studies, University of North Dakota"
     },
     {
-     "title": "Fitness trackers substitute scores for health goals – stressing users and undermining their judgment",
+     "title": "How can you start collecting art? An artist’s tips for curating your own home collection",
      "source": "The Conversation",
      "feed": "tc-us",
-     "link": "https://theconversation.com/fitness-trackers-substitute-scores-for-health-goals-stressing-users-and-undermining-their-judgment-297602",
-     "published": "2026-12-28T15:13:33Z",
+     "link": "https://theconversation.com/how-can-you-start-collecting-art-an-artists-tips-for-curating-your-own-home-collection-291091",
+     "published": "2026-12-28T17:05:33Z",
      "summary": "",
      "stale": false,
-     "author": "Mathias Klang, Associate Professor of Digital Technology and Emerging Media, Fordham University"
+     "author": "Laurén Gerig, Director of Galleries and Outreach and Assistant Professor of Art, Art History, and Design, Michigan State University"
     },
     {
      "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Is it possible to slow or reverse aging? When it comes to your heart, the answer is yes",
-   "published": "2026-12-28 15:14 UTC"
+   "title": "In 2027, space agencies are preparing for space exploration that prioritizes people",
+   "published": "2026-12-28 17:07 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Fitness trackers substitute scores for health goals – stressing users and undermining their judgment",
-   "published": "2026-12-28 15:13 UTC"
+   "title": "How can you start collecting art? An artist’s tips for curating your own home collection",
+   "published": "2026-12-28 17:05 UTC"
   },
   {
    "region": "Americas",
