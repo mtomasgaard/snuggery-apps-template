@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-28T15:01:39Z",
+ "generatedAt": "2026-12-28T16:01:27Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,26 @@
    "stale": false,
    "items": [
     {
+     "title": "Is it possible to slow or reverse aging? When it comes to your heart, the answer is yes",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/is-it-possible-to-slow-or-reverse-aging-when-it-comes-to-your-heart-the-answer-is-yes-296117",
+     "published": "2026-12-28T15:14:18Z",
+     "summary": "",
+     "stale": false,
+     "author": "Paul D. Chantler, Professor of Exercise Physiology, West Virginia University"
+    },
+    {
+     "title": "Fitness trackers substitute scores for health goals – stressing users and undermining their judgment",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/fitness-trackers-substitute-scores-for-health-goals-stressing-users-and-undermining-their-judgment-297602",
+     "published": "2026-12-28T15:13:33Z",
+     "summary": "",
+     "stale": false,
+     "author": "Mathias Klang, Associate Professor Digital Technology and Emerging Media, Fordham University"
+    },
+    {
      "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
      "source": "UN News",
      "feed": "un-americas",
@@ -129,26 +149,6 @@
      "summary": "Raoni was on the front line of the Indigenous struggle for over 70 years, debating with Brazilian and foreign presidents, touring with Sting, and engaging with other Indigenous peoples",
      "stale": false,
      "author": "Liam Anderson"
-    },
-    {
-     "title": "British PM Andy Burnham wants to abolish the House of Lords — but what exactly is the 700-year-old body, and can his plan work?",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/british-pm-andy-burnham-wants-to-abolish-the-house-of-lords-but-what-exactly-is-the-700-year-old-body-and-can-his-plan-work-299402",
-     "published": "2026-12-22T21:18:57Z",
-     "summary": "",
-     "stale": false,
-     "author": "Garret Martin, Hurst Senior Professorial Lecturer, American University School of International Service"
-    },
-    {
-     "title": "What Congress can – and can’t – do to investigate the Trump administration",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/what-congress-can-and-cant-do-to-investigate-the-trump-administration-297042",
-     "published": "2026-12-22T16:31:46Z",
-     "summary": "",
-     "stale": false,
-     "author": "Jessica Roth, Professor of Law, Cardozo School of Law, Yeshiva University"
     },
     {
      "title": "Ultra-processed food industry turns to the courts to delay public health policies in Brazil",
@@ -720,6 +720,18 @@
   },
   {
    "region": "Americas",
+   "source": "The Conversation",
+   "title": "Is it possible to slow or reverse aging? When it comes to your heart, the answer is yes",
+   "published": "2026-12-28 15:14 UTC"
+  },
+  {
+   "region": "Americas",
+   "source": "The Conversation",
+   "title": "Fitness trackers substitute scores for health goals – stressing users and undermining their judgment",
+   "published": "2026-12-28 15:13 UTC"
+  },
+  {
+   "region": "Americas",
    "source": "UN News",
    "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
    "published": "2026-12-27 12:00 UTC"
@@ -741,18 +753,6 @@
    "source": "Global Voices",
    "title": "Brazil bids farewell to the leader who showed Indigenous peoples’ struggle to the world",
    "published": "2026-12-23 20:51 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "The Conversation",
-   "title": "British PM Andy Burnham wants to abolish the House of Lords — but what exactly is the 700-year-old body, and can his plan work?",
-   "published": "2026-12-22 21:18 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "The Conversation",
-   "title": "What Congress can – and can’t – do to investigate the Trump administration",
-   "published": "2026-12-22 16:31 UTC"
   },
   {
    "region": "Americas",
