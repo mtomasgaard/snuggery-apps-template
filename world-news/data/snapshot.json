@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-28T07:01:26Z",
+ "generatedAt": "2026-12-28T08:01:37Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Corncob waste can produce valuable industrial chemicals: how we turned trash to treasure",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/corncob-waste-can-produce-valuable-industrial-chemicals-how-we-turned-trash-to-treasure-291859",
+     "published": "2026-12-28T06:34:29Z",
+     "summary": "",
+     "stale": false,
+     "author": "Joseph Adetunji Elegbede, Lecturer in Microbiology, Ladoke Akintola University of Technology, Ogbomoso"
+    },
+    {
      "title": "Escalating violence forces thousands to flee in Sudan",
      "source": "UN News",
      "feed": "un-africa",
@@ -212,16 +222,6 @@
      "published": "2026-12-24T12:00:00Z",
      "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
      "stale": false
-    },
-    {
-     "title": "Constitutions africaines : une étude dans huit pays montre que les quotas de genre comptent davantage que les pronoms",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/constitutions-africaines-une-etude-dans-huit-pays-montre-que-les-quotas-de-genre-comptent-davantage-que-les-pronoms-299002",
-     "published": "2026-12-24T08:57:10Z",
-     "summary": "",
-     "stale": false,
-     "author": "Amartey Laryea, PhD Candidate in African Studies, Howard University"
     },
     {
      "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online",
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "The Conversation",
+   "title": "Corncob waste can produce valuable industrial chemicals: how we turned trash to treasure",
+   "published": "2026-12-28 06:34 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "UN News",
    "title": "Escalating violence forces thousands to flee in Sudan",
    "published": "2026-12-27 12:00 UTC"
@@ -789,12 +795,6 @@
    "source": "UN News",
    "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
    "published": "2026-12-24 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "Constitutions africaines : une étude dans huit pays montre que les quotas de genre comptent davantage que les pronoms",
-   "published": "2026-12-24 08:57 UTC"
   },
   {
    "region": "Africa",
