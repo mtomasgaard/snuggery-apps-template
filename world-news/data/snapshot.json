@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-28T19:01:33Z",
+ "generatedAt": "2026-12-28T20:01:20Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "US attack on Cuba follows decades of hostility — and months of escalation",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/us-attack-on-cuba-follows-decades-of-hostility-and-months-of-escalation-299653",
+     "published": "2026-12-28T18:35:37Z",
+     "summary": "",
+     "stale": false,
+     "author": "Kevin A. Young, Associate Professor of History, UMass Amherst"
+    },
+    {
      "title": "In 2027, space agencies are preparing for space exploration that prioritizes people",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Keith Crisman, Associate Professor of Space Studies, University of North Dakota"
-    },
-    {
-     "title": "How can you start collecting art? An artist’s tips for curating your own home collection",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/how-can-you-start-collecting-art-an-artists-tips-for-curating-your-own-home-collection-291091",
-     "published": "2026-12-28T17:05:33Z",
-     "summary": "",
-     "stale": false,
-     "author": "Laurén Gerig, Director of Galleries and Outreach and Assistant Professor of Art, Art History, and Design, Michigan State University"
     },
     {
      "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
@@ -344,6 +344,15 @@
    "stale": false,
    "items": [
     {
+     "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+     "source": "UN News",
+     "feed": "un-asia-pacific",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169082",
+     "published": "2026-12-28T12:00:00Z",
+     "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
+     "stale": false
+    },
+    {
      "title": "The urgent need for legal reform, equal protection, and justice for marital rape survivors in Nepal",
      "source": "Global Voices",
      "feed": "gv-south-asia",
@@ -393,15 +402,6 @@
      "author": "Hong Kong Free Press"
     },
     {
-     "title": "Bhutan certified malaria-free by WHO",
-     "source": "UN News",
-     "feed": "un-asia-pacific",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-     "published": "2026-12-16T12:00:00Z",
-     "summary": "Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country's decades-long commitment to tackling the potentially deadly disease.",
-     "stale": false
-    },
-    {
      "title": "How Filipino internet users pushed back against the Discord platform ban",
      "source": "Global Voices",
      "feed": "gv-east-asia",
@@ -429,54 +429,54 @@
    "stale": false,
    "items": [
     {
-     "title": "Trump has attacked Cuba – what does this mean for the US and its neighbour?",
+     "title": "What makes the perfect plane movie?",
      "source": "The Conversation",
      "feed": "tc-au",
+     "link": "https://theconversation.com/what-makes-the-perfect-plane-movie-296284",
+     "published": "2026-12-28T18:44:45Z",
+     "summary": "",
+     "stale": false,
+     "author": "Panizza Allmark, Professor of Visual & Cultural Studies, Edith Cowan University"
+    },
+    {
+     "title": "‘I’m booorrrred!’ How parents can approach this big feeling during school holidays",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/im-booorrrred-how-parents-can-approach-this-big-feeling-during-school-holidays-298238",
+     "published": "2026-12-28T18:44:27Z",
+     "summary": "",
+     "stale": false,
+     "author": "Tianyi Ma, Research Fellow, School of Psychology, The University of Queensland"
+    },
+    {
+     "title": "Trauma can transform some people for the better. But we shouldn’t idealise post-traumatic growth",
+     "source": "The Conversation",
+     "feed": "tc-au",
+     "link": "https://theconversation.com/trauma-can-transform-some-people-for-the-better-but-we-shouldnt-idealise-post-traumatic-growth-297159",
+     "published": "2026-12-28T18:42:58Z",
+     "summary": "",
+     "stale": false,
+     "author": "Bronwyn Milkins, Research Fellow in Youth Mental Health, The Kids Research Institute Australia"
+    },
+    {
+     "title": "AI reached new heights last year. Here are 4 expert predictions for what will happen in 2027",
+     "source": "The Conversation",
+     "feed": "tc-nz",
+     "link": "https://theconversation.com/ai-reached-new-heights-last-year-here-are-4-expert-predictions-for-what-will-happen-in-2027-297501",
+     "published": "2026-12-28T18:42:07Z",
+     "summary": "",
+     "stale": false,
+     "author": "Sandra Peter, Director of Sydney Executive Plus, Business School, University of Sydney"
+    },
+    {
+     "title": "Trump has attacked Cuba – what does this mean for the US and its neighbour?",
+     "source": "The Conversation",
+     "feed": "tc-nz",
      "link": "https://theconversation.com/trump-has-attacked-cuba-what-does-this-mean-for-the-us-and-its-neighbour-299639",
      "published": "2026-12-28T12:47:10Z",
      "summary": "",
      "stale": false,
      "author": "James Trapani, Associate Lecturer of History and International Relations, Western Sydney University"
-    },
-    {
-     "title": "Negging, peacocking and the pickup artists who helped build the manosphere",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/negging-peacocking-and-the-pickup-artists-who-helped-build-the-manosphere-297877",
-     "published": "2026-12-27T18:43:28Z",
-     "summary": "",
-     "stale": false,
-     "author": "Erin Cooper-Douglas, Public Policy Editor, The Conversation"
-    },
-    {
-     "title": "China is leading the way on electric trucks, reducing its reliance on diesel. What can we learn?",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/china-is-leading-the-way-on-electric-trucks-reducing-its-reliance-on-diesel-what-can-we-learn-293940",
-     "published": "2026-12-27T18:43:11Z",
-     "summary": "",
-     "stale": false,
-     "author": "Milad Haghani, Associate Professor and Principal Fellow in Urban Risk and Resilience, The University of Melbourne"
-    },
-    {
-     "title": "Women aren’t ‘small men’ and people come in all sizes. So why does medicine use a 70kg male ‘reference body’?",
-     "source": "The Conversation",
-     "feed": "tc-nz",
-     "link": "https://theconversation.com/women-arent-small-men-and-people-come-in-all-sizes-so-why-does-medicine-use-a-70kg-male-reference-body-291368",
-     "published": "2026-12-27T18:42:52Z",
-     "summary": "",
-     "stale": false,
-     "author": "Lily O'Hara, Senior Lecturer in Public Health, Griffith University"
-    },
-    {
-     "title": "Swimming with kids this summer? Five myths around water safety",
-     "source": "The Conversation",
-     "feed": "tc-au",
-     "link": "https://theconversation.com/swimming-with-kids-this-summer-five-myths-around-water-safety-298717",
-     "published": "2026-12-27T18:42:31Z",
-     "summary": "",
-     "stale": false,
-     "author": "Amy Peden, NHMRC Research Fellow, School of Population Health and Co-founder UNSW Beach Safety Research Group, UNSW"
     },
     {
      "title": "Resisting data centers: A shared narrative among community organizers",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "In 2027, space agencies are preparing for space exploration that prioritizes people",
-   "published": "2026-12-28 17:07 UTC"
+   "title": "US attack on Cuba follows decades of hostility — and months of escalation",
+   "published": "2026-12-28 18:35 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "How can you start collecting art? An artist’s tips for curating your own home collection",
-   "published": "2026-12-28 17:05 UTC"
+   "title": "In 2027, space agencies are preparing for space exploration that prioritizes people",
+   "published": "2026-12-28 17:07 UTC"
   },
   {
    "region": "Americas",
@@ -864,6 +864,12 @@
   },
   {
    "region": "Asia",
+   "source": "UN News",
+   "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+   "published": "2026-12-28 12:00 UTC"
+  },
+  {
+   "region": "Asia",
    "source": "Global Voices",
    "title": "The urgent need for legal reform, equal protection, and justice for marital rape survivors in Nepal",
    "published": "2026-12-28 08:21 UTC"
@@ -894,12 +900,6 @@
   },
   {
    "region": "Asia",
-   "source": "UN News",
-   "title": "Bhutan certified malaria-free by WHO",
-   "published": "2026-12-16 12:00 UTC"
-  },
-  {
-   "region": "Asia",
    "source": "Global Voices",
    "title": "How Filipino internet users pushed back against the Discord platform ban",
    "published": "2026-12-15 08:27 UTC"
@@ -913,32 +913,32 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
+   "title": "What makes the perfect plane movie?",
+   "published": "2026-12-28 18:44 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "‘I’m booorrrred!’ How parents can approach this big feeling during school holidays",
+   "published": "2026-12-28 18:44 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "Trauma can transform some people for the better. But we shouldn’t idealise post-traumatic growth",
+   "published": "2026-12-28 18:42 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
+   "title": "AI reached new heights last year. Here are 4 expert predictions for what will happen in 2027",
+   "published": "2026-12-28 18:42 UTC"
+  },
+  {
+   "region": "Oceania",
+   "source": "The Conversation",
    "title": "Trump has attacked Cuba – what does this mean for the US and its neighbour?",
    "published": "2026-12-28 12:47 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Negging, peacocking and the pickup artists who helped build the manosphere",
-   "published": "2026-12-27 18:43 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "China is leading the way on electric trucks, reducing its reliance on diesel. What can we learn?",
-   "published": "2026-12-27 18:43 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Women aren’t ‘small men’ and people come in all sizes. So why does medicine use a 70kg male ‘reference body’?",
-   "published": "2026-12-27 18:42 UTC"
-  },
-  {
-   "region": "Oceania",
-   "source": "The Conversation",
-   "title": "Swimming with kids this summer? Five myths around water safety",
-   "published": "2026-12-27 18:42 UTC"
   },
   {
    "region": "Oceania",
