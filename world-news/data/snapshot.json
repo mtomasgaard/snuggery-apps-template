@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-29T19:01:40Z",
+ "generatedAt": "2026-12-29T20:01:25Z",
  "regions": [
   {
    "key": "europe",
@@ -429,34 +429,34 @@
    "stale": false,
    "items": [
     {
-     "title": "What makes the perfect plane movie?",
+     "title": "Can a bellbird really kill a gum tree? Amazingly, the answer is yes (with some help)",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/what-makes-the-perfect-plane-movie-296284",
-     "published": "2026-12-28T18:44:45Z",
+     "link": "https://theconversation.com/can-a-bellbird-really-kill-a-gum-tree-amazingly-the-answer-is-yes-with-some-help-291463",
+     "published": "2026-12-29T18:39:20Z",
      "summary": "",
      "stale": false,
-     "author": "Panizza Allmark, Professor of Visual & Cultural Studies, Edith Cowan University"
+     "author": "Kate Buchanan, Professor, School of Life and Environmental Sciences, Deakin University"
     },
     {
-     "title": "‘I’m booorrrred!’ How parents can approach this big feeling during school holidays",
+     "title": "A century ago, Keynes was fascinated by ancient currencies. But he never published",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/im-booorrrred-how-parents-can-approach-this-big-feeling-during-school-holidays-298238",
-     "published": "2026-12-28T18:44:27Z",
+     "link": "https://theconversation.com/a-century-ago-keynes-was-fascinated-by-ancient-currencies-but-he-never-published-287582",
+     "published": "2026-12-29T18:38:49Z",
      "summary": "",
      "stale": false,
-     "author": "Tianyi Ma, Research Fellow, School of Psychology, The University of Queensland"
+     "author": "John Hawkins, Senior Lecturer, Canberra School of Government, University of Canberra"
     },
     {
-     "title": "Trauma can transform some people for the better. But we shouldn’t idealise post-traumatic growth",
+     "title": "What will you read on the beach this summer? 6 expert readers share their book piles",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/trauma-can-transform-some-people-for-the-better-but-we-shouldnt-idealise-post-traumatic-growth-297159",
-     "published": "2026-12-28T18:42:58Z",
+     "link": "https://theconversation.com/what-will-you-read-on-the-beach-this-summer-6-expert-readers-share-their-book-piles-297821",
+     "published": "2026-12-29T18:38:29Z",
      "summary": "",
      "stale": false,
-     "author": "Bronwyn Milkins, Research Fellow in Youth Mental Health, The Kids Research Institute Australia"
+     "author": "Jo Case, Senior Deputy Books + Ideas Editor, The Conversation"
     },
     {
      "title": "AI reached new heights last year. Here are 4 expert predictions for what will happen in 2027",
@@ -913,20 +913,20 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "What makes the perfect plane movie?",
-   "published": "2026-12-28 18:44 UTC"
+   "title": "Can a bellbird really kill a gum tree? Amazingly, the answer is yes (with some help)",
+   "published": "2026-12-29 18:39 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "‘I’m booorrrred!’ How parents can approach this big feeling during school holidays",
-   "published": "2026-12-28 18:44 UTC"
+   "title": "A century ago, Keynes was fascinated by ancient currencies. But he never published",
+   "published": "2026-12-29 18:38 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Trauma can transform some people for the better. But we shouldn’t idealise post-traumatic growth",
-   "published": "2026-12-28 18:42 UTC"
+   "title": "What will you read on the beach this summer? 6 expert readers share their book piles",
+   "published": "2026-12-29 18:38 UTC"
   },
   {
    "region": "Oceania",
