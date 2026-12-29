@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-29T00:01:31Z",
+ "generatedAt": "2026-12-29T01:01:38Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Cuba strikes underline a Trump return to quasi-feudal imperialism in Latin America",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/cuba-strikes-underline-a-trump-return-to-quasi-feudal-imperialism-in-latin-america-299657",
+     "published": "2026-12-28T23:34:29Z",
+     "summary": "",
+     "stale": false,
+     "author": "Alan McPherson, Professor of History, Temple University"
+    },
+    {
      "title": "Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Jason M. Blazakis, Professor of the Practice and Director of Center on Terrorism, Extremism and Counterterrorism, Middlebury College"
-    },
-    {
-     "title": "US attack on Cuba follows decades of hostility — and months of escalation",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/us-attack-on-cuba-follows-decades-of-hostility-and-months-of-escalation-299653",
-     "published": "2026-12-28T18:35:37Z",
-     "summary": "",
-     "stale": false,
-     "author": "Kevin A. Young, Associate Professor of History, UMass Amherst"
     },
     {
      "title": "US military attack on Cuba violates international law says UN chief",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger",
-   "published": "2026-12-28 21:12 UTC"
+   "title": "Cuba strikes underline a Trump return to quasi-feudal imperialism in Latin America",
+   "published": "2026-12-28 23:34 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "US attack on Cuba follows decades of hostility — and months of escalation",
-   "published": "2026-12-28 18:35 UTC"
+   "title": "Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger",
+   "published": "2026-12-28 21:12 UTC"
   },
   {
    "region": "Americas",
