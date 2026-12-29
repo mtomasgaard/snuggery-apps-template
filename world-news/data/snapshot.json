@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-28T23:01:58Z",
+ "generatedAt": "2026-12-29T00:01:31Z",
  "regions": [
   {
    "key": "europe",
@@ -344,6 +344,15 @@
    "stale": false,
    "items": [
     {
+     "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+     "source": "UN News",
+     "feed": "un-asia-pacific",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169082",
+     "published": "2026-12-28T12:00:00Z",
+     "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
+     "stale": false
+    },
+    {
      "title": "The urgent need for legal reform, equal protection, and justice for marital rape survivors in Nepal",
      "source": "Global Voices",
      "feed": "gv-south-asia",
@@ -391,15 +400,6 @@
      "summary": "Journalists also reported higher degrees of self-censorship and difficulty in obtaining information.",
      "stale": false,
      "author": "Hong Kong Free Press"
-    },
-    {
-     "title": "Bhutan certified malaria-free by WHO",
-     "source": "UN News",
-     "feed": "un-asia-pacific",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-     "published": "2026-12-16T12:00:00Z",
-     "summary": "Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country's decades-long commitment to tackling the potentially deadly disease.",
-     "stale": false
     },
     {
      "title": "How Filipino internet users pushed back against the Discord platform ban",
@@ -864,6 +864,12 @@
   },
   {
    "region": "Asia",
+   "source": "UN News",
+   "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+   "published": "2026-12-28 12:00 UTC"
+  },
+  {
+   "region": "Asia",
    "source": "Global Voices",
    "title": "The urgent need for legal reform, equal protection, and justice for marital rape survivors in Nepal",
    "published": "2026-12-28 08:21 UTC"
@@ -891,12 +897,6 @@
    "source": "Global Voices",
    "title": "Hong Kong press freedom index hits record low among public, journalist group finds",
    "published": "2026-12-16 20:11 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "UN News",
-   "title": "Bhutan certified malaria-free by WHO",
-   "published": "2026-12-16 12:00 UTC"
   },
   {
    "region": "Asia",
