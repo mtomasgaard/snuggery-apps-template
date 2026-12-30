@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-30T17:01:31Z",
+ "generatedAt": "2026-12-30T18:01:25Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "The Constitution’s framers all agreed on one thing: A president shouldn’t have the power to start a war",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/the-constitutions-framers-all-agreed-on-one-thing-a-president-shouldnt-have-the-power-to-start-a-war-299678",
+     "published": "2026-12-30T16:37:15Z",
+     "summary": "",
+     "stale": false,
+     "author": "Maurizio Valsania, Professor of American History, Università di Torino"
+    },
+    {
      "title": "I’m a weight loss doctor, and here are 5 myths I wish my patients would ignore – and 1 thing I always recommend",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -101,16 +111,6 @@
      "summary": "",
      "stale": false,
      "author": "Reed Berger-Fleishman, Associate Clinical Professor of Medicine and Surgery, University of Illinois Chicago"
-    },
-    {
-     "title": "Are you cheering them on or driving them crazy? How to support someone’s goals without becoming the person they avoid",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/are-you-cheering-them-on-or-driving-them-crazy-how-to-support-someones-goals-without-becoming-the-person-they-avoid-297476",
-     "published": "2026-12-30T14:15:27Z",
-     "summary": "",
-     "stale": false,
-     "author": "Carla Bevins, Associate Teaching Professor of Business Management Communication, Carnegie Mellon University"
     },
     {
      "title": "Security Council LIVE: US attack on Cuba",
@@ -721,14 +721,14 @@
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "I’m a weight loss doctor, and here are 5 myths I wish my patients would ignore – and 1 thing I always recommend",
-   "published": "2026-12-30 14:16 UTC"
+   "title": "The Constitution’s framers all agreed on one thing: A president shouldn’t have the power to start a war",
+   "published": "2026-12-30 16:37 UTC"
   },
   {
    "region": "Americas",
    "source": "The Conversation",
-   "title": "Are you cheering them on or driving them crazy? How to support someone’s goals without becoming the person they avoid",
-   "published": "2026-12-30 14:15 UTC"
+   "title": "I’m a weight loss doctor, and here are 5 myths I wish my patients would ignore – and 1 thing I always recommend",
+   "published": "2026-12-30 14:16 UTC"
   },
   {
    "region": "Americas",
