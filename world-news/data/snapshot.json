@@ -1,12 +1,22 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-30T20:01:29Z",
+ "generatedAt": "2026-12-30T21:01:22Z",
  "regions": [
   {
    "key": "europe",
    "name": "Europe",
    "stale": false,
    "items": [
+    {
+     "title": "A community fighting over lithium mining in Portugal is using social media to gain new allies",
+     "source": "Global Voices",
+     "feed": "gv-western-europe",
+     "link": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies/",
+     "published": "2026-12-30T20:13:00Z",
+     "summary": "Organized in a movement since 2018, the inhabitants of a small village in northern Portugal question the move to install a lithium mining project on their land",
+     "stale": false,
+     "author": "Fernanda Canofre"
+    },
     {
      "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
      "source": "UN News",
@@ -74,16 +84,6 @@
      "summary": "“We need an independent judiciary, effective oversight bodies, genuinely free media, a parliament that holds the government accountable, and electoral institutions that guarantee fair competition.”",
      "stale": false,
      "author": "Istinomer"
-    },
-    {
-     "title": "From techno dance parties to podcasting: Multitalented Cúán de Búrca’s efforts to revitalize the Irish language",
-     "source": "Global Voices",
-     "feed": "gv-western-europe",
-     "link": "https://globalvoices.org/2026/12/03/from-techno-dance-parties-to-podcasting-multitalented-cuan-de-burcas-efforts-to-revitalize-the-irish-language/",
-     "published": "2026-12-03T08:55:13Z",
-     "summary": "“If you live outside a city or the Gaeltacht, it can be difficult to find opportunities to use your Irish in person, so it’s good to have that online community.”",
-     "stale": false,
-     "author": "Eduardo Avila"
     }
    ]
   },
@@ -672,6 +672,12 @@
  "ask": [
   {
    "region": "Europe",
+   "source": "Global Voices",
+   "title": "A community fighting over lithium mining in Portugal is using social media to gain new allies",
+   "published": "2026-12-30 20:13 UTC"
+  },
+  {
+   "region": "Europe",
    "source": "UN News",
    "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
    "published": "2026-12-29 12:00 UTC"
@@ -711,12 +717,6 @@
    "source": "Global Voices",
    "title": "Serbia has changed; now democracy must take root",
    "published": "2026-12-05 08:16 UTC"
-  },
-  {
-   "region": "Europe",
-   "source": "Global Voices",
-   "title": "From techno dance parties to podcasting: Multitalented Cúán de Búrca’s efforts to revitalize the Irish language",
-   "published": "2026-12-03 08:55 UTC"
   },
   {
    "region": "Americas",
