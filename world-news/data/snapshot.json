@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-30T19:01:20Z",
+ "generatedAt": "2026-12-30T20:01:29Z",
  "regions": [
   {
    "key": "europe",
@@ -429,34 +429,34 @@
    "stale": false,
    "items": [
     {
-     "title": "Can a bellbird really kill a gum tree? Amazingly, the answer is yes (with some help)",
+     "title": "How creators build fantasy worlds that feel as real as our own",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/can-a-bellbird-really-kill-a-gum-tree-amazingly-the-answer-is-yes-with-some-help-291463",
-     "published": "2026-12-29T18:39:20Z",
+     "link": "https://theconversation.com/how-creators-build-fantasy-worlds-that-feel-as-real-as-our-own-296591",
+     "published": "2026-12-30T18:40:20Z",
      "summary": "",
      "stale": false,
-     "author": "Kate Buchanan, Professor, School of Life and Environmental Sciences, Deakin University"
+     "author": "Helen Young, Senior Lecturer, School of Communication and Creative Arts, Deakin University"
     },
     {
-     "title": "A century ago, Keynes was fascinated by ancient currencies. But he never published",
+     "title": "Shared paths can get busy in summer. How cyclists and pedestrians can safely co-exist",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/a-century-ago-keynes-was-fascinated-by-ancient-currencies-but-he-never-published-287582",
-     "published": "2026-12-29T18:38:49Z",
+     "link": "https://theconversation.com/shared-paths-can-get-busy-in-summer-how-cyclists-and-pedestrians-can-safely-co-exist-296827",
+     "published": "2026-12-30T18:40:01Z",
      "summary": "",
      "stale": false,
-     "author": "John Hawkins, Senior Lecturer, Canberra School of Government, University of Canberra"
+     "author": "Milad Haghani, Associate Professor and Principal Fellow in Urban Risk and Resilience, The University of Melbourne"
     },
     {
-     "title": "What will you read on the beach this summer? 6 expert readers share their book piles",
+     "title": "When should you ring your bike bell?",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/what-will-you-read-on-the-beach-this-summer-6-expert-readers-share-their-book-piles-297821",
-     "published": "2026-12-29T18:38:29Z",
+     "link": "https://theconversation.com/when-should-you-ring-your-bike-bell-294481",
+     "published": "2026-12-30T18:39:33Z",
      "summary": "",
      "stale": false,
-     "author": "Jo Case, Senior Deputy Books + Ideas Editor, The Conversation"
+     "author": "Terry Goldsworthy, Associate Professor in Criminal Justice and Criminology, Bond University"
     },
     {
      "title": "AI reached new heights last year. Here are 4 expert predictions for what will happen in 2027",
@@ -913,20 +913,20 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Can a bellbird really kill a gum tree? Amazingly, the answer is yes (with some help)",
-   "published": "2026-12-29 18:39 UTC"
+   "title": "How creators build fantasy worlds that feel as real as our own",
+   "published": "2026-12-30 18:40 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "A century ago, Keynes was fascinated by ancient currencies. But he never published",
-   "published": "2026-12-29 18:38 UTC"
+   "title": "Shared paths can get busy in summer. How cyclists and pedestrians can safely co-exist",
+   "published": "2026-12-30 18:40 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "What will you read on the beach this summer? 6 expert readers share their book piles",
-   "published": "2026-12-29 18:38 UTC"
+   "title": "When should you ring your bike bell?",
+   "published": "2026-12-30 18:39 UTC"
   },
   {
    "region": "Oceania",
