@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-30T14:01:38Z",
+ "generatedAt": "2026-12-30T15:01:35Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,26 @@
    "stale": false,
    "items": [
     {
+     "title": "I’m a weight loss doctor, and here are 5 myths I wish my patients would ignore – and 1 thing I always recommend",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/im-a-weight-loss-doctor-and-here-are-5-myths-i-wish-my-patients-would-ignore-and-1-thing-i-always-recommend-298449",
+     "published": "2026-12-30T14:16:02Z",
+     "summary": "",
+     "stale": false,
+     "author": "Reed Berger-Fleishman, Associate Clinical Professor of Medicine and Surgery, University of Illinois Chicago"
+    },
+    {
+     "title": "Are you cheering them on or driving them crazy? How to support someone’s goals without becoming the person they avoid",
+     "source": "The Conversation",
+     "feed": "tc-us",
+     "link": "https://theconversation.com/are-you-cheering-them-on-or-driving-them-crazy-how-to-support-someones-goals-without-becoming-the-person-they-avoid-297476",
+     "published": "2026-12-30T14:15:27Z",
+     "summary": "",
+     "stale": false,
+     "author": "Carla Bevins, Associate Teaching Professor of Business Management Communication, Carnegie Mellon University"
+    },
+    {
      "title": "Security Council LIVE: US attack on Cuba",
      "source": "UN News",
      "feed": "un-americas",
@@ -109,26 +129,6 @@
      "published": "2026-12-29T12:00:00Z",
      "summary": "The United Nations Deputy Secretary-General has reaffirmed UN solidarity with Haiti and called for stability following a visit to the Caribbean country which continues to face a compounding security, political and…",
      "stale": false
-    },
-    {
-     "title": "Cuba strikes underline a Trump return to quasi-feudal imperialism in Latin America",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/cuba-strikes-underline-a-trump-return-to-quasi-feudal-imperialism-in-latin-america-299657",
-     "published": "2026-12-28T23:34:29Z",
-     "summary": "",
-     "stale": false,
-     "author": "Alan McPherson, Professor of History, Temple University"
-    },
-    {
-     "title": "Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger",
-     "source": "The Conversation",
-     "feed": "tc-us",
-     "link": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655",
-     "published": "2026-12-28T21:12:17Z",
-     "summary": "",
-     "stale": false,
-     "author": "Jason M. Blazakis, Professor of the Practice and Director of Center on Terrorism, Extremism and Counterterrorism, Middlebury College"
     },
     {
      "title": "US military attack on Cuba violates international law says UN chief",
@@ -261,6 +261,15 @@
    "stale": false,
    "items": [
     {
+     "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169088",
+     "published": "2026-12-30T12:00:00Z",
+     "summary": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.",
+     "stale": false
+    },
+    {
      "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
      "source": "UN News",
      "feed": "un-middle-east",
@@ -285,15 +294,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169056",
      "published": "2026-12-25T12:00:00Z",
      "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for…",
-     "stale": false
-    },
-    {
-     "title": "Iran: Repression intensifies a year after protest crackdown",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169062",
-     "published": "2026-12-23T12:00:00Z",
-     "summary": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and…",
      "stale": false
     },
     {
@@ -344,6 +344,15 @@
    "stale": false,
    "items": [
     {
+     "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
+     "source": "UN News",
+     "feed": "un-asia-pacific",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169089",
+     "published": "2026-12-30T12:00:00Z",
+     "summary": "Teams from two UN agencies are assisting 240 people who were recently found on several islands off southern Thailand amid concerns that some may have been trafficked.",
+     "stale": false
+    },
+    {
      "title": "Piecing Taiwan into the world, one puzzle at a time",
      "source": "Global Voices",
      "feed": "gv-east-asia",
@@ -354,12 +363,12 @@
      "author": "Yanne C."
     },
     {
-     "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+     "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
      "source": "UN News",
      "feed": "un-asia-pacific",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169082",
-     "published": "2026-12-28T12:00:00Z",
-     "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+     "published": "2026-12-29T12:00:00Z",
+     "summary": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).",
      "stale": false
     },
     {
@@ -391,15 +400,6 @@
      "summary": "China wants families to have more children. A conversation with a human resources employee showed me why that push can make employers less willing to hire women.",
      "stale": false,
      "author": "Lina Ma"
-    },
-    {
-     "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-     "source": "UN News",
-     "feed": "un-asia-pacific",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169027",
-     "published": "2026-12-18T12:00:00Z",
-     "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
-     "stale": false
     },
     {
      "title": "Hong Kong press freedom index hits record low among public, journalist group finds",
@@ -720,6 +720,18 @@
   },
   {
    "region": "Americas",
+   "source": "The Conversation",
+   "title": "I’m a weight loss doctor, and here are 5 myths I wish my patients would ignore – and 1 thing I always recommend",
+   "published": "2026-12-30 14:16 UTC"
+  },
+  {
+   "region": "Americas",
+   "source": "The Conversation",
+   "title": "Are you cheering them on or driving them crazy? How to support someone’s goals without becoming the person they avoid",
+   "published": "2026-12-30 14:15 UTC"
+  },
+  {
+   "region": "Americas",
    "source": "UN News",
    "title": "Security Council LIVE: US attack on Cuba",
    "published": "2026-12-29 12:00 UTC"
@@ -729,18 +741,6 @@
    "source": "UN News",
    "title": "Haitians want ‘future with hope’: UN deputy chief",
    "published": "2026-12-29 12:00 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "The Conversation",
-   "title": "Cuba strikes underline a Trump return to quasi-feudal imperialism in Latin America",
-   "published": "2026-12-28 23:34 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "The Conversation",
-   "title": "Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger",
-   "published": "2026-12-28 21:12 UTC"
   },
   {
    "region": "Americas",
@@ -817,6 +817,12 @@
   {
    "region": "Middle East",
    "source": "UN News",
+   "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+   "published": "2026-12-30 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
+   "source": "UN News",
    "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
    "published": "2026-12-29 12:00 UTC"
   },
@@ -831,12 +837,6 @@
    "source": "UN News",
    "title": "Yemen: Women forced into roadside births amid funding cuts",
    "published": "2026-12-25 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Iran: Repression intensifies a year after protest crackdown",
-   "published": "2026-12-23 12:00 UTC"
   },
   {
    "region": "Middle East",
@@ -864,6 +864,12 @@
   },
   {
    "region": "Asia",
+   "source": "UN News",
+   "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
+   "published": "2026-12-30 12:00 UTC"
+  },
+  {
+   "region": "Asia",
    "source": "Global Voices",
    "title": "Piecing Taiwan into the world, one puzzle at a time",
    "published": "2026-12-30 08:27 UTC"
@@ -871,8 +877,8 @@
   {
    "region": "Asia",
    "source": "UN News",
-   "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-   "published": "2026-12-28 12:00 UTC"
+   "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+   "published": "2026-12-29 12:00 UTC"
   },
   {
    "region": "Asia",
@@ -891,12 +897,6 @@
    "source": "Global Voices",
    "title": "A human resource specialist in China admits men are prioritized in hiring decisions",
    "published": "2026-12-22 08:19 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "UN News",
-   "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-   "published": "2026-12-18 12:00 UTC"
   },
   {
    "region": "Asia",
