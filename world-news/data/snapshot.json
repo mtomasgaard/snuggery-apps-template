@@ -1,12 +1,21 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-30T13:01:32Z",
+ "generatedAt": "2026-12-30T14:01:38Z",
  "regions": [
   {
    "key": "europe",
    "name": "Europe",
    "stale": false,
    "items": [
+    {
+     "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+     "source": "UN News",
+     "feed": "un-europe",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+     "published": "2026-12-29T12:00:00Z",
+     "summary": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).",
+     "stale": false
+    },
     {
      "title": "AI race and a new alternative for democracy: A Serbian story",
      "source": "Global Voices",
@@ -45,15 +54,6 @@
      "summary": "In this month's Undertones, we delve into a narrative shared by organizers who are activating local communities to defend their interests amid the data-center boom.",
      "stale": false,
      "author": "Civic Media Observatory"
-    },
-    {
-     "title": "Ukraine: War and cold forced nearly 4 million to flee",
-     "source": "UN News",
-     "feed": "un-europe",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169012",
-     "published": "2026-12-16T12:00:00Z",
-     "summary": "Nearly four million people in Ukraine were forced from their homes over the past year, and without urgent action millions more could be displaced as cold and power cuts take hold, Amy Pope, head of the International…",
-     "stale": false
     },
     {
      "title": "Despite progress, recognition for survivors of wartime sexual violence in Bosnia remains uneven",
@@ -187,6 +187,24 @@
      "author": "Chikezirim Nwoke, Postdoctoral Fellow, Queen's University, Ontario"
     },
     {
+     "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+     "published": "2026-12-29T12:00:00Z",
+     "summary": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).",
+     "stale": false
+    },
+    {
+     "title": "Sudan: WFP reaches fewer people as funding falls short",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+     "published": "2026-12-29T12:00:00Z",
+     "summary": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
+     "stale": false
+    },
+    {
      "title": "Déclin ou réinvention ? Les défis d'adaptation du Makossa aux nouvelles tendances culturelles au Cameroun",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -203,24 +221,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169076",
      "published": "2026-12-27T12:00:00Z",
      "summary": "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct threat to the safety and wellbeing of the civilian population in those areas, the top UN official in the country…",
-     "stale": false
-    },
-    {
-     "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169072",
-     "published": "2026-12-27T12:00:00Z",
-     "summary": "As conflict, extreme weather, shrinking humanitarian assistance and challenges reaching people, deepen hunger across South Sudan, three women reveal the human cost of a crisis pushing families towards catastrophe.",
-     "stale": false
-    },
-    {
-     "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-     "published": "2026-12-24T12:00:00Z",
-     "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
      "stale": false
     },
     {
@@ -261,6 +261,15 @@
    "stale": false,
    "items": [
     {
+     "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+     "published": "2026-12-29T12:00:00Z",
+     "summary": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).",
+     "stale": false
+    },
+    {
      "title": "Christmas in Gaza: Wishes of peace and justice for all",
      "source": "UN News",
      "feed": "un-middle-east",
@@ -285,15 +294,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169062",
      "published": "2026-12-23T12:00:00Z",
      "summary": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and…",
-     "stale": false
-    },
-    {
-     "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-     "published": "2026-12-22T12:00:00Z",
-     "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a…",
      "stale": false
     },
     {
@@ -672,6 +672,12 @@
  "ask": [
   {
    "region": "Europe",
+   "source": "UN News",
+   "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+   "published": "2026-12-29 12:00 UTC"
+  },
+  {
+   "region": "Europe",
    "source": "Global Voices",
    "title": "AI race and a new alternative for democracy: A Serbian story",
    "published": "2026-12-27 07:21 UTC"
@@ -693,12 +699,6 @@
    "source": "Global Voices",
    "title": "Resisting data centers: A shared narrative among community organizers",
    "published": "2026-12-18 18:37 UTC"
-  },
-  {
-   "region": "Europe",
-   "source": "UN News",
-   "title": "Ukraine: War and cold forced nearly 4 million to flee",
-   "published": "2026-12-16 12:00 UTC"
   },
   {
    "region": "Europe",
@@ -774,6 +774,18 @@
   },
   {
    "region": "Africa",
+   "source": "UN News",
+   "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+   "published": "2026-12-29 12:00 UTC"
+  },
+  {
+   "region": "Africa",
+   "source": "UN News",
+   "title": "Sudan: WFP reaches fewer people as funding falls short",
+   "published": "2026-12-29 12:00 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "The Conversation",
    "title": "Déclin ou réinvention ? Les défis d'adaptation du Makossa aux nouvelles tendances culturelles au Cameroun",
    "published": "2026-12-28 08:20 UTC"
@@ -783,18 +795,6 @@
    "source": "UN News",
    "title": "Escalating violence forces thousands to flee in Sudan",
    "published": "2026-12-27 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
-   "published": "2026-12-27 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-   "published": "2026-12-24 12:00 UTC"
   },
   {
    "region": "Africa",
@@ -817,6 +817,12 @@
   {
    "region": "Middle East",
    "source": "UN News",
+   "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+   "published": "2026-12-29 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
+   "source": "UN News",
    "title": "Christmas in Gaza: Wishes of peace and justice for all",
    "published": "2026-12-25 12:00 UTC"
   },
@@ -831,12 +837,6 @@
    "source": "UN News",
    "title": "Iran: Repression intensifies a year after protest crackdown",
    "published": "2026-12-23 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-   "published": "2026-12-22 12:00 UTC"
   },
   {
    "region": "Middle East",
