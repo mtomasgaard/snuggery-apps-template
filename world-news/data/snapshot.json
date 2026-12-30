@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-30T08:01:25Z",
+ "generatedAt": "2026-12-30T09:01:35Z",
  "regions": [
   {
    "key": "europe",
@@ -344,6 +344,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Piecing Taiwan into the world, one puzzle at a time",
+     "source": "Global Voices",
+     "feed": "gv-east-asia",
+     "link": "https://globalvoices.org/2026/12/30/piecing-taiwan-into-the-world-one-puzzle-at-a-time/",
+     "published": "2026-12-30T08:27:05Z",
+     "summary": "Beyond politics and headlines, psychologist Hsiao-Wen Lo is introducing Taiwan to the world through jigsaw puzzles — sparking conversation, community, and agency.",
+     "stale": false,
+     "author": "Yanne C."
+    },
+    {
      "title": "Afghanistan faces deepening humanitarian crisis in 2027",
      "source": "UN News",
      "feed": "un-asia-pacific",
@@ -400,16 +410,6 @@
      "summary": "Journalists also reported higher degrees of self-censorship and difficulty in obtaining information.",
      "stale": false,
      "author": "Hong Kong Free Press"
-    },
-    {
-     "title": "How Filipino internet users pushed back against the Discord platform ban",
-     "source": "Global Voices",
-     "feed": "gv-east-asia",
-     "link": "https://globalvoices.org/2026/12/15/how-filipino-internet-users-pushed-back-against-the-discord-platform-ban/",
-     "published": "2026-12-15T08:27:37Z",
-     "summary": "\"This reactive approach must stop before it normalizes increasingly draconian restrictions on digital platforms.\"",
-     "stale": false,
-     "author": "Mong Palatino"
     },
     {
      "title": "Conservation and justice in an Indian jungle: The pipes outside Bahubali’s forest",
@@ -864,6 +864,12 @@
   },
   {
    "region": "Asia",
+   "source": "Global Voices",
+   "title": "Piecing Taiwan into the world, one puzzle at a time",
+   "published": "2026-12-30 08:27 UTC"
+  },
+  {
+   "region": "Asia",
    "source": "UN News",
    "title": "Afghanistan faces deepening humanitarian crisis in 2027",
    "published": "2026-12-28 12:00 UTC"
@@ -897,12 +903,6 @@
    "source": "Global Voices",
    "title": "Hong Kong press freedom index hits record low among public, journalist group finds",
    "published": "2026-12-16 20:11 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "Global Voices",
-   "title": "How Filipino internet users pushed back against the Discord platform ban",
-   "published": "2026-12-15 08:27 UTC"
   },
   {
    "region": "Asia",
