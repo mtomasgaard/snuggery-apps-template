@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T00:01:29Z",
+ "generatedAt": "2026-12-31T01:01:19Z",
  "regions": [
   {
    "key": "europe",
@@ -177,6 +177,15 @@
    "stale": false,
    "items": [
     {
+     "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+     "source": "UN News",
+     "feed": "un-africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169090",
+     "published": "2026-12-30T12:00:00Z",
+     "summary": "More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health…",
+     "stale": false
+    },
+    {
      "title": "From praise-singers to hypemen: how Nigeria turned flattery into a business",
      "source": "The Conversation",
      "feed": "tc-africa",
@@ -213,15 +222,6 @@
      "summary": "",
      "stale": false,
      "author": "Floribert Patrick C. Endong, enseignant chercheur, Université de Dschang"
-    },
-    {
-     "title": "Escalating violence forces thousands to flee in Sudan",
-     "source": "UN News",
-     "feed": "un-africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169076",
-     "published": "2026-12-27T12:00:00Z",
-     "summary": "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct threat to the safety and wellbeing of the civilian population in those areas, the top UN official in the country…",
-     "stale": false
     },
     {
      "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online",
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "UN News",
+   "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+   "published": "2026-12-30 12:00 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "The Conversation",
    "title": "From praise-singers to hypemen: how Nigeria turned flattery into a business",
    "published": "2026-12-30 06:32 UTC"
@@ -789,12 +795,6 @@
    "source": "The Conversation",
    "title": "Déclin ou réinvention ? Les défis d'adaptation du Makossa aux nouvelles tendances culturelles au Cameroun",
    "published": "2026-12-28 08:20 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "UN News",
-   "title": "Escalating violence forces thousands to flee in Sudan",
-   "published": "2026-12-27 12:00 UTC"
   },
   {
    "region": "Africa",
