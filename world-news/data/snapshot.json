@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T06:01:22Z",
+ "generatedAt": "2026-12-31T07:01:40Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,16 @@
    "stale": false,
    "items": [
     {
+     "title": "An uneasy calm inside the Cuban city of Matanzas after US attack",
+     "source": "Global Voices",
+     "feed": "gv-latin-america",
+     "link": "https://globalvoices.org/2026/12/31/an-uneasy-calm-inside-the-cuban-city-of-matanzas-after-us-attack/",
+     "published": "2026-12-31T06:09:33Z",
+     "summary": "From quiet streets to hastily organized demonstrations, Matanzas offers a glimpse of Cuban society confronting the aftermath of a U.S. military attack",
+     "stale": false,
+     "author": "Periodismo de Barrio"
+    },
+    {
      "title": "The Constitution’s framers all agreed on one thing: A president shouldn’t have the power to start a war",
      "source": "The Conversation",
      "feed": "tc-us",
@@ -158,16 +168,6 @@
      "summary": "Raoni was on the front line of the Indigenous struggle for over 70 years, debating with Brazilian and foreign presidents, touring with Sting, and engaging with other Indigenous peoples",
      "stale": false,
      "author": "Liam Anderson"
-    },
-    {
-     "title": "Ultra-processed food industry turns to the courts to delay public health policies in Brazil",
-     "source": "Global Voices",
-     "feed": "gv-latin-america",
-     "link": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
-     "published": "2026-12-21T08:45:32Z",
-     "summary": "A transnational project identified 239 legal challenges in six countries. In Brazil, a regulation for health warnings on food advertising has been blocked for 16 years.",
-     "stale": false,
-     "author": "O Joio E O Trigo"
     }
    ]
   },
@@ -720,6 +720,12 @@
   },
   {
    "region": "Americas",
+   "source": "Global Voices",
+   "title": "An uneasy calm inside the Cuban city of Matanzas after US attack",
+   "published": "2026-12-31 06:09 UTC"
+  },
+  {
+   "region": "Americas",
    "source": "The Conversation",
    "title": "The Constitution’s framers all agreed on one thing: A president shouldn’t have the power to start a war",
    "published": "2026-12-30 16:37 UTC"
@@ -759,12 +765,6 @@
    "source": "Global Voices",
    "title": "Brazil bids farewell to the leader who showed Indigenous peoples’ struggle to the world",
    "published": "2026-12-23 20:51 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "Global Voices",
-   "title": "Ultra-processed food industry turns to the courts to delay public health policies in Brazil",
-   "published": "2026-12-21 08:45 UTC"
   },
   {
    "region": "Africa",
