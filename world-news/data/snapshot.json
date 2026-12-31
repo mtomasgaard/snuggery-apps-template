@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T20:01:17Z",
+ "generatedAt": "2026-12-31T21:01:30Z",
  "regions": [
   {
    "key": "europe",
@@ -344,6 +344,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature",
+     "source": "Global Voices",
+     "feed": "gv-south-asia",
+     "link": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature/",
+     "published": "2026-12-31T20:36:11Z",
+     "summary": "This interview with Narendra Raj Prasai, a prominent Nepali writer, biographer, literary critic, and cultural organiser, explores why preserving Nepal’s literary heritage and promoting its international recognition are…",
+     "stale": false,
+     "author": "Sangita Swechcha"
+    },
+    {
      "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
      "source": "UN News",
      "feed": "un-asia-pacific",
@@ -410,16 +420,6 @@
      "summary": "Journalists also reported higher degrees of self-censorship and difficulty in obtaining information.",
      "stale": false,
      "author": "Hong Kong Free Press"
-    },
-    {
-     "title": "Conservation and justice in an Indian jungle: The pipes outside Bahubali’s forest",
-     "source": "Global Voices",
-     "feed": "gv-south-asia",
-     "link": "https://globalvoices.org/2026/12/11/conservation-and-justice-in-an-indian-jungle-the-pipes-outside-bahubalis-forest/",
-     "published": "2026-12-11T18:29:32Z",
-     "summary": "Sometimes doing something, for the environment or for anything else, isn’t as hard as we think. And we aren’t as small as we think either.",
-     "stale": false,
-     "author": "GV Contributor"
     }
    ]
   },
@@ -864,6 +864,12 @@
   },
   {
    "region": "Asia",
+   "source": "Global Voices",
+   "title": "Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature",
+   "published": "2026-12-31 20:36 UTC"
+  },
+  {
+   "region": "Asia",
    "source": "UN News",
    "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
    "published": "2026-12-30 12:00 UTC"
@@ -903,12 +909,6 @@
    "source": "Global Voices",
    "title": "Hong Kong press freedom index hits record low among public, journalist group finds",
    "published": "2026-12-16 20:11 UTC"
-  },
-  {
-   "region": "Asia",
-   "source": "Global Voices",
-   "title": "Conservation and justice in an Indian jungle: The pipes outside Bahubali’s forest",
-   "published": "2026-12-11 18:29 UTC"
   },
   {
    "region": "Oceania",
