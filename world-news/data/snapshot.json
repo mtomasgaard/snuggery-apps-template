@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T19:01:28Z",
+ "generatedAt": "2026-12-31T20:01:17Z",
  "regions": [
   {
    "key": "europe",
@@ -429,34 +429,34 @@
    "stale": false,
    "items": [
     {
-     "title": "How creators build fantasy worlds that feel as real as our own",
+     "title": "Meet Kelvin – the thousand-kilometre wave you’ve never heard of",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/how-creators-build-fantasy-worlds-that-feel-as-real-as-our-own-296591",
-     "published": "2026-12-30T18:40:20Z",
+     "link": "https://theconversation.com/meet-kelvin-the-thousand-kilometre-wave-youve-never-heard-of-298362",
+     "published": "2026-12-31T19:10:12Z",
      "summary": "",
      "stale": false,
-     "author": "Helen Young, Senior Lecturer, School of Communication and Creative Arts, Deakin University"
+     "author": "Navid Constantinou, Senior Lecturer, The University of Melbourne"
     },
     {
-     "title": "Shared paths can get busy in summer. How cyclists and pedestrians can safely co-exist",
+     "title": "Australia’s first bushranger was a Black convict. Why isn’t he part of the legend?",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/shared-paths-can-get-busy-in-summer-how-cyclists-and-pedestrians-can-safely-co-exist-296827",
-     "published": "2026-12-30T18:40:01Z",
+     "link": "https://theconversation.com/australias-first-bushranger-was-a-black-convict-why-isnt-he-part-of-the-legend-288395",
+     "published": "2026-12-31T19:09:51Z",
      "summary": "",
      "stale": false,
-     "author": "Milad Haghani, Associate Professor and Principal Fellow in Urban Risk and Resilience, The University of Melbourne"
+     "author": "Tebeje Molla, Associate Professor, School of Education, Deakin University"
     },
     {
-     "title": "When should you ring your bike bell?",
+     "title": "What is time? A philosopher explains",
      "source": "The Conversation",
      "feed": "tc-au",
-     "link": "https://theconversation.com/when-should-you-ring-your-bike-bell-294481",
-     "published": "2026-12-30T18:39:33Z",
+     "link": "https://theconversation.com/what-is-time-a-philosopher-explains-296145",
+     "published": "2026-12-31T19:09:32Z",
      "summary": "",
      "stale": false,
-     "author": "Terry Goldsworthy, Associate Professor in Criminal Justice and Criminology, Bond University"
+     "author": "Sam Baron, Professor, Philosophy of Science, The University of Melbourne"
     },
     {
      "title": "AI reached new heights last year. Here are 4 expert predictions for what will happen in 2027",
@@ -913,20 +913,20 @@
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "How creators build fantasy worlds that feel as real as our own",
-   "published": "2026-12-30 18:40 UTC"
+   "title": "Meet Kelvin – the thousand-kilometre wave you’ve never heard of",
+   "published": "2026-12-31 19:10 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "Shared paths can get busy in summer. How cyclists and pedestrians can safely co-exist",
-   "published": "2026-12-30 18:40 UTC"
+   "title": "Australia’s first bushranger was a Black convict. Why isn’t he part of the legend?",
+   "published": "2026-12-31 19:09 UTC"
   },
   {
    "region": "Oceania",
    "source": "The Conversation",
-   "title": "When should you ring your bike bell?",
-   "published": "2026-12-30 18:39 UTC"
+   "title": "What is time? A philosopher explains",
+   "published": "2026-12-31 19:09 UTC"
   },
   {
    "region": "Oceania",
