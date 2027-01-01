@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-01T07:01:21Z",
+ "generatedAt": "2027-01-01T08:01:36Z",
  "regions": [
   {
    "key": "europe",
@@ -14,7 +14,7 @@
      "link": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies/",
      "published": "2026-12-30T20:13:00Z",
      "summary": "Organized in a movement since 2018, the inhabitants of a small village in northern Portugal question the move to install a lithium mining project on their land",
-     "stale": false,
+     "stale": true,
      "author": "Fernanda Canofre"
     },
     {
@@ -52,7 +52,7 @@
      "link": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide/",
      "published": "2026-12-19T08:46:08Z",
      "summary": "A lesser-known nonprofit working to limit queer rights has been building an international footprint and making inroads with influential global organizations: Christian Council International (CCI).",
-     "stale": false,
+     "stale": true,
      "author": "Uncloseted Media"
     },
     {
@@ -62,7 +62,7 @@
      "link": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers/",
      "published": "2026-12-18T18:37:30Z",
      "summary": "In this month's Undertones, we delve into a narrative shared by organizers who are activating local communities to defend their interests amid the data-center boom.",
-     "stale": false,
+     "stale": true,
      "author": "Civic Media Observatory"
     },
     {
@@ -177,6 +177,16 @@
    "stale": false,
    "items": [
     {
+     "title": "Lagos and Nairobi are emerging fashion cities. Where do designers find their inspiration?",
+     "source": "The Conversation",
+     "feed": "tc-africa",
+     "link": "https://theconversation.com/lagos-and-nairobi-are-emerging-fashion-cities-where-do-designers-find-their-inspiration-297807",
+     "published": "2027-01-01T06:51:10Z",
+     "summary": "",
+     "stale": false,
+     "author": "Lauren England, Senior Lecturer in Creative Economies, King's College London"
+    },
+    {
      "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
      "source": "UN News",
      "feed": "un-africa",
@@ -212,16 +222,6 @@
      "published": "2026-12-29T12:00:00Z",
      "summary": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
      "stale": false
-    },
-    {
-     "title": "Déclin ou réinvention ? Les défis d'adaptation du Makossa aux nouvelles tendances culturelles au Cameroun",
-     "source": "The Conversation",
-     "feed": "tc-africa",
-     "link": "https://theconversation.com/declin-ou-reinvention-les-defis-dadaptation-du-makossa-aux-nouvelles-tendances-culturelles-au-cameroun-297756",
-     "published": "2026-12-28T08:20:41Z",
-     "summary": "",
-     "stale": false,
-     "author": "Floribert Patrick C. Endong, enseignant chercheur, Université de Dschang"
     },
     {
      "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online",
@@ -536,9 +536,9 @@
    "id": "gv-western-europe",
    "source": "Global Voices",
    "region": "Europe",
-   "ok": true,
-   "items": 15,
-   "note": null
+   "ok": false,
+   "items": 3,
+   "note": "URLError: <urlopen error timed out>; kept 3 cached"
   },
   {
    "id": "gv-eastern-europe",
@@ -768,6 +768,12 @@
   },
   {
    "region": "Africa",
+   "source": "The Conversation",
+   "title": "Lagos and Nairobi are emerging fashion cities. Where do designers find their inspiration?",
+   "published": "2027-01-01 06:51 UTC"
+  },
+  {
+   "region": "Africa",
    "source": "UN News",
    "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
    "published": "2026-12-30 12:00 UTC"
@@ -789,12 +795,6 @@
    "source": "UN News",
    "title": "Sudan: WFP reaches fewer people as funding falls short",
    "published": "2026-12-29 12:00 UTC"
-  },
-  {
-   "region": "Africa",
-   "source": "The Conversation",
-   "title": "Déclin ou réinvention ? Les défis d'adaptation du Makossa aux nouvelles tendances culturelles au Cameroun",
-   "published": "2026-12-28 08:20 UTC"
   },
   {
    "region": "Africa",
