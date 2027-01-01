@@ -1,12 +1,22 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-01T08:01:36Z",
+ "generatedAt": "2027-01-01T09:01:47Z",
  "regions": [
   {
    "key": "europe",
    "name": "Europe",
    "stale": false,
    "items": [
+    {
+     "title": "Women in North Macedonia demand justice as femicides expose institutional failures",
+     "source": "Global Voices",
+     "feed": "gv-eastern-europe",
+     "link": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures/",
+     "published": "2027-01-01T08:04:41Z",
+     "summary": "After seven femicides in 2026, a protest movement in North Macedonia demands justice, accountability and stronger protections against gender-based violence. But as demonstrations grow, controversial amendments proposed…",
+     "stale": false,
+     "author": "Kristina Hadzi-Vasileva"
+    },
     {
      "title": "A community fighting over lithium mining in Portugal is using social media to gain new allies",
      "source": "Global Voices",
@@ -74,16 +84,6 @@
      "summary": "In Bosnia and Herzegovina, the enduring need for full recognition of wartime sexual violence survivors remains, including legal rights for children born of wartime sexual violence and inclusive, permanent memorials.",
      "stale": false,
      "author": "Balkan Diskurs"
-    },
-    {
-     "title": "Serbia has changed; now democracy must take root",
-     "source": "Global Voices",
-     "feed": "gv-eastern-europe",
-     "link": "https://globalvoices.org/2026/12/05/serbia-has-changed-now-democracy-must-take-root/",
-     "published": "2026-12-05T08:16:47Z",
-     "summary": "“We need an independent judiciary, effective oversight bodies, genuinely free media, a parliament that holds the government accountable, and electoral institutions that guarantee fair competition.”",
-     "stale": false,
-     "author": "Istinomer"
     }
    ]
   },
@@ -673,6 +673,12 @@
   {
    "region": "Europe",
    "source": "Global Voices",
+   "title": "Women in North Macedonia demand justice as femicides expose institutional failures",
+   "published": "2027-01-01 08:04 UTC"
+  },
+  {
+   "region": "Europe",
+   "source": "Global Voices",
    "title": "A community fighting over lithium mining in Portugal is using social media to gain new allies",
    "published": "2026-12-30 20:13 UTC"
   },
@@ -711,12 +717,6 @@
    "source": "Global Voices",
    "title": "Despite progress, recognition for survivors of wartime sexual violence in Bosnia remains uneven",
    "published": "2026-12-09 06:11 UTC"
-  },
-  {
-   "region": "Europe",
-   "source": "Global Voices",
-   "title": "Serbia has changed; now democracy must take root",
-   "published": "2026-12-05 08:16 UTC"
   },
   {
    "region": "Americas",
