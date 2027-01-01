@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-01T14:01:14Z",
+ "generatedAt": "2027-01-01T15:01:26Z",
  "regions": [
   {
    "key": "europe",
@@ -261,6 +261,15 @@
    "stale": false,
    "items": [
     {
+     "title": "Gaza and West Bank: Palestinians still facing death and violence",
+     "source": "UN News",
+     "feed": "un-middle-east",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+     "published": "2026-12-31T12:00:00Z",
+     "summary": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
+     "stale": false
+    },
+    {
      "title": "Gaza farmers slowly return to damaged fields",
      "source": "UN News",
      "feed": "un-middle-east",
@@ -285,15 +294,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169087",
      "published": "2026-12-29T12:00:00Z",
      "summary": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).",
-     "stale": false
-    },
-    {
-     "title": "Christmas in Gaza: Wishes of peace and justice for all",
-     "source": "UN News",
-     "feed": "un-middle-east",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169074",
-     "published": "2026-12-25T12:00:00Z",
-     "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be…",
      "stale": false
     },
     {
@@ -817,6 +817,12 @@
   {
    "region": "Middle East",
    "source": "UN News",
+   "title": "Gaza and West Bank: Palestinians still facing death and violence",
+   "published": "2026-12-31 12:00 UTC"
+  },
+  {
+   "region": "Middle East",
+   "source": "UN News",
    "title": "Gaza farmers slowly return to damaged fields",
    "published": "2026-12-31 12:00 UTC"
   },
@@ -831,12 +837,6 @@
    "source": "UN News",
    "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
    "published": "2026-12-29 12:00 UTC"
-  },
-  {
-   "region": "Middle East",
-   "source": "UN News",
-   "title": "Christmas in Gaza: Wishes of peace and justice for all",
-   "published": "2026-12-25 12:00 UTC"
   },
   {
    "region": "Middle East",
