@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-01T23:04:45Z",
+ "generatedAt": "2027-01-02T05:04:48Z",
  "zone": "NO2",
  "zoneName": "Norway south-west",
  "timezone": "Europe/Oslo",
@@ -34,7 +34,7 @@
  ],
  "hours": [],
  "lastGood": {
-  "generatedAt": "2027-01-01T22:25:42Z",
+  "generatedAt": "2027-01-01T23:04:45Z",
   "days": [
    {
     "date": "2027-01-02",
@@ -719,10 +719,10 @@
    "date": "2027-01-02",
    "appliance": "Dishwasher",
    "runHours": 2.0,
-   "windowScope": "from 00:00",
-   "cheapestStart": "04:00",
-   "cheapestEnd": "06:00",
-   "avgPrice": 139.87,
+   "windowScope": "from 06:00",
+   "cheapestStart": "06:00",
+   "cheapestEnd": "08:00",
+   "avgPrice": 139.88,
    "dayMean": 153.62,
    "unit": "EUR/MWh",
    "savingPct": 9
@@ -747,13 +747,13 @@
    "date": "2027-01-02",
    "appliance": "Washing machine",
    "runHours": 1.5,
-   "windowScope": "from 00:00",
-   "cheapestStart": "04:00",
-   "cheapestEnd": "05:30",
-   "avgPrice": 138.6,
+   "windowScope": "from 06:00",
+   "cheapestStart": "06:30",
+   "cheapestEnd": "08:00",
+   "avgPrice": 139.76,
    "dayMean": 153.62,
    "unit": "EUR/MWh",
-   "savingPct": 10
+   "savingPct": 9
   },
   {
    "row": "appliance",
@@ -775,13 +775,13 @@
    "date": "2027-01-02",
    "appliance": "Car charging",
    "runHours": 4.0,
-   "windowScope": "from 00:00",
-   "cheapestStart": "04:00",
-   "cheapestEnd": "08:00",
-   "avgPrice": 139.88,
+   "windowScope": "from 06:00",
+   "cheapestStart": "06:00",
+   "cheapestEnd": "10:00",
+   "avgPrice": 145.31,
    "dayMean": 153.62,
    "unit": "EUR/MWh",
-   "savingPct": 9
+   "savingPct": 5
   },
   {
    "row": "appliance",
@@ -803,10 +803,10 @@
    "date": "2027-01-02",
    "appliance": "Tumble dryer",
    "runHours": 2.0,
-   "windowScope": "from 00:00",
-   "cheapestStart": "04:00",
-   "cheapestEnd": "06:00",
-   "avgPrice": 139.87,
+   "windowScope": "from 06:00",
+   "cheapestStart": "06:00",
+   "cheapestEnd": "08:00",
+   "avgPrice": 139.88,
    "dayMean": 153.62,
    "unit": "EUR/MWh",
    "savingPct": 9
