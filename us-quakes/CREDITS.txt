@@ -3,7 +3,7 @@ US Quakes — credits and licenses
 
 Every map layer and every earthquake in this app is public-domain data, credited below with what
 this app changed. The history of earthquakes was downloaded from the USGS event service for four map
-boxes and packed to 2026-01-01; the live file (data/snapshot.json) is refreshed from the USGS feed
+boxes and packed to 2027-01-01; the live file (data/snapshot.json) is refreshed from the USGS feed
 and carries its own list of sources and times. Nothing here is fetched at runtime: the app has no
 network.
 
@@ -12,7 +12,7 @@ ANSS COMPREHENSIVE EARTHQUAKE CATALOG (COMCAT), AND ITS GEOJSON SUMMARY FEEDS
 
     Owner: U.S. Geological Survey, Earthquake Hazards Program (with the ANSS regional networks)
     Source: FDSN event web service https://earthquake.usgs.gov/fdsnws/event/1/query, API version
-            2.7.0, CSV, 120 closed windows (398 018 rows of every event type, 72 219 141 B), each
+            2.9.0, CSV, 124 closed windows (412 357 rows of every event type, 74 977 232 B), each
             pinned by sha256 in scripts/us_quakes/catalog-windows.json
     URL: https://earthquake.usgs.gov/fdsnws/event/1
     License: Public domain (US Government work, 17 U.S.C. §105); USGS asks for credit
@@ -21,9 +21,9 @@ ANSS COMPREHENSIVE EARTHQUAKE CATALOG (COMCAT), AND ITS GEOJSON SUMMARY FEEDS
              and may be used without restriction. When using information from USGS information
              products, publications, or websites, we ask that proper credit be given." (usgs.gov,
              Copyrights and Credits; Acknowledging or Crediting USGS)
-    Retrieved: 2026-09-30
+    Retrieved: 2027-01-02
     Adaptations: earthquakes only (the catalog's type "earthquake"): every one before 1900 and
-                 magnitude 2.5 and up from 1900 to 2026-01-01, in four map boxes, de-duplicated by
+                 magnitude 2.5 and up from 1900 to 2027-01-01, in four map boxes, de-duplicated by
                  id
                  rounded: time to the minute (truncated), longitude to 0.002°, latitude to 0.001°,
                  depth to 10 m (10.00 km kept for the catalog's exact 10; a depth that only rounds
