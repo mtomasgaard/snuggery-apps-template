@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-02T00:01:26Z",
+ "generatedAt": "2027-01-02T01:01:16Z",
  "regions": [
   {
    "key": "europe",
@@ -93,6 +93,15 @@
    "stale": false,
    "items": [
     {
+     "title": "The tour guides who open the UN’s doors to the world",
+     "source": "UN News",
+     "feed": "un-americas",
+     "link": "https://news.un.org/feed/view/en/story/2027/01/1169095",
+     "published": "2027-01-01T12:00:00Z",
+     "summary": "In 1962, a visitor to the UN Headquarters named Ray sent a postcard from New York to Freddie Harrington in Massachusetts, writing “This is the United Nations, where people from all over the world come together to keep…",
+     "stale": false
+    },
+    {
      "title": "An uneasy calm inside the Cuban city of Matanzas after US attack",
      "source": "Global Voices",
      "feed": "gv-latin-america",
@@ -138,15 +147,6 @@
      "link": "https://news.un.org/feed/view/en/story/2026/12/1169084",
      "published": "2026-12-29T12:00:00Z",
      "summary": "The United Nations Deputy Secretary-General has reaffirmed UN solidarity with Haiti and called for stability following a visit to the Caribbean country which continues to face a compounding security, political and…",
-     "stale": false
-    },
-    {
-     "title": "US military attack on Cuba violates international law says UN chief",
-     "source": "UN News",
-     "feed": "un-americas",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169081",
-     "published": "2026-12-28T12:00:00Z",
-     "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
      "stale": false
     },
     {
@@ -720,6 +720,12 @@
   },
   {
    "region": "Americas",
+   "source": "UN News",
+   "title": "The tour guides who open the UN’s doors to the world",
+   "published": "2027-01-01 12:00 UTC"
+  },
+  {
+   "region": "Americas",
    "source": "Global Voices",
    "title": "An uneasy calm inside the Cuban city of Matanzas after US attack",
    "published": "2026-12-31 06:09 UTC"
@@ -747,12 +753,6 @@
    "source": "UN News",
    "title": "Haitians want ‘future with hope’: UN deputy chief",
    "published": "2026-12-29 12:00 UTC"
-  },
-  {
-   "region": "Americas",
-   "source": "UN News",
-   "title": "US military attack on Cuba violates international law says UN chief",
-   "published": "2026-12-28 12:00 UTC"
   },
   {
    "region": "Americas",
